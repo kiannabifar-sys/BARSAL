@@ -22,25 +22,14 @@
     "important": false
   },
   {
-    "category": "Inter Milan",
-    "team": "Inter Milan",
-    "team_fa": "اینتر",
-    "title": "Champions League highlights: Inter Milan 2-0 Stuttgart - BBC",
-    "summary": "Champions League highlights: Inter Milan 2-0 Stuttgart &nbsp;&nbsp; BBC",
-    "source": "BBC",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE55ekpfY1F4SHVrUHFUZVlXQ21TS2d2V25RSDVKelZEYXN5MFZwVkJtM1ExWFc0QllWdWZfVW9lN20wMWZ6MDhXcHBTZk5fUVFrNFRjc09LdVJ1SHZ0eF9hWFJUTTVzQQ?oc=5",
-    "time": "Wed, 25 Nov 2026 23:25:32 GMT",
-    "important": false
-  },
-  {
-    "category": "Atletico Madrid",
-    "team": "Atletico Madrid",
-    "team_fa": "اتلتیکو مادرید",
-    "title": "FC Barcelona 2-1 Atlético Madrid: Lead extended! - FC Barcelona",
-    "summary": "FC Barcelona 2-1 Atlético Madrid: Lead extended! &nbsp;&nbsp; FC Barcelona",
-    "source": "FC Barcelona",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMUN6TTVBd0Y1RWlseFdLSHFwLVJzak1tNEtfdUNOdGliMDF1Wjl0SjZLajBucFAtVmtsVzRXbUJib0w2ZEs0OHpqc01sby0zMjV1eEZwWFJuT3QyNGR6SExGT0tWalh4LUowaklYU0ZOSlJYVkswcm5fa3dGcDJaV2dMT0xua0Y1enhySzF1UUhKOVFpeldkVlBLVF91SXFMcWhId0hod2htRUx5aUVz?oc=5",
-    "time": "Wed, 02 Dec 2026 23:15:35 GMT",
+    "category": "Manchester City",
+    "team": "Manchester City",
+    "team_fa": "منچسترسیتی",
+    "title": "Apollo scraps planned $2bn loan to Manchester City owner after rule breaches - Financial Times",
+    "summary": "Apollo scraps planned $2bn loan to Manchester City owner after rule breaches &nbsp;&nbsp; Financial Times",
+    "source": "Financial Times",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORGdSWlloVzAzUVVzeHFjSXlxdnpFeWh0WGtta0R1U3pWVzZGTlFWUEJfNWtGV1ptZEVNYXNPSHlJVWtjaDd0V01uazRBaDd1YzZfVFVyQzhCdXFLQThMckhPZU1CcnhTZWFobVlZb0hMc3J5VXJIUW56VUlvNzdheTQ1aEo?oc=5",
+    "time": "Wed, 18 Nov 2026 08:00:00 GMT",
     "important": false
   },
   {
@@ -52,6 +41,17 @@
     "source": "Sky Sports",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZmZYaElnSzZPUDFoNTNvQ3JIdFV6UjVkQ0k4NXotS0JORXpsWnI1bnRuSEVBSGVTUEtIN1ZLcFNoZV9KQ2Fxb3RvWWZDbVJDWDJsb0h2LVJFWmJGa0dWSURMRnBtMHJXX2Vpbnlzal93cHVXRHJqZW1jdUJWUjRhcFFzSDRBaFpLYnlBd1U2YXVaRFhBUXdIa0g4UkF6Zw?oc=5",
     "time": "Wed, 02 Dec 2026 22:30:57 GMT",
+    "important": false
+  },
+  {
+    "category": "Chelsea",
+    "team": "Chelsea",
+    "team_fa": "چلسی",
+    "title": "Match report: Chelsea 2-1 Crystal Palace | News | Official Site - Chelsea Football Club",
+    "summary": "Match report: Chelsea 2-1 Crystal Palace | News | Official Site &nbsp;&nbsp; Chelsea Football Club",
+    "source": "Chelsea Football Club",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVmotRUktTFZ5aGt2ZDE5VExhTXAzT2xWdVRZckhTWDVIeTJESzBwRTY0WGg4Y2YwX2M0Zm5GNWFNcUdZX2JUYndzMTFacDVsM19EbFR6eDZEZUpLWHFPWDVTLXVnT1hTQ1dHYTR6NzNVaFoybEYwaDV2YnYyY1lKWnQwNUVZeXM2bmU0bjhSUUl2Zw?oc=5",
+    "time": "Wed, 02 Dec 2026 21:35:00 GMT",
     "important": false
   },
   {
@@ -99,6 +99,28 @@
     "important": false
   },
   {
+    "category": "important",
+    "team": "",
+    "team_fa": "",
+    "title": "Soccer News, Live Scores, Results & Transfers | Goal.com US - Goal.com",
+    "summary": "Soccer News, Live Scores, Results & Transfers | Goal.com US &nbsp;&nbsp; Goal.com",
+    "source": "Goal.com",
+    "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1KLXgtbm1sak5mWWdqakVPYkxfTmNDM0ZjMV9EOEdhalA3ZzVsQlB3SnZheDcyTVZjdXNHQV9fUQ?oc=5",
+    "time": "Tue, 14 Jul 2009 02:49:17 GMT",
+    "important": true
+  },
+  {
+    "category": "seriea",
+    "team": "",
+    "team_fa": "",
+    "title": "Meet the former shoe salesman who is inspiring Serie A’s surprise package - The Guardian",
+    "summary": "Meet the former shoe salesman who is inspiring Serie A’s surprise package &nbsp;&nbsp; The Guardian",
+    "source": "The Guardian",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMmQtTkhTcE9YdXE0SmFnbDJJSmpISWN6dEZkWGtzdlhRUmlabDk3MGIwYi1IcVR4OVNHZzZjMk50d3R1Q3VPcnMzdDRQS1VXOVlJRWpsYl9WY2YybVBYR0JhT2FYTjdrbFpKQWFlTWhheE5XSWhCTWdObjhJMlF1TmtTQ0hZZ0JjbG1zTDNxSQ?oc=5",
+    "time": "Tue, 01 Dec 2026 23:16:00 GMT",
+    "important": false
+  },
+  {
     "category": "AC Milan",
     "team": "AC Milan",
     "team_fa": "آث میلان",
@@ -140,6 +162,17 @@
     "source": "AC Milan",
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZHp4SXR6X2pVX0F5QXBtemxBTnNtODYydnNENFFaUzhkZlVOX2xnZlVxNElRT0RkaTQtd2RXc2VzeXpZb3RxQ2pKRUo3VG1NbmFpUjJtaldtaVFCLWZhTWNyQV8tbEVBd25taktaNlZQYWprQmlfcmxVX0M2ekRBZzJxTk9ZY19KVkJyRTVOM1FCdjZuS2dlUkRuOC1tZEM3X2dweDVqeXZPc3BNUXNqUzZtMXY3VlNqWjJMRHRvZDdxSzBabFdqQnRmOHJDMkdZWlJYYUxPWQ?oc=5",
     "time": "Tue, 01 Dec 2026 08:00:00 GMT",
+    "important": false
+  },
+  {
+    "category": "Inter Milan",
+    "team": "Inter Milan",
+    "team_fa": "اینتر",
+    "title": "Inter Milan vs Genoa – Predicted lineup and team news - Yahoo Sports",
+    "summary": "Inter Milan vs Genoa – Predicted lineup and team news &nbsp;&nbsp; Yahoo Sports",
+    "source": "Yahoo Sports",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRUlYVVhNNWhpd3p4RnJzS2xWZ0JpOC1iZkxCNTU4aHJ2OWJ1S1JMT0k3TFBFQ0tDWHRWaE9VSVptS2ZzTHJreVhsX2hEazB0d0pXc19yRFdwVkFzc2tGenRxaUJEZGVOZ0c0SEZkRmtCRUc1dzhvbzhsOFNiU1VNREFKN05SNFdwQXFfZW1pbw?oc=5",
+    "time": "Tue, 01 Dec 2026 04:18:00 GMT",
     "important": false
   },
   {
@@ -209,6 +242,17 @@
     "important": false
   },
   {
+    "category": "Juventus",
+    "team": "Juventus",
+    "team_fa": "یوونتوس",
+    "title": "Juventus, Spalletti: \"Vicario was brilliant, we could do with three McKennies\" - Goal.com",
+    "summary": "Juventus, Spalletti: \"Vicario was brilliant, we could do with three McKennies\" &nbsp;&nbsp; Goal.com",
+    "source": "Goal.com",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdF9BUGttXzZQMjlrUWFndXB1WXN5ZTNYWjJmMDloWW4wVHAxX3lyTXJidTdfT2RSd2twWm55YWdtRnQ4Z1VOU3MzYzA2VTg2V0NsUGhES1RGTzZRQ2dxbnp0YnZoaHJhT0tWdTlWTHRjb1hKSVVXZU9NcHRTMlZpbDg2OVJHZWJ1YzBkSW5oYVROb0NTNTdVcnF4b053M3JIVXU3bzhWZm54dUstZXNvTW41UkMxdHFfaUkyN1AxSQ?oc=5",
+    "time": "Thu, 03 Dec 2026 22:44:00 GMT",
+    "important": false
+  },
+  {
     "category": "Paris Saint-Germain",
     "team": "Paris Saint-Germain",
     "team_fa": "پاری‌سن‌ژرمن",
@@ -217,17 +261,6 @@
     "source": "Get Spanish Football News",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNmhRWHQ2YkpGYmZqX0Q4ZW1qbUdoZVFLUnlXRG83M25RVDNZem1vUks3MDFTcmpiYkhhSTJlbS05eDE5VkZWQlQ0Q1lxcVlVY3cwNVhERFdnNTFwS2MxZDA0ZmdpZFc4TUFTdUJjaHdWbk5yWDNtZW5JdGJmQWJwakdEVTFZQQ?oc=5",
     "time": "Thu, 03 Dec 2026 22:25:00 GMT",
-    "important": false
-  },
-  {
-    "category": "Atletico Madrid",
-    "team": "Atletico Madrid",
-    "team_fa": "اتلتیکو مادرید",
-    "title": "Why Barcelona star played with heavy bandaging vs Atlético Madrid - Get Spanish Football News",
-    "summary": "Why Barcelona star played with heavy bandaging vs Atlético Madrid &nbsp;&nbsp; Get Spanish Football News",
-    "source": "Get Spanish Football News",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNjhTZjM3aDQzeFl6cm90aVZBdEZFbWN0ZjNJZVVlMDF3a256cEFMS3JGajY0RW9XVVBjYkNhLUNmSEtrbEFQLUtwOVBUN0FXcjVoUHktXzRLRTJ2SUxOc0JYa2hKTW1VVkVWbGVfb3FDaV9xSXA3UmhXdEFuRFdrZXVodGp3ZlM0SlF1cExJaFl2NUFPRS1EU1BBNDNVdGpm?oc=5",
-    "time": "Thu, 03 Dec 2026 21:20:00 GMT",
     "important": false
   },
   {
@@ -242,6 +275,28 @@
     "important": false
   },
   {
+    "category": "Manchester City",
+    "team": "Manchester City",
+    "team_fa": "منچسترسیتی",
+    "title": "Government officials expect Manchester City to lose appeal - The Times",
+    "summary": "Government officials expect Manchester City to lose appeal &nbsp;&nbsp; The Times",
+    "source": "The Times",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWnlNUHozLUlpSmw1Sm5EemQwTFlrOWFwWHROWFY2ZzZkRVI3YjI4VWNXRW45UzRZRHdCOXFZZHZKN240N1c4M1lBaFB0WjRoOUIxZWFjeHphZExHWTNQUzBpZWhjSlNMX0ptZk1XbHZVNWhNY2xMUGxYMC11d3NsNm1RTEExeTJMVUFtMTFfRk9WcUhfd3JEcDJDWXFjbkw0VWJ3SkFkLWlqOThvb3hoTm5NbkNGY2p2MlVvNTNtZWtTSms2NENZOGdZTGVoQk1nYVFJcmIwMA?oc=5",
+    "time": "Thu, 03 Dec 2026 18:50:00 GMT",
+    "important": false
+  },
+  {
+    "category": "important",
+    "team": "",
+    "team_fa": "",
+    "title": "Who's coming and going for Maryland football? The latest intel from the first days of the Lance Taylor era - 247Sports",
+    "summary": "Who's coming and going for Maryland football? The latest intel from the first days of the Lance Taylor era &nbsp;&nbsp; 247Sports",
+    "source": "247Sports",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOaWdxRElHemlxWmpDQmt5QmVTeko2ZU1QenpfNU9hQVcwQ3VEMzdZSjJMSnpaS2hDcnoweUk3US1NRlQtaTRsSGJQY3VKdVcxQWFQYV9qak5YbEZYOTZhdUszalRXeVZfRHdkbUVWMkRwVlRSRlpxanFvcnZlVE5kbHlKaHlqWGhIMktWRE50MEdGQVFJOUYyUHZGdTl3QTRPUkg4S1NadVlLNU5zNkFlakVzMDBOZ3d4M2tRTUdmeVpXYTgyQ3RMa0I0WVh0RnhUWHhQLVBwcEswYjlTMzRGY2NTY0FuTHJCYXZnWW83Z0xnejVs?oc=5",
+    "time": "Thu, 03 Dec 2026 18:39:00 GMT",
+    "important": true
+  },
+  {
     "category": "Paris Saint-Germain",
     "team": "Paris Saint-Germain",
     "team_fa": "پاری‌سن‌ژرمن",
@@ -253,102 +308,14 @@
     "important": false
   },
   {
-    "category": "Atletico Madrid",
-    "team": "Atletico Madrid",
-    "team_fa": "اتلتیکو مادرید",
-    "title": "Three things you might have missed from Barcelona 2-1 Atletico Madrid - Barca Universal",
-    "summary": "Three things you might have missed from Barcelona 2-1 Atletico Madrid &nbsp;&nbsp; Barca Universal",
-    "source": "Barca Universal",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNamVmUHlTT3FVNXlHTlhDc1RrNUJlQ1BON25DaEdBOVF2OExibmZDY3BPcWE0RE5lMVRFdkZ5UW8ySUJULV9VY0tYVXc0NDJ2M3p4RnVqS3cwQmhuRG0zVHdmc0Q0YVZEYkxyX3o5YzRfQ0ZZdV9NMnQzS1dneE5TTWY4SlJYazZjOEtqMkdtN0UxYmdQczJRRE5KWXBwUQ?oc=5",
-    "time": "Thu, 03 Dec 2026 16:00:19 GMT",
-    "important": false
-  },
-  {
-    "category": "Paris Saint-Germain",
-    "team": "Paris Saint-Germain",
-    "team_fa": "پاری‌سن‌ژرمن",
-    "title": "From plastic pitch to PSG - Jens Berthel Askou's transformational year - BBC",
-    "summary": "From plastic pitch to PSG - Jens Berthel Askou's transformational year &nbsp;&nbsp; BBC",
-    "source": "BBC",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4tQVhNbFhSbXZ4bEExb215Tk02czcyc2o1ZHVCOFYtUEVmVHpiLW5DSGtmcmtmWVVTaTNGb01lU01iU1ZtR0lwV3FmWm4tVWhmNzVaZC0wRXBYMDRrS3phRkUtR0gxR0pn?oc=5",
-    "time": "Thu, 03 Dec 2026 15:42:26 GMT",
-    "important": false
-  },
-  {
-    "category": "Atletico Madrid",
-    "team": "Atletico Madrid",
-    "team_fa": "اتلتیکو مادرید",
-    "title": "Why Atlético Madrid is furious with Diego Simeone after Barcelona defeat - Diario AS",
-    "summary": "Why Atlético Madrid is furious with Diego Simeone after Barcelona defeat &nbsp;&nbsp; Diario AS",
-    "source": "Diario AS",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSUJTUjVvbGhBYW5ERlNjOE5heWVvUDRwdG5xODl3Wlo5VmZMS2F3cXU0OE0zTEUwcHRnVmpUaUZVbkdvWEttazFtSHhUXzZ5YVVHdnRhMEN3Tnl5QzllYUV1VEJTeWxMUFZxVnNCNDdybFZ4azR2bEtwTVZkTVlSRWdjMU80eUhzWFFZVk44WnVaUGlwYmVWRk9wdktqb0d4Tm1qOGZFTWFfYmNW0gHAAUFVX3lxTE1MaEcxcW4tbTR6aVk1c0R4QS1JSzVPUUlDajluSzZXSzBuSklnNThFRWhDaWtWeS0yM0tJQ0ZkazV6ajAxd2lrUFMzSm1lZ21xWXNRaXJwMmlsdHhZOTNKYVROVjNGbk14el9sVTB4NkQzeXgwZXlDdXFicE9jSXpfWFhmS3ZqRmItWHVpNmRKR1Btb1IzVG9tV1phWE1TUnNwa1dhVnFJN3Z2UlVKWWh3eWE1Zlo2emljUE9adzVJQQ?oc=5",
-    "time": "Thu, 03 Dec 2026 14:36:59 GMT",
-    "important": false
-  },
-  {
-    "category": "Tottenham",
-    "team": "Tottenham",
-    "team_fa": "تاتنهام",
-    "title": "Spurs held to draw by Fulham after goal controversially ruled out - ESPN",
-    "summary": "Spurs held to draw by Fulham after goal controversially ruled out &nbsp;&nbsp; ESPN",
-    "source": "ESPN",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vM1Nma2tEanhVLURRUGI1OGhmaUtLaDdfb2tMaFk1b05Bazk3V1NPVU8wWHYzZDAydTE2aUlLb3JFa1hqaUdnYTBTdWotM3ZWcjN1RWtQbktiSHc4cG8ya2ZXREsxUWlP?oc=5",
-    "time": "Thu, 03 Dec 2026 14:34:00 GMT",
-    "important": false
-  },
-  {
-    "category": "Atletico Madrid",
-    "team": "Atletico Madrid",
-    "team_fa": "اتلتیکو مادرید",
-    "title": "Familiar problems plague Atlético in damaging loss to Barcelona - Into the Calderon",
-    "summary": "Familiar problems plague Atlético in damaging loss to Barcelona &nbsp;&nbsp; Into the Calderon",
-    "source": "Into the Calderon",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZnB4UXR5R2NGVlZZMi1ZVklaSmFGVkV5dUE3RDc3QUFueFRscG14UVpodUlBRVNCeE5xbmVvX1c0Y1k3NFA5T1drSzVJZGFUSGpXNmVzU1pwbFNzZjVMYTJ1azd1bXZFOFNCLW8wQkJ3SWhRUzJDWG9fbVhXWEp5bkc5VWYyUXpFQ3dnUG5wbkFONHZ4eDI2Rm9na0taWDdPbURVay15Yw?oc=5",
-    "time": "Thu, 03 Dec 2026 14:09:04 GMT",
-    "important": false
-  },
-  {
-    "category": "laliga",
+    "category": "Barcelona",
     "team": "Barcelona",
     "team_fa": "بارسلونا",
-    "title": "Yamal (hamstring) out for LaLiga leaders Barcelona until January - ESPN",
-    "summary": "Yamal (hamstring) out for LaLiga leaders Barcelona until January &nbsp;&nbsp; ESPN",
-    "source": "ESPN",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQkNnTHFIdXFWb1lNaTZWMXRzaTdjOFRTaFBmY294Z0VmU2daUTg4QkJfcmdOYUZCZS1BaVZSR0R4RHRWYzFIVGhLeENDREk0MExxMVFTNUFVd2RyLUd1Zi1uSTZ2ZXJNTE9PS3NlX040NGFVUVNjcUFWVDlBNzl1bEROdkZrWWRoMVJ0RmNZNWRVZw?oc=5",
-    "time": "Thu, 03 Dec 2026 13:51:00 GMT",
-    "important": false
-  },
-  {
-    "category": "Juventus",
-    "team": "Juventus",
-    "team_fa": "یوونتوس",
-    "title": "Discovering Powerchair Football - Yahoo Sports",
-    "summary": "Discovering Powerchair Football &nbsp;&nbsp; Yahoo Sports",
-    "source": "Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV1ZQYzBqd0Nqd1p1dnBYVHJZM1lxVkdzYlFacW13dHlKR0hjMUxzZHRtZGNTZkU4Tkxhb24zTGVUd2JqU1YzMUM3b25XY0RUUE5mbXBuWXM3a1FNNWlwUWhhM3Y2cndKVF90RklzdXBYZXJndzZFdU82a2dFTGhycjlPV242UmMwSno3Q0Z1Y0ZxUQ?oc=5",
-    "time": "Thu, 03 Dec 2026 13:00:00 GMT",
-    "important": false
-  },
-  {
-    "category": "Atletico Madrid",
-    "team": "Atletico Madrid",
-    "team_fa": "اتلتیکو مادرید",
     "title": "Lamine Yamal shines in Barcelona’s 2-1 win over Atletico Madrid - Al Jazeera",
     "summary": "Lamine Yamal shines in Barcelona’s 2-1 win over Atletico Madrid &nbsp;&nbsp; Al Jazeera",
     "source": "Al Jazeera",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPczBXdGZhVmpCU2dnakdZTl8wdkNTUXgtTUZnY0VhenNPWU9NaExvRkh1NE9vMVlCSjl3MWYxVDd2N0d4ZENtWmY3RWxzb0gtaWJDR1lvRGNxNkFobFg2TkV4Vkt0SDZnYlpUSFNnNjFMTW5pTDJaZEJRQmxxbHI2MnN6bDkwcm9kV3R5YXFwMVZDYnNZLXduRW52TmxCRklNa2h1ejZiTVPSAa4BQVVfeXFMT1NieEFxRVNqWThPeDYyM1AtLThaSXhnNWNwWkZoVXNydW1jTGxWRkZIYllPcWN5cXk2dDdVRU9WWHRic29WN3d3NnN0a2lPT3hYVi1wclpQWWkySVVwSFJKWGd1Um90VUkzUTAzTjM3aVlEZWllVkczaEY4NFRPTFZsNEFLVzZZbXZKTGF1NFpyZlZQY1RtMDRhYk95VWtYRVNrUkRyeG43dHotNUJB?oc=5",
     "time": "Thu, 03 Dec 2026 08:14:06 GMT",
-    "important": false
-  },
-  {
-    "category": "Borussia Dortmund",
-    "team": "Borussia Dortmund",
-    "team_fa": "بوروسیا دورتموند",
-    "title": "FC Schalke 04 - Borussia Dortmund | Matchday 12 | Bundesliga | 2026/27 Season - Bundesliga | official website",
-    "summary": "FC Schalke 04 - Borussia Dortmund | Matchday 12 | Bundesliga | 2026/27 Season &nbsp;&nbsp; Bundesliga | official website",
-    "source": "Bundesliga | official website",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWFJlSVdVcG8tNUoxbUhGTU9tTVl1OWwwX1VQZVlsRjJRdUprWDJaZlBDbFdBNHFXS1JDOWwybWxFWDJtSlFfaTVyVTRtWTlZeHBtUDhVOTZYRGpTcXo2eTh6cEhxd1ZCSlphNm1kdlJjeGhuYUgxX0dzYW4xcXJiMkVtWUptLVhCOXBxQjhDR0tidjdLSjFpcHNVeEJ5LUFVd1dBdHlrZ0V5R01J?oc=5",
-    "time": "Thu, 02 Jul 2026 21:48:25 GMT",
     "important": false
   },
   {
@@ -363,9 +330,9 @@
     "important": false
   },
   {
-    "category": "Arsenal",
-    "team": "Arsenal",
-    "team_fa": "آرسنال",
+    "category": "Manchester City",
+    "team": "Manchester City",
+    "team_fa": "منچسترسیتی",
     "title": "Report: Arsenal 2-2 Manchester City - Arsenal.com",
     "summary": "Report: Arsenal 2-2 Manchester City &nbsp;&nbsp; Arsenal.com",
     "source": "Arsenal.com",
@@ -385,17 +352,6 @@
     "important": false
   },
   {
-    "category": "Arsenal",
-    "team": "Arsenal",
-    "team_fa": "آرسنال",
-    "title": "Tottenham beat Arsenal to exciting transfer coup as signing confirmed - London Evening Standard",
-    "summary": "Tottenham beat Arsenal to exciting transfer coup as signing confirmed &nbsp;&nbsp; London Evening Standard",
-    "source": "London Evening Standard",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbEVubG5zWF9xZXZzOFhjazhGZXBQWk9XTEhlRF9sMG9Xbkw0RWRPWkVKYzc5dnAyakJLM1gyck1JaV9IdUNWMXk4bW5aVUFvWm90UklocFlRaFpVcVQ4NE44aGh6VGNtMnVHRkpGc3hlLU5WMDVseW1WMkQ4TUctZ1M4MGE2MDV2RE05aWttZ0tVNkxsZV9QUzh4WkMzXy1tTkJEbw?oc=5",
-    "time": "Sun, 29 Nov 2026 11:42:51 GMT",
-    "important": false
-  },
-  {
     "category": "Liverpool",
     "team": "Liverpool",
     "team_fa": "لیورپول",
@@ -407,6 +363,28 @@
     "important": false
   },
   {
+    "category": "Liverpool",
+    "team": "Liverpool",
+    "team_fa": "لیورپول",
+    "title": "How Liverpool thrashed 10-man Manchester United to hand Pochettino a nightmare start - The New York Times",
+    "summary": "How Liverpool thrashed 10-man Manchester United to hand Pochettino a nightmare start &nbsp;&nbsp; The New York Times",
+    "source": "The New York Times",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNakllbVZpc2JnZWFVeG9nTUJUOXpyVFlNR0JoUUhyYWE4QVk2VHZ6Rk9ENmlsZ2N3dnRtU3RLSnFvMC1GcHJFSGpIS09IVXFHVU5iWVlQOWdlbzFtWS1WbjhkNHA4cnVhQzlUSjdMcU5yNnMxODFMWnhlQU40aWJBdWxQQkZiOWpvaG9DSVZkSGFWaDBZeTFHLWNWOWRsUG5MMUg0Wl9ycm8tN283WGllR09yUG0tWUx6aVp4WDNEWmJ3VmxZdUVEMFNXTkl6d2x4TTdHN0xfcw?oc=5",
+    "time": "Sun, 22 Nov 2026 08:00:00 GMT",
+    "important": false
+  },
+  {
+    "category": "Liverpool",
+    "team": "Liverpool",
+    "team_fa": "لیورپول",
+    "title": "Liverpool 4-0 Manchester United: Premier League – as it happened - The Guardian",
+    "summary": "Liverpool 4-0 Manchester United: Premier League – as it happened &nbsp;&nbsp; The Guardian",
+    "source": "The Guardian",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNDU3MlpKZHdHdDhRUzFoTXZRNFlxcnpsamN2VmVLazBvZ0FTRmpBUkV4WWlQeFBqYS1ZVDN5T29zeXdmSXVHaFB5MVctT2Zrb3JrZ0dXTDlsSlV4TEVYbzlGS3pGZHhOVVRrN2h4bHBZdlBGZXFMSDEtZTlKcHJPSHFCajVGQ0lQZ0NMdWxmdkI5TjdFOW5iQ29BMDlFdzhSYlNuNXFB?oc=5",
+    "time": "Sun, 22 Nov 2026 08:00:00 GMT",
+    "important": false
+  },
+  {
     "category": "Inter Miami",
     "team": "Inter Miami",
     "team_fa": "اینتر میامی",
@@ -415,17 +393,6 @@
     "source": "Forza Football",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbERpSHlpMmttQWhEYzBxY29ESkdjbzB0YU1NY180YkdQLXVMU2RDMHppRFFpVDQ4WGFiWW03VkxaWGktMEpNWUp4LVdxU0FPc09wVC1oTUhLbHM1Slc5MEtYQlRqdExjMUl1c25Wek1YcnFMczJuNjAtaXpUZjBEX0dweFcxZ29hSGxaWml2MGJiZw?oc=5",
     "time": "Sun, 22 Nov 2026 02:28:44 GMT",
-    "important": false
-  },
-  {
-    "category": "Inter Miami",
-    "team": "Inter Miami",
-    "team_fa": "اینتر میامی",
-    "title": "Lionel Messi misses penalty as Nashville thrash Inter Miami in MLS - Al Jazeera",
-    "summary": "Lionel Messi misses penalty as Nashville thrash Inter Miami in MLS &nbsp;&nbsp; Al Jazeera",
-    "source": "Al Jazeera",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdWROeVVyckE2YTl1ZXByUHI4Vy1fb2p1MEx3WHhJS1VJNUdra3o0WjVtRjkwN0NBZkRhUzNfbnh2VWREaEpvd3dROTFrWlFwVXBySEIyMDRVV0hLM3FRM2NDeHJwa0FQcTZiVXUwT1AybExlcTdQaWJvNnhVaWF2RTFHazB1aEVGRTBvU1c4UGNBNTl3VGJHVHF0Tk9nVEoyMjNXRGJzMVluSUM5eGfSAbMBQVVfeXFMTWkzNzhHcUoyWjB2d3FZNnIzdjVISnhZRDFTVUdKRDhNVm8ybWZ1RHZuakxtVHNXekRRWUs5blRtNy0wMEdmMVhBLVpVZnpPY3F6Z3pEZVVBSlBuSW9TYl9ESUdfTXBpMVdLcWtjM1k4SXpJUHk5VzJpYi14UzBnRS1PUk5CbHhfR09COVYwOXNkS0x4VGRzYzhhSDVpb3BadjNsN054Vmh6bFFtU0FVRjFQRTA?oc=5",
-    "time": "Sun, 16 Aug 2026 07:00:00 GMT",
     "important": false
   },
   {
@@ -462,25 +429,388 @@
     "important": false
   },
   {
+    "category": "Arsenal",
+    "team": "Arsenal",
+    "team_fa": "آرسنال",
+    "title": "Match of the Day: Danny Murphy and Toby Alderweireld on Arsenal's title chances - BBC",
+    "summary": "Match of the Day: Danny Murphy and Toby Alderweireld on Arsenal's title chances &nbsp;&nbsp; BBC",
+    "source": "BBC",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13RlFOQzd4MG5aOGFORnJoUjNpUnZfR1BTbThSeUtZdktnU0lKNlg1aUljQmR4aG0yNW5GU2ZqNDU4UWhJTnBSUkFFTENaNlR3UUpqdFZOMTRWUWVNVUJ4MkFuZWRGU3Rm?oc=5",
+    "time": "Sun, 06 Dec 2026 23:46:28 GMT",
+    "important": false
+  },
+  {
+    "category": "Manchester United",
+    "team": "Manchester United",
+    "team_fa": "منچستریونایتد",
+    "title": "Avram Glazer concedes Manchester United protesting fans have the right to be ‘frustrated’ - The Guardian",
+    "summary": "Avram Glazer concedes Manchester United protesting fans have the right to be ‘frustrated’ &nbsp;&nbsp; The Guardian Manchester United protests: Chaos, confusion and a game that nearly didn't happen &nbsp;&nbsp; BBC Man United news: Mauricio Pochettino sends message as 7-player transfer shortlist dra",
+    "source": "The Guardian",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUGlaOXgyNTd5cTdvczZzSTZyc2RUeXB1VFdmZDhDa3otTUcwaUtDNG1pYlJNb25tQU5fenhxSWlPVGlaQWJMeVpTQmxVLUVCaVJiMVdwaUtkQ3hqcWRkUXlyWVRERGRIYjVjdHlySGpCZlRDRFdsQktDNHNCWjNWeDJyU25mZjQxdElGY1IxY1ViQ2tRTFE2LXlaanNYOE9WQVBQS1NHXzRMcU1PSXQyQw?oc=5",
+    "time": "Sun, 06 Dec 2026 23:34:00 GMT",
+    "important": false
+  },
+  {
+    "category": "laliga",
+    "team": "Atletico Madrid",
+    "team_fa": "اتلتیکو مادرید",
+    "title": "Atletico Madrid 5-6 Real Betis: Ezzalzouli's last-gasp winner settles LaLiga thriller - FotMob",
+    "summary": "Atletico Madrid 5-6 Real Betis: Ezzalzouli's last-gasp winner settles LaLiga thriller &nbsp;&nbsp; FotMob",
+    "source": "FotMob",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQekszZ0ZQWG0tbVF0MERodUcwdW5XSjI0TktLY0VDMExIb2J3WFZhNGc5YkMwell4NjdLMF9DLWRxa2dCM01VQ0k3WGRkTUlhcWZ0TFVEb0h0dGtaNGJHdGFkYnB2UG4xd0xlT1lxNXdMdnl3LUNRMEczblctOHRLYzR2d1ZKenh4YUhOcGNmVk9LSHFvdjFiVHVMZHFYMzg3MWZKajRZeXFhbl9WT2YtQW1hWE9fX0g2MGhRVkpOWF9ZeFNLS19UQXhqdWd0UVBXcXQ4?oc=5",
+    "time": "Sun, 06 Dec 2026 23:27:42 GMT",
+    "important": false
+  },
+  {
+    "category": "Tottenham",
+    "team": "Tottenham",
+    "team_fa": "تاتنهام",
+    "title": "'We know what they're capable of now' - can Spurs push for Champions League? - BBC",
+    "summary": "'We know what they're capable of now' - can Spurs push for Champions League? &nbsp;&nbsp; BBC",
+    "source": "BBC",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pRHFIMm9vMGZBM2tjYk5rME93bnAzeW8yN3h6TmNzY1BsYkQ5SlZRbTZ3SXF5SThpQzFwQmxVRXpNRUZDR1Zmb1poOGlqeEZxUWFJaG9sb3ozTXY5UVYzTmY5M2hYN0pl?oc=5",
+    "time": "Sun, 06 Dec 2026 23:27:20 GMT",
+    "important": false
+  },
+  {
+    "category": "Real Madrid",
+    "team": "Real Madrid",
+    "team_fa": "رئال مادرید",
+    "title": "Arsenal vs. Real Madrid preview: Prediction, date, kick-off times, venue, how to watch Champions League match on DAZN - DAZN",
+    "summary": "Arsenal vs. Real Madrid preview: Prediction, date, kick-off times, venue, how to watch Champions League match on DAZN &nbsp;&nbsp; DAZN",
+    "source": "DAZN",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUzJNdWZDcTJqTGxCRlJjUHdWNHJ5cXhDcmZhUEs1czFac1JFUF9OVlRINFZGOGJWcHBjOFNNQ19yYWRkcUJRVFZDUkpZSXYyQlppS0pMQVFOc3dXX1ZNazJicnlSYVpWUHA1ZEJBTkU2aWtsRnZGTEhZMW9OQXgwbzBfNXhsLXpPZkpWWFBaYW9Wc2pUYnVqTndPZlVlRUh6S1Z6RDMzQ2JKRzFnVVJ6QVpiXzNaY09fTzVqTmw2aG0ybk5fU1dJc3NKYlpoUQ?oc=5",
+    "time": "Sun, 06 Dec 2026 23:25:40 GMT",
+    "important": false
+  },
+  {
     "category": "Atletico Madrid",
     "team": "Atletico Madrid",
     "team_fa": "اتلتیکو مادرید",
-    "title": "Atletico Madrid 1-2 Barcelona: Fermin double sees leaders come from behind to beat Atletico - BBC",
-    "summary": "Atletico Madrid 1-2 Barcelona: Fermin double sees leaders come from behind to beat Atletico &nbsp;&nbsp; BBC",
-    "source": "BBC",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TNXZSUThBWjRPUzFJaHcwUjQxNHRWUVI4cVV5Mm0zRDFVYjdBdGtMM3JzUWZWdDIzeEVDWXZncDNmWjBmRXUwSkZoaWVHZzdJYk0tekNKVnFjMHFJbXcyYktnSQ?oc=5",
-    "time": "Sun, 08 Nov 2026 08:00:00 GMT",
+    "title": "Ezzalzouli strikes at the death as Betis beat Atletico 6-5 in thriller - Reuters",
+    "summary": "Ezzalzouli strikes at the death as Betis beat Atletico 6-5 in thriller &nbsp;&nbsp; Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTmpVRGxvRlVCMEZDdUxkTTBMb1dVUmFhVUhlT09GSnRtRmthUm1BdWktYVktcmNuczBqM0xicklEQ2pmVXgtakVxeVV3WE9pM2NGZnZFc0J4NUJ6WW9mdVV2cDBUY19tRDM4ZVY4bnpMRTdzQkdNc1NtblRTUnF2aWxjU0J3aWR6VHpRMl9MMWpMSFNGYmx3SDhRYnFkbmtZWXFoWXpEeWdyajRNQnhNVw?oc=5",
+    "time": "Sun, 06 Dec 2026 23:14:38 GMT",
+    "important": false
+  },
+  {
+    "category": "Atletico Madrid",
+    "team": "Atletico Madrid",
+    "team_fa": "اتلتیکو مادرید",
+    "title": "After his remarks on Yamal, Messi, Cristiano and Mbappe, Atletico Madrid president hits back hard at Simeone - Goal.com",
+    "summary": "After his remarks on Yamal, Messi, Cristiano and Mbappe, Atletico Madrid president hits back hard at Simeone &nbsp;&nbsp; Goal.com",
+    "source": "Goal.com",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUE52b1B1Y1BPSjNLbERTWUdyU09aQlc3RXdiczVpMGMxbm1aVFQ4WGlqUXZLbm5CZjY5bmRfTmlwbHd2RV9ibC1kd0l3QmZ3SXh1YzFVVHpQalkwVmt6bXBHdVp5Yl95UlpSQnEzVW9hSTRfR2I3LV91T0pDejFPVGU2dU9scDB1eU9hS2pfcll3NXk5UTg5c3BTYVBJb0EwbXUzQkhjSmJ4RWc5djRqZ3hNcUIzSl9JaGN0ZmVHdmJObzVOWVluTC1zbnVnMy1ub0RndXIzTGRPX2k5MEp2TktEMW5wNEs2M0E?oc=5",
+    "time": "Sun, 06 Dec 2026 23:00:38 GMT",
+    "important": false
+  },
+  {
+    "category": "Bayern Munich",
+    "team": "Bayern Munich",
+    "team_fa": "بایرن مونیخ",
+    "title": "Uli Hoeneß makes Bayern Munich’s 2028 Champions League ambitions clear, but isn’t planning a spending spree - Yahoo Sports",
+    "summary": "Uli Hoeneß makes Bayern Munich’s 2028 Champions League ambitions clear, but isn’t planning a spending spree &nbsp;&nbsp; Yahoo Sports",
+    "source": "Yahoo Sports",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc2EyZFZiLV85NzhkVUtfRGlNTmltRUdQN3dZdjJaVDh2OGtHa25seW5OV0t3X2lDcG5pTkJKc2t3a2VpY1hWUmpyZEd6YlNJUzFjNG5USFFIc0VXWVZYVTVsZDRPSkc3djlndHBwTzk0RHFSMmt1VEdTQ20tOVJqb2VNSy1FMXd3UGVBUW5B?oc=5",
+    "time": "Sun, 06 Dec 2026 23:00:00 GMT",
+    "important": false
+  },
+  {
+    "category": "Paris Saint-Germain",
+    "team": "Paris Saint-Germain",
+    "team_fa": "پاری‌سن‌ژرمن",
+    "title": "Aston Villa vs Paris Saint-Germain - Nine.com.au",
+    "summary": "Aston Villa vs Paris Saint-Germain &nbsp;&nbsp; Nine.com.au",
+    "source": "Nine.com.au",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMWl5ZGxGRFNxdDY1cmY3NDR3NTlCUXZDTHVYNEY3M0VwLVVtM3lrMldHLWhJNUhqdE9PWWNLdFBaMXhNRHprcDlEc2lfRzh4Y0FGMFhPMVdvT0w1MnlITm5rSlRlUl9Md1ozb3libXNjYlA5T19IUFpMMGlYOTNOYXJHNUZXZ2luX2hQd0EycW1SbFZEMDdCWHJybk0?oc=5",
+    "time": "Sun, 06 Dec 2026 22:56:28 GMT",
+    "important": false
+  },
+  {
+    "category": "Inter Milan",
+    "team": "Inter Milan",
+    "team_fa": "اینتر",
+    "title": "Football Live Scores: Borussia Dortmund vs Inter Milan, UEFA Champions League, 2026-27 | Nine Wide World of Sports - Nine.com.au",
+    "summary": "Football Live Scores: Borussia Dortmund vs Inter Milan, UEFA Champions League, 2026-27 | Nine Wide World of Sports &nbsp;&nbsp; Nine.com.au",
+    "source": "Nine.com.au",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQzhVRENVNG5wNnFBYXdva0tqMThTXzkwb0RYUVBqSmx5ZFo2dEh0bWlMVzYycnlZczZYT2hONFQ1cHZLb3JlaVRCRktkTUIzOWUtVkkwWUlQMmRGT0x2Ry1KR3l0RTUzcWVEN1BxTlJkakJrMXBKdGkydlBqYkVwTEZYOFJGSjA0d3JRWlVoNzY3Skx0TklXa3Jn?oc=5",
+    "time": "Sun, 06 Dec 2026 22:56:22 GMT",
+    "important": false
+  },
+  {
+    "category": "Arsenal",
+    "team": "Arsenal",
+    "team_fa": "آرسنال",
+    "title": "Arsenal boss Mikel Arteta defends Gunners' five-match winless run amid calls for signings in January transfer window - Sky Sports",
+    "summary": "Arsenal boss Mikel Arteta defends Gunners' five-match winless run amid calls for signings in January transfer window &nbsp;&nbsp; Sky Sports",
+    "source": "Sky Sports",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPYmRIb3dxclRybXc0b1R0cEp6VUxJT2hYSnpEb2tqeGNlOG5SY1B4SmdzOERYTzZPTENod0M2SnFRcmdpallzQW9EWG1WZEtqc3dNVFRKZ2xTdVN1dDBETE8wcHlrQnVHdkdwRTdLcW05NXg1RUVUSF9kOGg5czRCbXFlVWFiTUg3bzJmc01teFBiaEhfanY1bXgyWlZiVkhJOWp1WFZwU0d5bTh4dmZDeGtGUVloY0ZWdkdrYWVDRTgtcm41UlRFWk5KQTh5U1BZdXFPSTNxdDFzMzBHdTJVN3ZhSGRlLUhrWmxmeW16cjBwZHZIMTFr?oc=5",
+    "time": "Sun, 06 Dec 2026 22:54:14 GMT",
+    "important": false
+  },
+  {
+    "category": "Paris Saint-Germain",
+    "team": "Paris Saint-Germain",
+    "team_fa": "پاری‌سن‌ژرمن",
+    "title": "Aston Villa vs. PSG preview: Prediction, date, kick-off times, venue, how to watch Champions League match on DAZN - DAZN",
+    "summary": "Aston Villa vs. PSG preview: Prediction, date, kick-off times, venue, how to watch Champions League match on DAZN &nbsp;&nbsp; DAZN",
+    "source": "DAZN",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNElnemZUaWF0RkxVVUhkamx0RlVRWmR4ZkZEdUpWZXFCQm5BUjFBaExlTGlpQTA3RXRBbWd6MVF0QmVaZFBMbUdoNDlpVGEtMFUwb1ppSHh6VzZiQzJCN0U3cXB3UmpSaGxEVmFwandla0ZJLXpQLXdtMjY2dXkxY2c1WTFEUi1LYkpWbEgzM1FUZE5qRWZCWkNHUTZTQ0l3dV9sMzhueDU1ZlVEQnRCMlRTM1B2ejBKOUZfdXpfMUVhVktUdEU0a0J3?oc=5",
+    "time": "Sun, 06 Dec 2026 22:53:12 GMT",
+    "important": false
+  },
+  {
+    "category": "Tottenham",
+    "team": "Tottenham",
+    "team_fa": "تاتنهام",
+    "title": "Gary Neville wants 'ridiculous' FA rule scrapped after 'embarrassing' Tottenham decision vs Arsenal - SPORTbible",
+    "summary": "Gary Neville wants 'ridiculous' FA rule scrapped after 'embarrassing' Tottenham decision vs Arsenal &nbsp;&nbsp; SPORTbible",
+    "source": "SPORTbible",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdEhJVnRsajBHVlp0LV95NEJVRVZrbElHdzM5cjNxVjBJWUlhTG93ZV9KVmN4Z3JwYjh0S29XbG55YkN4NmpHUUl1cTFtb1JReC04elJZQ1BaenBOYVRtaXlpMFJYQm5XY1MtYkV1eTRjNHN2MG1fWjFGZ3FhRWIwd2hBbUdMdllicS1RQmEwU1NPN0phaU9USHh4QjUzZzhyX0E3UFh6MzJwVEl4YUFOVkdJOA?oc=5",
+    "time": "Sun, 06 Dec 2026 22:50:03 GMT",
+    "important": false
+  },
+  {
+    "category": "Al Nassr",
+    "team": "Al Nassr",
+    "team_fa": "النصر",
+    "title": "Cristiano Junior trains with Al Nassr first team again under Ange Postecoglou - 懂球帝",
+    "summary": "Cristiano Junior trains with Al Nassr first team again under Ange Postecoglou &nbsp;&nbsp; 懂球帝",
+    "source": "懂球帝",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IYk81R25RZkh2M3E5dTZ6YW9UQnFJSlpyX3Ywem5mMF9VUXRZYTBWZkJRTXlJdi00SENiN3NyMVVQMHNuVk05bEZBZFl0QlE?oc=5",
+    "time": "Sun, 06 Dec 2026 22:47:00 GMT",
+    "important": false
+  },
+  {
+    "category": "Borussia Dortmund",
+    "team": "Borussia Dortmund",
+    "team_fa": "بوروسیا دورتموند",
+    "title": "Borussia Dortmund have won just one of their last five games against Serie A sides - 懂球帝",
+    "summary": "Borussia Dortmund have won just one of their last five games against Serie A sides &nbsp;&nbsp; 懂球帝",
+    "source": "懂球帝",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5aRFpldU80ZHBkdzZULUxoSjZKYzhNZHJzV2daeXROQVFOLU4yM2F4S1U2OHlHZVF0VGJBWF9EMDY1NnFObUdyMzB3RUlmNzA?oc=5",
+    "time": "Sun, 06 Dec 2026 22:47:00 GMT",
+    "important": false
+  },
+  {
+    "category": "Atletico Madrid",
+    "team": "Atletico Madrid",
+    "team_fa": "اتلتیکو مادرید",
+    "title": "Atlético 5-6 Betis (Dec 6, 2026) Game Analysis - ESPN",
+    "summary": "Atlético 5-6 Betis (Dec 6, 2026) Game Analysis &nbsp;&nbsp; ESPN",
+    "source": "ESPN",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtNGZUR0t1cVQtRHFRanY2a3NydksxSzRvR3NBODl4Z0dSRzZMY3ZRaDhib1AtMUdXTjI5Y19NZ0U5azAzOF9FcUoxeUo3RWUycTAzNDZtdkU0dFp6cGpkMEhEbw?oc=5",
+    "time": "Sun, 06 Dec 2026 22:39:08 GMT",
+    "important": false
+  },
+  {
+    "category": "Atletico Madrid",
+    "team": "Atletico Madrid",
+    "team_fa": "اتلتیکو مادرید",
+    "title": "Ratings: Atlético lose stunning 11-goal thriller to Real Betis - Into the Calderon",
+    "summary": "Ratings: Atlético lose stunning 11-goal thriller to Real Betis &nbsp;&nbsp; Into the Calderon",
+    "source": "Into the Calderon",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYi1kdW9KY1dteHY4UzE5M3FMeXF3aFFCRjl5RHZDRWdPaUJ1SE45bnR4RjRKWXNUVmxTeTJBRUxUck1NcVE5UF93YmVEd1ZNRVBJc0VzVHNMX0x0c2lXQmRtOU10ZTJWYTRFcW8zVlhCYmthVkc5SnlIcnlRLVVkcTNwV2J3ckdOR3lQRVV4UW1id2xPNU9WcUhUa0tBVkw4dFNRQV9lNGJWRDJ0Mm4tbU5iQ2lFdXo4?oc=5",
+    "time": "Sun, 06 Dec 2026 22:31:23 GMT",
+    "important": false
+  },
+  {
+    "category": "Liverpool",
+    "team": "Liverpool",
+    "team_fa": "لیورپول",
+    "title": "Barcelona join Arsenal and Liverpool in race for £60m-rated England international - CaughtOffside",
+    "summary": "Barcelona join Arsenal and Liverpool in race for £60m-rated England international &nbsp;&nbsp; CaughtOffside",
+    "source": "CaughtOffside",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZEZ0dW96WGkwYzRWdEpMQnhtQnFVZXVtcjZ2eExUYXB5TV9zNThvV3RHOUNqVkhUcDJlUGJlTUVuSk51dHdIakxISWc0X1BiZU1hVmhNelFqRHVNN1NvcEk3RnZVYmZVVG1SVHhDN1V6YnRRQXJCbkRMUVpTcTlab0swdzdCalBia2t5aFRQUER0cTBXZk1VajZWcTZxd1JodktNNmxGMEtEOXcySUxLMVQ0ODRjekJHcHVFZGdRTdIBxAFBVV95cUxNV1pGT2Y5NGVfT1NkZ0ZUd1JwUDMwZU10Q2ZQNU5ibENTQ0FRYTRJRjhRcmx2bE9iclR1OWlxM2laNVRZbVM5Zlo5bk9GMl9abEJrSXQ0QmdfZ2pDbHNxWUtQZDBhcG1xWFJNYmNvUEVhdVpQaTN2V0ppY0ktc19iUUJmWFM4NjdIS2ZBRGg1b1J5aERqNG0yanFwRmQ4REpVS3VNblQ0UExINUZlc0dCck9Na2ZrZGllQUJxMFZwcllvbWVJ?oc=5",
+    "time": "Sun, 06 Dec 2026 22:30:30 GMT",
+    "important": false
+  },
+  {
+    "category": "important",
+    "team": "",
+    "team_fa": "",
+    "title": "England coach Thomas Tuchel says ‘endless’ football a key issue for players’ workloads - The New York Times",
+    "summary": "England coach Thomas Tuchel says ‘endless’ football a key issue for players’ workloads &nbsp;&nbsp; The New York Times",
+    "source": "The New York Times",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ1NfOVV1amlPTFMyRjlBQTl6UnpNN0tYNnBaUFlvWFZBV2ZyN3RzWGRvQm9GYWk5TUI2Q3JIWDhSU0JYX0s0d1BPbXpNaFNOaWpneUM3b2V5MXUyS1pkR2VHaDJ4Z1ZqaFFUaFNnYnp2X2pfekg2TmNkZGtfTkQzMmdDdERqeE1sN3RoaWJQdmNvQQ?oc=5",
+    "time": "Sun, 06 Dec 2026 22:22:25 GMT",
+    "important": true
+  },
+  {
+    "category": "Borussia Dortmund",
+    "team": "Borussia Dortmund",
+    "team_fa": "بوروسیا دورتموند",
+    "title": "FEATURE | Three things we learned as Borussia Dortmund beat Schalke in the Revierderby - Yahoo Sports",
+    "summary": "FEATURE | Three things we learned as Borussia Dortmund beat Schalke in the Revierderby &nbsp;&nbsp; Yahoo Sports",
+    "source": "Yahoo Sports",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQkNYZ3IyLTc4M1lET24wYkdlU0l4WjdCdFdEdnRacjR3dm9teG5TY1pFZkF4VUQ2akJyUWJJX0dUaWxsdjZDOHA2dTFfTy01RDVPanBIM1Z5VzFaeEZLSm9kUk44NzNNekw2X2h3TjhJemtPZlZsYWNKOWZQcHJfNXJ3Mk5MaVlnU1lUQWhQMnlKXzd6M1lqag?oc=5",
+    "time": "Sun, 06 Dec 2026 22:17:00 GMT",
+    "important": false
+  },
+  {
+    "category": "Bayern Munich",
+    "team": "Bayern Munich",
+    "team_fa": "بایرن مونیخ",
+    "title": "Bayern Munich may have an answer to its Harry Kane backup problem in Noah Codjo-Evora - Bavarian Football Works",
+    "summary": "Bayern Munich may have an answer to its Harry Kane backup problem in Noah Codjo-Evora &nbsp;&nbsp; Bavarian Football Works",
+    "source": "Bavarian Football Works",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdkNvTmZPSWR2SHpJVE95T0ZGNzZsVXhmYm5LQUE1OFJiUTA2dVppTk9RaEpxUWlfeXBBWm5TNHdfUUU3eDZnQjZyMVU3RVd1ZHhLeEhvcjFXRGo4Z08tM2xSQkpabW9wRVpFc1pPNHBXd0hWeFlYZGoydDVlaDY5Y2VzRGQxQVFQZGFqVFRVUlhjV3NrWUNpdGRSNE5Lc2otbENDX1ZnSDQzanhSY3FVaG1QR3BPamZ3YjZPbVhQV1A?oc=5",
+    "time": "Sun, 06 Dec 2026 22:15:00 GMT",
+    "important": false
+  },
+  {
+    "category": "Atletico Madrid",
+    "team": "Atletico Madrid",
+    "team_fa": "اتلتیکو مادرید",
+    "title": "Atlético Madrid lose 5-6 (!): winner comes in 99th minute of extraordinary clash - Goal.com",
+    "summary": "Atlético Madrid lose 5-6 (!): winner comes in 99th minute of extraordinary clash &nbsp;&nbsp; Goal.com",
+    "source": "Goal.com",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbDJFZ1M2eGpob0xOcWtEQnZFYVRWalJhaWpGdFFVMkpqTThQNHdhNGUwX0JoVUtRMEF5YWl4aUpqclkwMnhGNUU0eG9xNTY5cm9LOUdnM2Z5U19JUEFoVzM0MVhBV2YwQ3EzWnZ6cVNQUDk2ZkJwSmkxaklTSUQ0amdjUWY0ZXJkMUcwRDZjTWljWk5DMW5HajQyT2l0Ny1lNEpkdmVGbHcydEtXOVB3YkxXcldpSlM3MkZ4djF5MW9Jdw?oc=5",
+    "time": "Sun, 06 Dec 2026 22:09:18 GMT",
+    "important": false
+  },
+  {
+    "category": "Real Madrid",
+    "team": "Real Madrid",
+    "team_fa": "رئال مادرید",
+    "title": "🤯 Atlético Madrid & Real Betis play out crazy 11-goal thriller - Yahoo",
+    "summary": "🤯 Atlético Madrid & Real Betis play out crazy 11-goal thriller &nbsp;&nbsp; Yahoo",
+    "source": "Yahoo",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzY2tveFp1SElicDV4NnRnNHdSNk04V2VJdGRWZXBTRE5lelY4WmV3cUZpUHRZT3VTZGFwSFJkNG1yUHJWdHRXUi1TNjhTNC1sZjhmWFNXQ1puTWVxblBJSDNnQWZvckY1M3JidVA1d1ZMUWxVSkV4UU9sMllZQk0?oc=5",
+    "time": "Sun, 06 Dec 2026 22:09:00 GMT",
+    "important": false
+  },
+  {
+    "category": "Al Nassr",
+    "team": "Al Nassr",
+    "team_fa": "النصر",
+    "title": "Under European watch: Al-Nassr prepare 'little Ronaldo' - LiveScore",
+    "summary": "Under European watch: Al-Nassr prepare 'little Ronaldo' &nbsp;&nbsp; LiveScore",
+    "source": "LiveScore",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRUtpTF85MG5EUElyT2JMdVgxcUhReXZpdm5MWGgwVVhjQmNLSXFCQy13UXdWVVBGV0tPd0RPU19sV2tlMnU3MzhNT3BCanlxQlcyNnl3Q19uMEcxS3l3Nlp1ajh0TFZaQ3BLSm51bGpRajNXbHdqbDVpMWM1RFFrV3N3WVpxb2RzVUEtRDZjTVh6bC1uYV8wbXVLck85cmlObmdYM3BkbWpkZw?oc=5",
+    "time": "Sun, 06 Dec 2026 22:00:54 GMT",
+    "important": false
+  },
+  {
+    "category": "Liverpool",
+    "team": "Liverpool",
+    "team_fa": "لیورپول",
+    "title": "It's happening, Liverpool now ready to sign next Fabinho - Anfield Watch",
+    "summary": "It's happening, Liverpool now ready to sign next Fabinho &nbsp;&nbsp; Anfield Watch",
+    "source": "Anfield Watch",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYjhTRGloQzJqRDdwc0Ywcm83bzBLcFRQNVlTVmJCdUgwSlFsTVNKejVBLWctemZZZXdaVHplLXFVelBaX3BjS0UtaExPU0ZTTU9oQ3dINFYzWFkybnM0U3lhaWt3Y3g0MndaZlRPbUlJSnhjU2pxMW5kX3M4RWIyQkt3R2ZkRzlnZG5jMTlmVDB3Q0E3aTJPYi1SZDRsSEtOLTQ3aEVlaw?oc=5",
+    "time": "Sun, 06 Dec 2026 22:00:00 GMT",
+    "important": false
+  },
+  {
+    "category": "Bayern Munich",
+    "team": "Bayern Munich",
+    "team_fa": "بایرن مونیخ",
+    "title": "Bayern Munich starlet Tim Binder open to January loan - Bavarian Football Works",
+    "summary": "Bayern Munich starlet Tim Binder open to January loan &nbsp;&nbsp; Bavarian Football Works",
+    "source": "Bavarian Football Works",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMXUtYnZWcUtPbTcyUWVxRUtnc18xaUtjajVmTWxnQzIxRHZuSnZ3VFJodjJ6VjZkTkU3Zk5Ua0haVVVmbjk5Nl8zdFMwZ3NLdXlneDBjV2M4NlkwTTBoT3hSMEpRUjc1VVRJbVdGai1jclVXbnlPNG9oRFE3clRLTk1wdEMyeWNMLUVYSGl3QTRpaFR2dm1NM3d5Z1pibzJYLVM2T1pmVmpTVDRoUWQxMjMwaTVoc3R4dlE?oc=5",
+    "time": "Sun, 06 Dec 2026 22:00:00 GMT",
+    "important": false
+  },
+  {
+    "category": "Arsenal",
+    "team": "Arsenal",
+    "team_fa": "آرسنال",
+    "title": "Arsenal: Arteta told to stop ‘punishing’ Dowman as Williams-Barnett proves what could be - Football365",
+    "summary": "Arsenal: Arteta told to stop ‘punishing’ Dowman as Williams-Barnett proves what could be &nbsp;&nbsp; Football365",
+    "source": "Football365",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV0JZc1QxQW9FLVhtUk1JY0ZGTHdmRFpXbG91cmdaSmtEdjBPc2J1aHpKUTdETUYzdTNjS3MyS3M0R2o4bnZkREVxbGFJdWpYY3JLS3pDdHRQRkd1SlhENGh1V0c3VWJvUDVFdWZIWDNSdmZ6eUV3RU9sbVd5WVpsMEF3Uzk4YjFNSmtIZUY1WVZoeExCRzVLN1ZibnpuVmtJZ3U4aktR?oc=5",
+    "time": "Sun, 06 Dec 2026 21:56:45 GMT",
+    "important": false
+  },
+  {
+    "category": "Borussia Dortmund",
+    "team": "Borussia Dortmund",
+    "team_fa": "بوروسیا دورتموند",
+    "title": "Younes Ebnoutalib plays down interest from Bayern Munich, Borussia Dortmund - Bavarian Football Works",
+    "summary": "Younes Ebnoutalib plays down interest from Bayern Munich, Borussia Dortmund &nbsp;&nbsp; Bavarian Football Works",
+    "source": "Bavarian Football Works",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcVJiMWJQaFEwNW9yNlR5QXdQcjVMRHdTaVJTeVF0OUZWNV9qbkZXaVM3UjE0ckM0VkRtb2s2MHBJYlhLWXozM1dQS2RSc3BsREhSWVo1eGhtS3FkN3hqLTRpem9MVTFpQS00MlpqWW0xNGh3RkJlNjRtSWNEVkVZQnV6cS02RkRmQV94M084N0lSMXpLRkx3UUFlbmp6aGl6VHhodWdWcHVqVUg4YjBtNUx5SkU5a1N0cmxyVWF5RG5IQ1RicWx2bHY2REVHYm13YjMyUTlxazYyRk1icnQ2aEpqR3o4NDc1THc?oc=5",
+    "time": "Sun, 06 Dec 2026 21:45:00 GMT",
+    "important": false
+  },
+  {
+    "category": "Liverpool",
+    "team": "Liverpool",
+    "team_fa": "لیورپول",
+    "title": "Four Liverpool Women Secure World Cup Qualification - The Liverpool Offside",
+    "summary": "Four Liverpool Women Secure World Cup Qualification &nbsp;&nbsp; The Liverpool Offside",
+    "source": "The Liverpool Offside",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaFJmUUxxX080ZFVGaFBNdlBNeHhBUHVaME1LazRQMVJTZWlQcU1KamlHT0g3NWQ5b01XcU1aXzdwaG15MmVGU1F2M1pqbkdvX2x2RkoyaWItLTdfdXNwanlnMmdaTVFweERyLVlUWFVNaTJaUjlwMlRtQ2hBUGoxTkg1M3VHa1R5OS1SZVp3TFVDNGpUbmpReEczejY1MHpsNFJkSl9sanVlSE9sMmJzN1VyeXlSWllSSnFIRnlyYzBDbWpsalN2dWFoRHViam1FR3MtRm01d3hYQzd2RXFlV29HMmtuRVE?oc=5",
+    "time": "Sun, 06 Dec 2026 21:42:58 GMT",
+    "important": false
+  },
+  {
+    "category": "Barcelona",
+    "team": "Barcelona",
+    "team_fa": "بارسلونا",
+    "title": "Barcelona breathe injury sigh of relief before Man City - Get Spanish Football News",
+    "summary": "Barcelona breathe injury sigh of relief before Man City &nbsp;&nbsp; Get Spanish Football News",
+    "source": "Get Spanish Football News",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbTB6Z3ZRY1BZbExjNzlYci13aG1oYnZ6a1JUQTJLdXFFODdla0JpS0lPdVBaRmduenU3Sjk1YmRMUlBLVk1zWTVDR3JuY1pmbkNqOGVsU3lSanoxMGQ1bDhOY1pDaGlWelBfdkFrS2JIaUd5Qjg2c2xqTFNhUjBNblExNzVWZ0Fxa0phaGh6bE4wNEk?oc=5",
+    "time": "Sun, 06 Dec 2026 21:30:00 GMT",
+    "important": false
+  },
+  {
+    "category": "Juventus",
+    "team": "Juventus",
+    "team_fa": "یوونتوس",
+    "title": "Press room | Comments after Juventus-Udinese - Juventus.com",
+    "summary": "Press room | Comments after Juventus-Udinese &nbsp;&nbsp; Juventus.com",
+    "source": "Juventus.com",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZUhUV2ExNXZEZlNpSHk5b3EzRVNoZ2U3M29ldHNjczlQM2JSdUVWU1BNeTZGd2FWNXlXZ1VFX19lNFBDb0NlS0IzV2M4M2Rsand2YTlLcXlJOTBUdHkybDZUWW1teXVBQUVYQXRKTXFxU0VEdW5qcnZCaVh5bG8zM1Bsd1pGNnZXcWVXeEpaYXhxSHdq?oc=5",
+    "time": "Sun, 06 Dec 2026 21:25:40 GMT",
+    "important": false
+  },
+  {
+    "category": "Arsenal",
+    "team": "Arsenal",
+    "team_fa": "آرسنال",
+    "title": "Highlights: Tottenham Hotspur 1-1 Arsenal - Arsenal.com",
+    "summary": "Highlights: Tottenham Hotspur 1-1 Arsenal &nbsp;&nbsp; Arsenal.com",
+    "source": "Arsenal.com",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRzFuUGQtcUhKb1RSekZMbWx4NUtJVXFfTlpQNVBlNS1sTlRadkd1akoxMEhoRWtlc3ctMkpSX0dmNUtmUnZUM3VPaEdINmE4UDRPRm1rdllBdlZmcXRIR1QxRmFBeEs5X1VWcFZiNEx5STVWa2JkMGxnc2NXNElaelR2SXhfOW1UR2c?oc=5",
+    "time": "Sun, 06 Dec 2026 21:22:39 GMT",
     "important": false
   },
   {
     "category": "AC Milan",
     "team": "AC Milan",
     "team_fa": "آث میلان",
-    "title": "AC Milan vs Parma: Italian Serie A stats & head-to-head - BBC",
-    "summary": "AC Milan vs Parma: Italian Serie A stats & head-to-head &nbsp;&nbsp; BBC Preview: AC Milan vs Parma - prediction, team news, lineups &nbsp;&nbsp; Sports Mole AC Milan vs. Parma: Live updates and commentary from the Serie A clash &nbsp;&nbsp; SempreMilan How to Watch Milan vs. Parma for Free? Start T",
-    "source": "BBC",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HLTEtalk1UVFpMUtlSzZqblZXSjROUlZLYjNCOTVGVmRTU0xpVGR4MnpMSEZkRUV2UDZFSVBBWC1qYXh3NkJ1WVJEcVA2ekRuZ1l0ZUlNQzNPUGpQWFNYdnptdw?oc=5",
-    "time": "Sun, 06 Dec 2026 21:10:20 GMT",
+    "title": "Rabiot injury scare for Milan, at risk for Sunderland and Napoli games - Yahoo Sports",
+    "summary": "Rabiot injury scare for Milan, at risk for Sunderland and Napoli games &nbsp;&nbsp; Yahoo Sports",
+    "source": "Yahoo Sports",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObUdOeS1FX3plUXo4Q1Q0WHFTMlprVXlabkQ4WEo2UXZOSlNwQXk3NU4tZmVNdTBQM2o5dHpyS0ZCdDFmUEd5aGRlWlBWODJ1Q3FwZXc0aDZUVTA3SDN3b3NfVjhoSTloc2xLdjlScG0yTkRZUnpDYVpQSTZ5dmJaUmUyRWpoaG1Cajg4S0dpZw?oc=5",
+    "time": "Sun, 06 Dec 2026 21:22:00 GMT",
+    "important": false
+  },
+  {
+    "category": "transfers",
+    "team": "",
+    "team_fa": "",
+    "title": "Michigan Football WR Set to Enter Transfer Portal. - Sports Illustrated",
+    "summary": "Michigan Football WR Set to Enter Transfer Portal. &nbsp;&nbsp; Sports Illustrated",
+    "source": "Sports Illustrated",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd0FJdGk0U0E4ZzRqLXBJTzRQaWg1empsN0J5WklnSHRNcTF3blJHS3ZLdGdNVWJzcnBzYjcycldWQzRnMXpPYmZzR0IyaF9lZms2OXNBZGxPTXZCRWxvRlUxc05CTWtCN3EzN3hreDRTWUpZV0ZYb09SLUhqR3JDeGVKdlNrTUo0TGYwM1U5UUVvVEJDd3FQRUpR?oc=5",
+    "time": "Sun, 06 Dec 2026 21:21:53 GMT",
+    "important": false
+  },
+  {
+    "category": "transfers",
+    "team": "",
+    "team_fa": "",
+    "title": "Michigan football transfer portal tracker: Who's coming, going at U-M - Yahoo Sports",
+    "summary": "Michigan football transfer portal tracker: Who's coming, going at U-M &nbsp;&nbsp; Yahoo Sports",
+    "source": "Yahoo Sports",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONFBYRU1lR0pqSkRmYVRXX0p3VllJOXI2TWhSekhQdFVsUWtxc2pLVVZPdWRMOGhVLVl6MU5NR2RaU0FpQ2N6SENqSTRiSEZBdzg0WkRlWlJGY1VtN3hpQktBdHNpcnkwQTkwZFdfeVFQUUpPdTFzVHlScHhJYVVaVTR5ZHdILXpNMnZ2WEM2SzU5M21oYlc5N2JPb0paNWRKYkRLWk93SE9mMVE?oc=5",
+    "time": "Sun, 06 Dec 2026 21:10:01 GMT",
     "important": false
   },
   {
@@ -495,25 +825,47 @@
     "important": false
   },
   {
-    "category": "Borussia Dortmund",
-    "team": "Borussia Dortmund",
-    "team_fa": "بوروسیا دورتموند",
-    "title": "Borussia Dortmund condemn violent clashes - Yahoo Sports",
-    "summary": "Borussia Dortmund condemn violent clashes &nbsp;&nbsp; Yahoo Sports",
-    "source": "Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRjV2bXNBQWgxdGtvcTFWNnhvZ1pYLW1sbXU1THhaTnlhUzhpd1FfRTB6NmthU2hUTXpfb2J3LS1QQ1RkWG9fb1QxLVZUTDhsTFJ0ajlfZGZxODFZREFoNXZqQ3RHd1VTVFk3MDNzQ0NCY0Y3ajNCaVVtMm95aE5LUzhGMDNvMUd5aUxHeXNTbndJcXJjWVBMbnREb1pPZw?oc=5",
-    "time": "Sun, 06 Dec 2026 20:50:00 GMT",
-    "important": false
-  },
-  {
     "category": "Manchester United",
     "team": "Manchester United",
     "team_fa": "منچستریونایتد",
-    "title": "Man United news - Pochettino's message as 7-star transfer shortlist emerges - Manchester Evening News",
-    "summary": "Man United news - Pochettino's message as 7-star transfer shortlist emerges &nbsp;&nbsp; Manchester Evening News Manchester United protests: Co-chair Avi Glazer says he 'doesn't blame' fans for frustration &nbsp;&nbsp; BBC Man United stormed past Coventry, but one win won't stop fan protests &nbsp;&",
-    "source": "Manchester Evening News",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLXJSVGc1OWhtRFZwX3FjNmpmaXVpMmRocFlPODBoT2t4Q1M3RFBteUw2Y3JLNGFtcmpJR0lYQ0NtUGZ4Zzc0czJ3VFpfQ2FiOFMzaDU3NG93NmNoektkUUlLV19obUh1T3cyaHVjVTlfUUFFWnFSTFdaWExHaDROZXRKLWc3S2had2I3OTl3dDN6dFdQb3hmZldiaS1XMUhUdkV4M1plV2QtVTFHQWtla1dNOA?oc=5",
-    "time": "Sun, 06 Dec 2026 20:47:01 GMT",
+    "title": "Mauricio Pochettino finds winning formula with Cunha, Mbeumo and Santos - The Times",
+    "summary": "Mauricio Pochettino finds winning formula with Cunha, Mbeumo and Santos &nbsp;&nbsp; The Times",
+    "source": "The Times",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUmFCZ1RYSVRCd0FXVWdvQkVOaVl3bWZjMDFIWW1Na1pPWXdTVlNnRnZIYzczSEF0MUJJUHpHU2xfNzBkaG95RWJMcURPcFgzSlZWbko4U2YydDFRWnN3Wk5WdjRqbjAzUXRDSGk1LUZDeTg1SEVwRVlBY3RwRlVpVFBReEJpeUdUcHRPRlkzZTA4SklUc2lma0c4V2VJeWlIekVzQy1pcDlTMU53dUZzSkNoNWxndw?oc=5",
+    "time": "Sun, 06 Dec 2026 20:55:13 GMT",
+    "important": false
+  },
+  {
+    "category": "Real Madrid",
+    "team": "Real Madrid",
+    "team_fa": "رئال مادرید",
+    "title": "Arteta eyeing end to five-game run of draws against Real Madrid in blockbuster - Flashscore.com",
+    "summary": "Arteta eyeing end to five-game run of draws against Real Madrid in blockbuster &nbsp;&nbsp; Flashscore.com",
+    "source": "Flashscore.com",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMTEwQWFjZTNVX25OTFpTT3lLNlphdVdoQWJyX3E5UnVTR2hDQk1VZW01UHBnVmZOR19xQjVpUXc1bGJMaVhCaGI4YjVpdk9tRkotdmd5SlZTSkRrbTA3UlotV3ZpU1BwcFR2c2NObEstekxMaXNRQjRJOTJXQVprS2lFMGUwanJBYTRObXlmSzMzZ3BuY3h1Z0Y1NGNBdldyZ1N2U0xlQ0JLa2pqajVTUTNQb0g1S0Jma3VVc3Q5cUdDRXQ3cVE?oc=5",
+    "time": "Sun, 06 Dec 2026 20:51:50 GMT",
+    "important": false
+  },
+  {
+    "category": "Paris Saint-Germain",
+    "team": "Paris Saint-Germain",
+    "team_fa": "پاری‌سن‌ژرمن",
+    "title": "PSG preparing €50m January bid for Barcelona star - Yahoo Sports",
+    "summary": "PSG preparing €50m January bid for Barcelona star &nbsp;&nbsp; Yahoo Sports",
+    "source": "Yahoo Sports",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRDBzLUwxdWx1b0xSTldObDAxMGNKcDVycGdGekdxOUVTTmMzbmVDM3RFMDJSeHRJZFFVSF9PTmVza205WDVtSmF4MnVsTk1yQTdNUDFKYURNX2lmVDNfMFFadTNkYUJEOFVINFFTMmdBdFRrWUhEaFJxSUYtX3piY2JOR1lmRHZGZVBfWjR3?oc=5",
+    "time": "Sun, 06 Dec 2026 20:46:00 GMT",
+    "important": false
+  },
+  {
+    "category": "Bayern Munich",
+    "team": "Bayern Munich",
+    "team_fa": "بایرن مونیخ",
+    "title": "Four Observations from Bayern Munich’s narrow 1-0 victory against Paderborn - Bavarian Football Works",
+    "summary": "Four Observations from Bayern Munich’s narrow 1-0 victory against Paderborn &nbsp;&nbsp; Bavarian Football Works",
+    "source": "Bavarian Football Works",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVkJBSjBqM3dvZEhvUlNzaE5EQjNpZjhZNkV3ZXY0RWRRVWFyQXNEZGdkUng5a0s0Z0JQMjlDczVLNTlKV2VTejl1NzVqT1RWRVlfU0UtZHhwcTBWRklHdVZjUHl4cXdtd0VRRklacWNPT0JISFFCZFY4bUNIYTJWTkp2cnlGUXBybXY4LWxVcUFnS19WSGtkWEo4bEg2Y3JOZ3VZQldjTVRLb3BOcXNxSnVkd3YwbVBXN3g0QnB1NXZHUQ?oc=5",
+    "time": "Sun, 06 Dec 2026 20:45:00 GMT",
     "important": false
   },
   {
@@ -528,117 +880,95 @@
     "important": false
   },
   {
-    "category": "Liverpool",
-    "team": "Liverpool",
-    "team_fa": "لیورپول",
-    "title": "'For some people Football is bigger than religion' - The Liverpool and Everton hearses giving fans a special send-off - Facebook",
-    "summary": "'For some people Football is bigger than religion' - The Liverpool and Everton hearses giving fans a special send-off &nbsp;&nbsp; Facebook",
-    "source": "Facebook",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOU3dYNmpCWHZmMXZNVUQ1R0ZTSUdsN2szSHJHOG1majJhT2J0eTlaZndhSDcyVWw5am9nS1ZkbTJYcVh6U1RJcFlBRFc4RU1LLXVZcGtpb0cweG1jY2pXbjhrdnVyS2trRFBGb3ZRWHFZcnpSeDFFN1BhR2pnS2w2MUZFOFlrRjdrUEp0UFllUVFScnJORUZQVFdnNm9CSm93c29ZV1RrLVlZRmR5MkRYdGNnVFpzVzl5Q01GVU5TWHdFb0o5bkxBSWt6d2lpX2xpcVRTQS0wMXppUWpFMzlv?oc=5",
-    "time": "Sun, 06 Dec 2026 20:37:25 GMT",
-    "important": false
-  },
-  {
-    "category": "transfers",
-    "team": "",
-    "team_fa": "",
-    "title": "Man City transfer news: Phil Foden facing fight for his future and could leave in January - Paper Talk | Football News - Sky Sports",
-    "summary": "Man City transfer news: Phil Foden facing fight for his future and could leave in January - Paper Talk | Football News &nbsp;&nbsp; Sky Sports",
-    "source": "Sky Sports",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TZmZIUmtyY3dUQzg4bnhkQUZpaTZsVTdPSktSVWhhNnZhLTQybXVQUnU5eVQ1MzFjc3dHMkRkbHV5bWZjSldxeFNkbzJtZ25KcGZWUmpubTI3aFBXbTZiQVlSempCZVNwQ3pZR0lvbFhBZw?oc=5",
-    "time": "Sun, 06 Dec 2026 20:32:54 GMT",
+    "category": "laliga",
+    "team": "Real Madrid",
+    "team_fa": "رئال مادرید",
+    "title": "Real Madrid have set a price to sell Vinícius Jr. in January - Get Spanish Football News",
+    "summary": "Real Madrid have set a price to sell Vinícius Jr. in January &nbsp;&nbsp; Get Spanish Football News",
+    "source": "Get Spanish Football News",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSTF4dy1OMF9GeWR4d0lGRHpCQjg2Wm1wcTJfNjdEd0NTZGM1eTdWakV1Vl9uY0tDNXpDbHR5eTN1TzBKUWxsbTRFTmdTaGtwb1dzQ2xnUnVob3FXak8wb2o4XzllbndkcFJGS1RFYlppdVBUdHhfZXpab29mdS1iODJHcEVPUkZPTzRnV1hoN01PQ3U1dVZjVg?oc=5",
+    "time": "Sun, 06 Dec 2026 20:27:00 GMT",
     "important": false
   },
   {
     "category": "Tottenham",
     "team": "Tottenham",
     "team_fa": "تاتنهام",
-    "title": "Tottenham analysis: Signs of real progress for De Zerbi - BBC",
-    "summary": "Tottenham analysis: Signs of real progress for De Zerbi &nbsp;&nbsp; BBC",
-    "source": "BBC",
-    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPV0x2UlJDQnFYZUE2eHVHckJOLVNDdVVSU2lqVE9pQ3Y0MWxNWnktamo1ZjZTRnJMNVBONFRnaUdLU0hjN1VfenhWOS1ydmx6TUNuQkFfLU00VURCV1FnTmZKanExVjhVMUFVM1dFQnVYdnR5TWpFWnp1UVRWZUMzQ1pWNU5RWHZ2d1ZDSWVsajJxSzFqdXVITEJVY3FIQTVKVHBaMC1tQjZkRHhneTdMRkRkSXAtZExSZDcybHNybmxWWXpnY05NYzVmYmJ2bEV6RzZ5T3g1dDJaQkdQMFlTVVZNelVPWF9CaUdraEttVEpVdw?oc=5",
-    "time": "Sun, 06 Dec 2026 20:32:23 GMT",
+    "title": "Williams-Barnett has the skill but putting Odegaard on back shows he truly belongs - The Telegraph",
+    "summary": "Williams-Barnett has the skill but putting Odegaard on back shows he truly belongs &nbsp;&nbsp; The Telegraph",
+    "source": "The Telegraph",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaFNUNU01Yk9xalF3X3ZfMnZockE1MGo3RUNqZDlYbW1NWEFkQnI5RHpYOVMwNmlCWGtjUUEwYnRwMzRlTzNqTS1oNFM0MDA2cjJFeHJtZS1rQ01GOVNLN0JHX21ObHF0ZnJnUzc5QVZiQWNfX3dDWDFCVDdwVGczal8tZFJ1eHA3emlfdzVONTlZLWFjdFdBWFJlS1RBOTlLZEZVZVN3?oc=5",
+    "time": "Sun, 06 Dec 2026 20:22:00 GMT",
     "important": false
   },
   {
-    "category": "Real Madrid",
-    "team": "Real Madrid",
-    "team_fa": "رئال مادرید",
-    "title": "Athletic Club 1-1 Real Madrid: Dean Huijsen grabs leveller for 10-man visitors - BBC",
-    "summary": "Athletic Club 1-1 Real Madrid: Dean Huijsen grabs leveller for 10-man visitors &nbsp;&nbsp; BBC European football: Real Madrid held at Athletic Club after Tchouaméni sees red &nbsp;&nbsp; The Guardian Real Madrid Player Ratings vs. Athletic Club: Another Red Card Buries La Liga Title Dreams &nbsp;&n",
-    "source": "BBC",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFS2Q3NWdjTHJlWWoxTkFHdXhRUzQ1MHZIZExzdDk5QjJvWUI4T25lbDBKbGNQOER2eE9xOGVEOHpQVnF4akY5NHdrcVBvR1JtSmFPRTBnSGpOTjhKeExpVzQwUQ?oc=5",
-    "time": "Sun, 06 Dec 2026 20:32:16 GMT",
+    "category": "Liverpool",
+    "team": "Liverpool",
+    "team_fa": "لیورپول",
+    "title": "Liverpool FC: News, Scores, Stats, Headlines, Injury Updates & More - NBC Sports",
+    "summary": "Liverpool FC: News, Scores, Stats, Headlines, Injury Updates & More &nbsp;&nbsp; NBC Sports",
+    "source": "NBC Sports",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sOXJ4VzJBNlRRNnN0eUhoOE5UNC1lRWJ1UmZoLWRpTC1aUjY0aThCMVdBVjhvUXE2MmZ4RlhGc2dFWVlJY3Z1Qzh6QXdzd2s0bkMtVW1ROGNCNmZ3ZWhWdkdqV3pET1Vy?oc=5",
+    "time": "Sun, 06 Dec 2026 20:18:37 GMT",
     "important": false
   },
   {
-    "category": "Borussia Dortmund",
-    "team": "Borussia Dortmund",
-    "team_fa": "بوروسیا دورتموند",
-    "title": "Schalke 04 vs Borussia Dortmund: German Bundesliga stats & head-to-head - BBC",
-    "summary": "Schalke 04 vs Borussia Dortmund: German Bundesliga stats & head-to-head &nbsp;&nbsp; BBC",
-    "source": "BBC",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wT2ZRQmJ4Z29SQzI4MzZvbmllTGU1RzJCZXVXUTFiWHJobnM2dXZaZjZza2R6UWV0cGxYRUhJdnFjZTg4d1RCcno5Y2JIRjBWbDFaTG90eG5FRUhKMEpaZ0ZyOA?oc=5",
-    "time": "Sun, 06 Dec 2026 20:28:34 GMT",
+    "category": "Tottenham",
+    "team": "Tottenham",
+    "team_fa": "تاتنهام",
+    "title": "Arsenal salvage draw at Tottenham, Sunderland beat Newcastle - Reuters",
+    "summary": "Arsenal salvage draw at Tottenham, Sunderland beat Newcastle &nbsp;&nbsp; Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUUZXVVJhQlR3MzB6cEQyRXVVcklfU0xpY2U4enZhaUU4UFpYbTljMlRtX1d0Slk4RTc2LTZwLU85aGtEZUlobU5taW5DTGpvX2ZoN0hEUVh5LXVsNmU4S0lHdU92cVFOYi1xRjJabFFpcU1oTmUxeVI3T18tM3R3U2swU1VGd1VHbXN3eGEzRGM2MXQzTXN4RnZVYzVvUTh4YmZ1TGhRdGk?oc=5",
+    "time": "Sun, 06 Dec 2026 20:14:05 GMT",
     "important": false
   },
   {
-    "category": "AC Milan",
-    "team": "AC Milan",
-    "team_fa": "آث میلان",
-    "title": "Milan vs. Parma (6 Dec, 2026) Live Score - ESPN",
-    "summary": "Milan vs. Parma (6 Dec, 2026) Live Score &nbsp;&nbsp; ESPN",
-    "source": "ESPN",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tbXd3RS1waEFzZERqVHp4LUExMGZtQlJvOThNR2RGWXJaalpSLUN2ZUJBVHRBMkFNeWc3dFlyU1drTXFGWHNFOXI5OWwzUl92SWl5MVpUMEhlN212M1poVnZoTWJiZy04?oc=5",
-    "time": "Sun, 06 Dec 2026 20:26:29 GMT",
-    "important": false
-  },
-  {
-    "category": "Atletico Madrid",
-    "team": "Atletico Madrid",
-    "team_fa": "اتلتیکو مادرید",
-    "title": "Marc Pubill scores goal for Atletico Madrid - ESPN",
-    "summary": "Marc Pubill scores goal for Atletico Madrid &nbsp;&nbsp; ESPN",
-    "source": "ESPN",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSURDOWhIVk9FUkFUM19COWVZWWZjX1ctNXoyYjBoTjE4SnF5RzI3aTlNUnZZMjVDMXFjU3pPajY2MTFYZUd1REJSUXBmZmwxZUhyWmhVdXlsX19TLWExTWk3a1VLeG9nY3R6eXFjQTUyYVNDeVh2N2Y5UVNpQ0JtNUsxdE1scTE1ckhscnF3?oc=5",
-    "time": "Sun, 06 Dec 2026 20:13:16 GMT",
-    "important": false
-  },
-  {
-    "category": "Juventus",
-    "team": "Juventus",
-    "team_fa": "یوونتوس",
-    "title": "Serie A: Nick Woltemade scores the second goal for Juventus against Udinese - BBC",
-    "summary": "Serie A: Nick Woltemade scores the second goal for Juventus against Udinese &nbsp;&nbsp; BBC",
-    "source": "BBC",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXRkdJaUtPU2d0cWpxb1RlZjRqT3E1WEJIX3NmNmg3NWQyX2MyNWpSRkVodFV5YmppZFZuOVJoYXRRcngxREk1MzdaYlN4RDZPNzVtSm1EOHpzQm1BVmNLZFN6M2ZQdw?oc=5",
-    "time": "Sun, 06 Dec 2026 20:13:06 GMT",
+    "category": "Tottenham",
+    "team": "Tottenham",
+    "team_fa": "تاتنهام",
+    "title": "Tottenham 1 Arsenal 1: Big January window for Arteta? How good was Kudus goal (and celebration)? - The Athletic - The New York Times",
+    "summary": "Tottenham 1 Arsenal 1: Big January window for Arteta? How good was Kudus goal (and celebration)? - The Athletic &nbsp;&nbsp; The New York Times",
+    "source": "The New York Times",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSGxpQzZjaFQtU0ZKSnlDNTVhLTJjV1lFRW1oNFlvWXFzbUtrdXdIc0MxZkFlcTJpbU5VQXBXVXpXd3h4X0UxSnhMOVM5aWwxNGJsZnBLRzRlQjk5djllR2YyZEtHM0ZraFlNWTlOcThnaHlwSm52OEt6ZVNkVkxjTVVKLU5udi1FUkU0?oc=5",
+    "time": "Sun, 06 Dec 2026 20:03:50 GMT",
     "important": false
   },
   {
     "category": "Chelsea",
     "team": "Chelsea",
     "team_fa": "چلسی",
-    "title": "How Alonso deployed Rogers and Palmer to match-winning effect against Liverpool - The New York Times",
-    "summary": "How Alonso deployed Rogers and Palmer to match-winning effect against Liverpool &nbsp;&nbsp; The New York Times",
-    "source": "The New York Times",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTlhYcXFMZGhnT2FQLXl3VVZ1MzY5ekpVM2Y2MTNIUFFFcEZ5bkx2UmNlVFAzU2RFeGozdnRxcS1CbTg5N1ViTGdyeEtWSXJsQ01EZGhzQUtwSF9WbU5MVWw0Znh2b0pycXRPdGJQZmtraF8tbUtnMERxNV9ELVJ0ZmJ3NEh2RkNGMTNQVXR1ZEZKWngwbkE?oc=5",
-    "time": "Sun, 06 Dec 2026 20:00:05 GMT",
+    "title": "Player meeting and fighting talk: three days that saved Xabi Alonso - The Times",
+    "summary": "Player meeting and fighting talk: three days that saved Xabi Alonso &nbsp;&nbsp; The Times",
+    "source": "The Times",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmZaS0xvX1FmNUVBQ1h0R3Z2XzhiaWk5a1R1d09JY1gtWWRUNm5ael9jWVllUm1nQ2tNT29WM252UFFLZEVHUVpxZ2N6elVPUXBUdm9jbXhkbDFhc2pQeFJzYWhhNlRnZ2ZMX09DSWRiLUp5emsxUHdCd1JRcE8tUlhENEFucjNMY1A4MVVwNFBkbk9oY0E?oc=5",
+    "time": "Sun, 06 Dec 2026 20:00:49 GMT",
     "important": false
   },
   {
-    "category": "Paris Saint-Germain",
-    "team": "Paris Saint-Germain",
-    "team_fa": "پاری‌سن‌ژرمن",
-    "title": "Manchester United Are Set To Rival Chelsea For This Paris Saint-Germain Defender: Good Option For Pochettino? - Yahoo Sports",
-    "summary": "Manchester United Are Set To Rival Chelsea For This Paris Saint-Germain Defender: Good Option For Pochettino? &nbsp;&nbsp; Yahoo Sports",
-    "source": "Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZW9ILVY3NF9BS0p4MWIxMHpQRDZBNTRTMjhVLW5FaUVXODlLWmd6TzRFaGZYWDFqMG5nTTA5TTZWWmZUbS14Sm1lTmJuZ1EtbEFWYWl0RDkycHNjZkJUTldKbmc4UGpLRGxqVGZmdEhIU1BodllnOFFLX3JDaExkNnlvZkQwYnhKWEVBaEVYdVZ5TndqT2c?oc=5",
+    "category": "Atletico Madrid",
+    "team": "Atletico Madrid",
+    "team_fa": "اتلتیکو مادرید",
+    "title": "Atletico vs Betis (5-6) – Full-Time Result, Highlights & Match Stats (La Liga) | All Football - 懂球帝",
+    "summary": "Atletico vs Betis (5-6) – Full-Time Result, Highlights & Match Stats (La Liga) | All Football &nbsp;&nbsp; 懂球帝",
+    "source": "懂球帝",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XTEZUemtVRXFwTW9SSG0tYjExbS1teUNWV0pYbnVWRktqZHBCenZBZzFfZWR4bHBoQ1l6YUpFdnBfUmphQ001YjZWX09kYlk4?oc=5",
     "time": "Sun, 06 Dec 2026 20:00:00 GMT",
     "important": false
   },
   {
-    "category": "laliga",
+    "category": "Tottenham",
+    "team": "Tottenham",
+    "team_fa": "تاتنهام",
+    "title": "Every word De Zerbi said with Arteta apology and the Tottenham star he just had to speak about - Football London",
+    "summary": "Every word De Zerbi said with Arteta apology and the Tottenham star he just had to speak about &nbsp;&nbsp; Football London",
+    "source": "Football London",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSVNKU3Iwbmp6aDRHNU5RTjhaMmNXMG9ram5CUndzZHFuLUxiNzNOT3pFYjNvNXplcFVYSzFtWFd6bzQtRnNhZmdmY1MwS25qWGVtRm5sVkFYQ2RNMnJNVVRoRkEwT2p4aUpoZlJBbzhxT0RHc3ZRRVR2c01nc1o2eUl5ejZaZnpQMVA3eHg0NExnUWtLbW9nLUJOWmo?oc=5",
+    "time": "Sun, 06 Dec 2026 19:59:36 GMT",
+    "important": false
+  },
+  {
+    "category": "Real Madrid",
     "team": "Real Madrid",
     "team_fa": "رئال مادرید",
     "title": "Kylian Mbappé injury update ahead of Real Madrid’s trip to Arsenal - Yahoo Sports",
@@ -649,81 +979,81 @@
     "important": false
   },
   {
-    "category": "Atletico Madrid",
-    "team": "Atletico Madrid",
-    "team_fa": "اتلتیکو مادرید",
-    "title": "European football: Real Madrid held at Athletic Club after Tchouaméni sees red - The Guardian",
-    "summary": "European football: Real Madrid held at Athletic Club after Tchouaméni sees red &nbsp;&nbsp; The Guardian",
-    "source": "The Guardian",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSkRidllhVVNiTUJjT3BuWHQtc29jNGI4ZzJYN242U3I3QXVxdm9acWRqckJCOVdzZjlXdWM3dGpOQ19tWHFwaWt5aTV6Q0pzRUtmTGE3NG5XSmZ2SFJQaHJTVmxqY3BReGpSY0Z4aGlTcVFRTnhZZ25HcVNNUkM4TzJ1TC1xTzNkM3RHZE5nZjV4cVZNTGlzdkZPNjJfU2M2ai1zZ2F3X1otbi1pUkg0cQ?oc=5",
-    "time": "Sun, 06 Dec 2026 19:48:00 GMT",
+    "category": "Arsenal",
+    "team": "Arsenal",
+    "team_fa": "آرسنال",
+    "title": "Kylian Mbappé injury update ahead of Real Madrid’s trip to Arsenal - Get Spanish Football News",
+    "summary": "Kylian Mbappé injury update ahead of Real Madrid’s trip to Arsenal &nbsp;&nbsp; Get Spanish Football News",
+    "source": "Get Spanish Football News",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWm04QjE1ZGNoWUdDTHNXRmZFRno4MDVLYm50YUM4dDliNDhNQ2ZKNkVHQ3JoRkpHa3piQkVuazYwODN3cHVFZXU5MW53eWlIZkNGWHp3cmNEX3Z0UzlZV19yUHJFd2kyM3BTQWl1RFU0TW9LdEFjcUI5U0FhdEI4RXVTM1BpcmV4cjVIOWx1WnlsMS1BeVZhaElqaG14cjJG?oc=5",
+    "time": "Sun, 06 Dec 2026 19:53:00 GMT",
+    "important": false
+  },
+  {
+    "category": "Tottenham",
+    "team": "Tottenham",
+    "team_fa": "تاتنهام",
+    "title": "Tottenham star appears to wipe all trace of club from his Instagram after being left out of squad to face Arsenal - The Sun",
+    "summary": "Tottenham star appears to wipe all trace of club from his Instagram after being left out of squad to face Arsenal &nbsp;&nbsp; The Sun",
+    "source": "The Sun",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZERuWUsteE8xeldiR19ROEZOR2s4VzUxWmc2aWEya2JYVE1ZYWlfNVBCWXRPZng4WFhtWFQ5dm5hTzRmOWlRWkhNVWVxU0dLN0lFN2tWLVdRVmdTdlQ5a3MxVm05S3hJTlc1a3BpMlMtdHhTUDk2aTRfSUxDSFVzaU43amVUY3J3c0VsOWVWN29FREJ1WXJ0eDRRaElQUklCWTZHMw?oc=5",
+    "time": "Sun, 06 Dec 2026 19:51:00 GMT",
+    "important": false
+  },
+  {
+    "category": "Arsenal",
+    "team": "Arsenal",
+    "team_fa": "آرسنال",
+    "title": "Jamie Redknapp accuses Mikel Arteta of wasting £60million Arsenal star - Metro.co.uk",
+    "summary": "Jamie Redknapp accuses Mikel Arteta of wasting £60million Arsenal star &nbsp;&nbsp; Metro.co.uk",
+    "source": "Metro.co.uk",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNck9HTDVQanNyUERBQ19teE53RGY4WThKNWUtMUJOTEowdmtQaGFqZ01VaDBfZ2hfcFZHaWxPUGhBcnlqT2JTWmdUTHVkRm83OFRNcE5JZFdEdV8tVFdvT2RaTXB0OHBDYUthdkJZakxsSmZmQ0xGWVZPYWY0T3BaQVk5cTFyUFJDbUJScE5Mc29EQXNwVkRweWRCcW1pVzM5U0FDWHhlX2lqR1HSAbABQVVfeXFMUDViVllmTF9KLWI1LXdMNEhoYXNfMmlIeFVUSFBkLXpLSnhwdUJQdmJIcl9kb2s0VDZsZlo0ZjM1M2tvZGZ6b3pVVUhpOFJXZW93Vm5QaFJWVmdCZWZ5TjNKblNVVXRTbzNxbXdzMVRhRzdJeHhnLTRKTm1VbjNfWkNvMmNLX3NMaWVodzZ4Yy1UcjJuWkVZY2tESlNjRU05SUxvdmF1bm5nNmNuRVNLWkg?oc=5",
+    "time": "Sun, 06 Dec 2026 19:50:00 GMT",
+    "important": false
+  },
+  {
+    "category": "Bayern Munich",
+    "team": "Bayern Munich",
+    "team_fa": "بایرن مونیخ",
+    "title": "Jonathan Tah praises Paderborn’s intensity against Bayern Munich - Bavarian Football Works",
+    "summary": "Jonathan Tah praises Paderborn’s intensity against Bayern Munich &nbsp;&nbsp; Bavarian Football Works",
+    "source": "Bavarian Football Works",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb0E3QnNKelQ2YU9jS3dEaGFmVDBXM0UyclZzVUJTTEFZWG5pSDlycWlnOWpGSWw5UmFUWDNCRXNRNVBpNWJna0lCUEZQRk5VNkxnczFJNEstUjdHbTh3VW9zX3RUcDhUdW1kX0hYaFp6RFA2YUwxNmNhMllZWGtVd3ZQYjd1dXBvSmFQTmNTMW5udzNhU2tycnA4RGkyQjFWVklIQzBmMXJid0ZBY3ZSUHFLaTMtZktkbkJvTFZ0a2VUUXhLeklEaTMySkQ3dw?oc=5",
+    "time": "Sun, 06 Dec 2026 19:45:00 GMT",
+    "important": false
+  },
+  {
+    "category": "AC Milan",
+    "team": "AC Milan",
+    "team_fa": "آث میلان",
+    "title": "AC Milan vs. Parma, Serie A 2026/2027 - Yahoo Sports",
+    "summary": "AC Milan vs. Parma, Serie A 2026/2027 &nbsp;&nbsp; Yahoo Sports",
+    "source": "Yahoo Sports",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNjFVckxJR2dZT1R3NjN3Ym43UC10NTJpRkM3QnhmT0tGRXF5TUltOE1KSVg3VmxPSHhsQUNMeTNHd3daY05KRGJyelNkWlZ6MjF2dmVna1BFREtFSFlSWW53V1BIOE1zMmZpZWZNNFNLczd0MjJFZ1d4cGo2ei1jelFURVlFUQ?oc=5",
+    "time": "Sun, 06 Dec 2026 19:45:00 GMT",
+    "important": false
+  },
+  {
+    "category": "Bayern Munich",
+    "team": "Bayern Munich",
+    "team_fa": "بایرن مونیخ",
+    "title": "Max Eberl says there’s no winter transfer budget yet for Bayern Munich - Bavarian Football Works",
+    "summary": "Max Eberl says there’s no winter transfer budget yet for Bayern Munich &nbsp;&nbsp; Bavarian Football Works",
+    "source": "Bavarian Football Works",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSy1jZjR1YWt0LVRyYWI2LWlodEx5bFkxTldBbUotMmlJVTB4MDZvcmZfUDhMeERMQURQR3RuYzh3d2dvb3d4eFU0aGpHUFJZUTIxUlBzcktsdXM3dTZuM2hyVnItVTBwR0VjN25jbnduWEt4NGFHT0tmT3RTanJqSkhwSDFFZmxKODVyRHJVT1RWeTI3WTRiQUZka3lNZGJmWnVYWWY3N29IWnN0aWRTSDFpZ0Q3LW5Bd0R2VFE0WmExT0p1TFNlZ3hySjhpNk9GNjV5ZFBjNENoTzVSSnVFN3NUNA?oc=5",
+    "time": "Sun, 06 Dec 2026 19:30:00 GMT",
     "important": false
   },
   {
     "category": "Manchester City",
     "team": "Manchester City",
     "team_fa": "منچسترسیتی",
-    "title": "Mancini: ‘It is Manchester City’s problem, not mine’ over hidden £8m contract - Yahoo Sports",
-    "summary": "Mancini: ‘It is Manchester City’s problem, not mine’ over hidden £8m contract &nbsp;&nbsp; Yahoo Sports",
-    "source": "Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3Z1c3VOemRJVHZFS2hSX1U3a0YxLVY2cHJ1UzBhdkFvZ2xreU5GRXJpcnl4d3dwMjY0eEg0Sl9aOHRjbEhwZ1d1S0pvaG1VSDA1OTdjbDVMdXd3aWJ2NTZuZ0YxcGd3OUlkUk9YRmxhTWFtUXUyQUMtd1VEQmtRNlR6eGluVUZ1VVYxUjQ2a3EtNnNNcUE?oc=5",
-    "time": "Sun, 06 Dec 2026 19:31:00 GMT",
+    "title": "Manchester City spent £420m on transfers after receiving draft of commission’s decision, report suggests - The Athletic - The New York Times",
+    "summary": "Manchester City spent £420m on transfers after receiving draft of commission’s decision, report suggests - The Athletic &nbsp;&nbsp; The New York Times",
+    "source": "The New York Times",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdm8tOTE3bkRvdmtGcHlhaTR5akpGdGN4eDNLTmZlSTdfTFRtYlhFZER4eUVhSGlGMGNPUklrZjQ2V0Q0Tjczc2JMTjFQODdNR25fQVo1LUk3NnhRaEVWZ0VUQ2FvLVN4eWoxaDczajhGdnhfbUpoSVBfYlBIUW1wRGNBWDM0TnAwbXZsVjJ2bw?oc=5",
+    "time": "Sun, 06 Dec 2026 19:26:38 GMT",
     "important": false
-  },
-  {
-    "category": "Manchester United",
-    "team": "Manchester United",
-    "team_fa": "منچستریونایتد",
-    "title": "Ruben Amorim sets sights on Bruno Fernandes amid Man United exit whispers - Yahoo Sports",
-    "summary": "Ruben Amorim sets sights on Bruno Fernandes amid Man United exit whispers &nbsp;&nbsp; Yahoo Sports",
-    "source": "Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZFVCRGl6WTU4amxCV3ZVQlA4Y05UZUxDYnRBQ1ExLUh4X1pFd3Q4V1UtZUZPdHRSVF80dzBSTmhhQ19CakVJTWpGTzhuWVVwdUR3dFg3SUZPX3NFX245aDlfOUVOekJja3hJMHI0a2ZfXzQ1LWNMclBLWWxreklxTmd1OFFIQQ?oc=5",
-    "time": "Sun, 06 Dec 2026 19:30:00 GMT",
-    "important": false
-  },
-  {
-    "category": "important",
-    "team": "",
-    "team_fa": "",
-    "title": "BREAKING: Mizzou Football Set to Play Baylor in Texas Bowl - Yahoo Sports",
-    "summary": "BREAKING: Mizzou Football Set to Play Baylor in Texas Bowl &nbsp;&nbsp; Yahoo Sports",
-    "source": "Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZmF0enY4SFE5UndoVXU1bXNvWldjUndFaWVYZWRaNWxoY1ZVTlZ5MTFTcmZ6UExSekdoejV2OVYtMEtLVGJCaXZhYjQyTkswTDhQVVBBVWF4aUdKMHhmUHJGX2JaNjZQdW05b3dNMzBJMXVPU3VUZmlwQlhadzJaWTU4amNJTTU5SmNnQWFyTlF3d3QxSXhFOGdJV2xlMVVZ?oc=5",
-    "time": "Sun, 06 Dec 2026 19:29:26 GMT",
-    "important": true
-  },
-  {
-    "category": "laliga",
-    "team": "",
-    "team_fa": "",
-    "title": "Atlético Madrid vs Real Betis Prediction, Betting Tips, Lineups & Odds | 06 Dec 2026 - Sportsgambler",
-    "summary": "Atlético Madrid vs Real Betis Prediction, Betting Tips, Lineups & Odds | 06 Dec 2026 &nbsp;&nbsp; Sportsgambler",
-    "source": "Sportsgambler",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPckoyVVZtc1VHSnBLLUR3OVNLWWJrNlFqUHUwRG5PaGVFMWM1aXF0SW1JYmdpZklVWTR5YlpvcEVKbURNeUdkdWpIY09GN3BHb0I3Ym5sZ0ttU3h5S2xZei0zZm1pZy1HbTVoNXFqRGxhSG00WUtzTG0tODNycEJhbFBsSVRtd0RoRnRONHBQcUIxQmt6VWstZERoTkUtajRHSkh4ZlAxOGRIbzlGei1WaHhUTUxtello?oc=5",
-    "time": "Sun, 06 Dec 2026 19:28:14 GMT",
-    "important": false
-  },
-  {
-    "category": "Juventus",
-    "team": "Juventus",
-    "team_fa": "یوونتوس",
-    "title": "Watch: Juventus v Udinese in Serie A - BBC",
-    "summary": "Watch: Juventus v Udinese in Serie A &nbsp;&nbsp; BBC Round 14: Juventus vs. Udinese match preview &nbsp;&nbsp; Black & White & Read All Over Spalletti: ‘Juventus finally looked like a football team’ &nbsp;&nbsp; Football Italia Juventus vs. Udinese - Game Highlights &nbsp;&nbsp; OneFootball Preview",
-    "source": "BBC",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Vb18wVkowN2hpcFlDdjB0QklGMWE4YTNYZXJFNHdjZFZfSVZLaWo0Z2F0YjRuODhjLTBJbXJIQ04wVll5Z0JMNW5MWk9lS040TGYzTzh3S09yMExSODE3Qm93UQ?oc=5",
-    "time": "Sun, 06 Dec 2026 19:28:14 GMT",
-    "important": false
-  },
-  {
-    "category": "important",
-    "team": "",
-    "team_fa": "",
-    "title": "College Football Playoff bracket snubs: USC headlines 3 teams left on outside looking in - Yahoo Sports",
-    "summary": "College Football Playoff bracket snubs: USC headlines 3 teams left on outside looking in &nbsp;&nbsp; Yahoo Sports",
-    "source": "Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSUZ3V2dEUFpmdkl4d1QtWHRGSEx0T1J6N09ibjVoeDRWaExQMjZXQUpNWHBKNFZZVWFRc0FFTE1rQnluWTMzbDBTenhSX0ZUZWMwT0o4MHhpRExlUGFYWFBKb1lUczlnTFNfdUQ5b3ItVjdmeUVYbGRqTGJMMVNMdmZZUWZTVWhwTnppY0VBNUJhQVNuWTNROUFqVDlWa2tFSzc0dU93WHJ4STNkRFVfMHBjeHhSbUlDRXVWSU5wbGZyWFp3OEZPSWpCM1RQdmJkZXYzcjZWVzhLWktiVlVKZnRXLWxudFlBMkxiNl9NMU9DT3h0cDREbFh3?oc=5",
-    "time": "Sun, 06 Dec 2026 19:26:39 GMT",
-    "important": true
   },
   {
     "category": "Inter Milan",
@@ -737,50 +1067,6 @@
     "important": false
   },
   {
-    "category": "Arsenal",
-    "team": "Arsenal",
-    "team_fa": "آرسنال",
-    "title": "Ian Wright pleads for new Arsenal signings in January transfer window - Sky Sports",
-    "summary": "Ian Wright pleads for new Arsenal signings in January transfer window &nbsp;&nbsp; Sky Sports",
-    "source": "Sky Sports",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaVRubFNnS09sXzdZYzF0ZHhSeU1LTTFJeHdLa25hNHpxejRXRnVzTllrMzhvdVpMWmFQUldDaUFFR200UjRfNS1KUnd0WE9keDJTLUUwSnRYdl9UanlOS2t5S0hvOHBBb0tVOU8yYmIyTkI3R0V0cXI2d1FrMXEyVUZLR0RuMHl1bUNBT2RqekoySGd4dU11THZ4cVU3SVUtLTFqd3B0YnpHUXV6WGJSUXZrWDBobXNSNXBV?oc=5",
-    "time": "Sun, 06 Dec 2026 19:24:33 GMT",
-    "important": false
-  },
-  {
-    "category": "important",
-    "team": "",
-    "team_fa": "",
-    "title": "College Football Playoff: Game times and TV schedule for the 12-team bracket - Yahoo Sports",
-    "summary": "College Football Playoff: Game times and TV schedule for the 12-team bracket &nbsp;&nbsp; Yahoo Sports",
-    "source": "Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYlFxckJmUERZUEpreExVN1QzS0lyNXFJVjBOTWRVRjJfcDRHd1EwT0UtWHptb253Uy1ZQWxvMElFWW5MRDc2TFhxcWN6d2lrLWJIalNTYTNSMjlHNXJxVzZjbHloWVgyZ3BFOG1mUndoTGVWUWI5WmVtV054QU1UR0NBTVZ0NnpWaDZFQS16N21tVW9WVlgzQ2Z1cnFlZEZLbm5lVmdtS3RRbWZPVGh0dWdoYldMakE3NENLLS0tQ1dKcWtVVEZvQndxSlh1RWVMQTd2UmtnOVRjeTBMWkFHU19DZm5YdTBVRkE?oc=5",
-    "time": "Sun, 06 Dec 2026 19:23:26 GMT",
-    "important": true
-  },
-  {
-    "category": "important",
-    "team": "",
-    "team_fa": "",
-    "title": "College Football Playoff Bowl Assignments Revealed: Full Schedule, Locations And Matchups - Yahoo Sports",
-    "summary": "College Football Playoff Bowl Assignments Revealed: Full Schedule, Locations And Matchups &nbsp;&nbsp; Yahoo Sports",
-    "source": "Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeE94Q3M3TmF0TUU1UGM0SHg3b2NkWWVDOEVIaWJYT2d4R0p4aHF5WnlGLTV0MzFUaDNUanlhRjJKYm9ab3EzNVV2T2tHcmpMdkVsUEpqSFJSdWVLZWZoZXEyVlpUU3NuaV95SWphZ0dZZGdYcW5JaHFCTlN3ZmFNNU5VOUl4ai1QRjBzUERNbTQxdWZhdnpDZ0JuamozUlVJeEdXN3UxZmdpVFE?oc=5",
-    "time": "Sun, 06 Dec 2026 19:21:23 GMT",
-    "important": true
-  },
-  {
-    "category": "Atletico Madrid",
-    "team": "Atletico Madrid",
-    "team_fa": "اتلتیکو مادرید",
-    "title": "Atlético Madrid vs Real Betis: Spanish La Liga stats & head-to-head - BBC",
-    "summary": "Atlético Madrid vs Real Betis: Spanish La Liga stats & head-to-head &nbsp;&nbsp; BBC",
-    "source": "BBC",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE01Zi1kQ0h1OXVwX3dRMlhQZW9fRFNDVThxN2R2bFRXbWhzZTEwemc5NmZUaTNrdm5LY2tBbE9KOEM3OHhKREpwQTFJbFZCVWlOaVp2bUJpdlllMUtEWHRsR1F0dw?oc=5",
-    "time": "Sun, 06 Dec 2026 19:19:57 GMT",
-    "important": false
-  },
-  {
     "category": "Manchester United",
     "team": "Manchester United",
     "team_fa": "منچستریونایتد",
@@ -789,6 +1075,17 @@
     "source": "GiveMeSport",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNVpUSERTNVJ5S25NVDQ5d0RKd1JMYU9QdnBKWWljN3RpaEJkQmZFdW1TdDY4Wk1WRzdIRTUtNkx2UnE0Vzg0djUxdkkxZXowRTd4enRPa0lvc2hlZkVTVE93NzI4U2FrMThQR2dRXzRGMDFwR25tLWg0UjNlbjBaRWZzcW9sVE1LZjU0N3NHNXZKYTZOTEFn?oc=5",
     "time": "Sun, 06 Dec 2026 19:16:14 GMT",
+    "important": false
+  },
+  {
+    "category": "Juventus",
+    "team": "Juventus",
+    "team_fa": "یوونتوس",
+    "title": "Bianconeri cruise to a 4-0 win over Udinese - Juventus.com",
+    "summary": "Bianconeri cruise to a 4-0 win over Udinese &nbsp;&nbsp; Juventus.com",
+    "source": "Juventus.com",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPamc0NWE2TUVCejNGeFVabUFhcEFZa01QNWptRlh1aDlpTjBwUE1tdTU4MHRzckkyNUhtd0VpanFDNW05b3owWTRpa2VMSTF3NnlXbE9fOTdmWXpWWEhfQ19HLTZ3bTdJT2xkWS1GRkZ3NHNZLXRtVlZfVU5TR0RuMnBDN2FTMG9Dek1weHlR?oc=5",
+    "time": "Sun, 06 Dec 2026 19:15:38 GMT",
     "important": false
   },
   {
@@ -806,32 +1103,32 @@
     "category": "Tottenham",
     "team": "Tottenham",
     "team_fa": "تاتنهام",
-    "title": "Gabriel rescues point for Arsenal at Tottenham as North London derby ends in draw - www.thenationalnews.com",
-    "summary": "Gabriel rescues point for Arsenal at Tottenham as North London derby ends in draw &nbsp;&nbsp; www.thenationalnews.com",
-    "source": "www.thenationalnews.com",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeXFTS2JtS2ttSDlMSWtPeWF6S0NQYzlwVmE4akZ5SmwyZV9ROWZnUC10VzVlWldRTXVLRUE4a3h4Y2g5YnhnN0JZUXdQLWVtN1k2UW4yT2s1MnhvYl9fQjlsWlFYbWd4QWJGSUNLUFdmOXM3anN5b1RpODB6UjkzRzU1Q3lpb21WLWZvQlJwcFM5Um45Wkd5eTY0dWZ2WGxfMUw0LWRCRFMzVXo3RWVjU3RDLUxfblB6S3I1cmVlRjU3ZkZDXzZLZTNzN1gzQjlEWTFwZWItaw?oc=5",
-    "time": "Sun, 06 Dec 2026 19:11:13 GMT",
+    "title": "Tottenham star appears to delete all reference to club on social media after north London derby snub - talkSPORT",
+    "summary": "Tottenham star appears to delete all reference to club on social media after north London derby snub &nbsp;&nbsp; talkSPORT",
+    "source": "talkSPORT",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYUxGS0pMaHlLV2s5eDFONGNYcll4T29LUlVXYjgxNkF5cHhXM3VCZk1XRFBqUTcwN21HVVI2Rk0tdWJQRUNyU2lWcF9DdV9OWTdFRWpIWFRhMUpSUE5YZXRtbEctSGxCZ1lodHB1azZDNlZmMVQxUDR5TmJYMGZ0X0ttaHZxUi1zcWxCTjdCRHZISTZfTkE0?oc=5",
+    "time": "Sun, 06 Dec 2026 19:10:01 GMT",
     "important": false
-  },
-  {
-    "category": "important",
-    "team": "",
-    "team_fa": "",
-    "title": "BREAKING: Nebraska football to play Florida in ReliaQuest Bowl - The Daily Nebraskan",
-    "summary": "BREAKING: Nebraska football to play Florida in ReliaQuest Bowl &nbsp;&nbsp; The Daily Nebraskan",
-    "source": "The Daily Nebraskan",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTW8yVzZrbjZsVlgtR2hiT1E4LWNucGFZTHlHWU9BTFVVZHFsd1dxeWFOZFY5SDZFWi01YVpid0tEWldoWklSZFl5aEtWb2J2WFkyYjV4aEs5NHB3UUlRWlZwUjJTMU5nRzQtZzJnN3duNk1Sa1BHczJGc05DaFVCT09lTVI4bFRxeTlvYkxmeXZuM2tLeGUxcm0wODZiSnBPWXlneElxQTJJTUtVWUN6d0tsNTlYajVzcGNsTldFUVVyVkZ5SFhJQ2lfbllNRmtuTUNZZHpOeVJOMzZtc0lKaG5kNA?oc=5",
-    "time": "Sun, 06 Dec 2026 19:07:17 GMT",
-    "important": true
   },
   {
     "category": "Arsenal",
     "team": "Arsenal",
     "team_fa": "آرسنال",
-    "title": "Arsenal eye 17yo forward impressing at U17 World Cup - Daily Cannon",
-    "summary": "Arsenal eye 17yo forward impressing at U17 World Cup &nbsp;&nbsp; Daily Cannon",
-    "source": "Daily Cannon",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUEJIWkZVZlIzV2w4NlNWREJqTXRMa0duYW5ickJqb1F5NGR1RnJnWHNKdkYyc2tfbWt0TlVwS2JybFJHcElGeXlicGJrRWloQ0xobUk5cHU0M3MtaDJXWGNpSkZrR2FabXdxMGxCaEVRZTJYU19yRmR4cUFoVGtfZF8yMFFQanhYd3pPRFJn?oc=5",
+    "title": "Rice calls for more chaos as Arsenal’s winless run continues - Arseblog News",
+    "summary": "Rice calls for more chaos as Arsenal’s winless run continues &nbsp;&nbsp; Arseblog News",
+    "source": "Arseblog News",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORWxNSnphQW50MkZtZ1hqcjBOSEFmT1ZEWDBOWEtVTlU5NkxjTmlTcF9wMzBQSGpIdnZwem42a3dlQnVla1Z0UHVub1NMSld3VUxIMTFYX0drM2xkS0hIajRKUFRVLUZRcDM3LTF1dkVqMHM5cmVSWnpiWGhlY0RlajBtaE85dWRuZDg2dW01X1lCQkpY?oc=5",
+    "time": "Sun, 06 Dec 2026 19:04:57 GMT",
+    "important": false
+  },
+  {
+    "category": "Arsenal",
+    "team": "Arsenal",
+    "team_fa": "آرسنال",
+    "title": "Arsenal eye 17yo forward impressing at U17 World Cup - Yahoo Sports",
+    "summary": "Arsenal eye 17yo forward impressing at U17 World Cup &nbsp;&nbsp; Yahoo Sports",
+    "source": "Yahoo Sports",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeDZHYXJQUXEzZzlEUXBEX3JXZWcxdjJrSi14Sjg4VUdfQW56RHowSnY1ZFZodDF5QndqWjR4VzVlRi1oUmd4YnFHaFdZM3F0RzlPb2RfV1dHcFNJRzBQZzdqZ0ZUeEtoQzJlSDdpQ1padm5FLWVnVGU5Mzg5UF9jZDUyelloMzBpUDBEVGFoZjI4RjdFcnZCc2Z4V0x0Q3k3?oc=5",
     "time": "Sun, 06 Dec 2026 19:01:00 GMT",
     "important": false
   },
@@ -847,14 +1144,14 @@
     "important": false
   },
   {
-    "category": "Tottenham",
-    "team": "Tottenham",
-    "team_fa": "تاتنهام",
-    "title": "Premier League recap: Spurs, Arsenal share spoils in North London derby - ESPN",
-    "summary": "Premier League recap: Spurs, Arsenal share spoils in North London derby &nbsp;&nbsp; ESPN",
+    "category": "Borussia Dortmund",
+    "team": "Borussia Dortmund",
+    "team_fa": "بوروسیا دورتموند",
+    "title": "Schalke 04 and Borussia Dortmund fans clash in the stands before Dortmund win derby - ESPN",
+    "summary": "Schalke 04 and Borussia Dortmund fans clash in the stands before Dortmund win derby &nbsp;&nbsp; ESPN",
     "source": "ESPN",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWUV4enJrN3RFNkw4NzgzcG82RnZWZFoyNUZRakdxWGl6cXpBOWtPSXVEM21zVVpYZk43Wjg0dUVMRUpxUXZTTWZnUTZkN2ZGM1N2TWxKZk92NTZpV0lCUU9VcDE5X3ExQS03c0ZoVGxFeHUwQ1VqTDZRbHA2QkRLLXdjTERaZ3lLQWFHQzZabjBDcnZZRjdNQTJCUDJ3UTZQWGxVWUJEcUk1VkZzY1pCeUF3?oc=5",
-    "time": "Sun, 06 Dec 2026 18:56:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTE1YVFd2dEd1Zm52Y19HS3poaEQ2OXlYUnhmVFNmd3BaMWszNmJuT2hNWV85UEpmdzV6SnExVHJraHpwbjhHZkVfRzF2NEx3aWdQSnJqendhLTdDWTR2S29vY0pPejY1TUNscHZkekF2RGpmUjRsanFKY01hQ090QXdwUXRNanNZZFZUVTZTZzMta0JZ?oc=5",
+    "time": "Sun, 06 Dec 2026 18:58:00 GMT",
     "important": false
   },
   {
@@ -891,42 +1188,9 @@
     "important": false
   },
   {
-    "category": "Atletico Madrid",
-    "team": "Atletico Madrid",
-    "team_fa": "اتلتیکو مادرید",
-    "title": "Atlético Madrid vs Real Betis Live Stream – Where to Watch La Liga Free in HD | All Football - 懂球帝",
-    "summary": "Atlético Madrid vs Real Betis Live Stream – Where to Watch La Liga Free in HD | All Football &nbsp;&nbsp; 懂球帝",
-    "source": "懂球帝",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XTEZUemtVRXFwTW9SSG0tYjExbS1teUNWV0pYbnVWRktqZHBCenZBZzFfZWR4bHBoQ1l6YUpFdnBfUmphQ001YjZWX09kYlk4?oc=5",
-    "time": "Sun, 06 Dec 2026 18:40:42 GMT",
-    "important": false
-  },
-  {
-    "category": "Inter Milan",
-    "team": "Inter Milan",
-    "team_fa": "اینتر",
-    "title": "AC Milan – Parma – live · stream · lineups | Serie A | All Football - 懂球帝",
-    "summary": "AC Milan – Parma – live · stream · lineups | Serie A | All Football &nbsp;&nbsp; 懂球帝",
-    "source": "懂球帝",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hSUZ3WVNkNWE1RWM5OTVXZGRrTDkwWS1qdzgxbGhGVXVLcWxFZWZqZDJ3d2FCUmZfbmlVaFZBVUFkM3RSTVpXcWNnSnhzMjhv?oc=5",
-    "time": "Sun, 06 Dec 2026 18:40:41 GMT",
-    "important": false
-  },
-  {
     "category": "Arsenal",
     "team": "Arsenal",
     "team_fa": "آرسنال",
-    "title": "How did Mikel Arteta react to North London derby draw as Arsenal drop points for fifth-straight game? - Yahoo Sports",
-    "summary": "How did Mikel Arteta react to North London derby draw as Arsenal drop points for fifth-straight game? &nbsp;&nbsp; Yahoo Sports",
-    "source": "Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQemcxSGNLdlJsVV9sOXIyT0RoazRaellwdGlacnAzUG5JTS1MLWRRR0d1VGk2aGNCQ3dBNmxWRmowTmUzQVdmclhxM1hyY01fUERRWW9IOTdnR2ZMX0dMRmE4ZFNqODNXM0g0ek1xUmxIckwtQVd6TmpmV2RuZXIyMFE2UHVuUDRJRXFNZg?oc=5",
-    "time": "Sun, 06 Dec 2026 18:40:00 GMT",
-    "important": false
-  },
-  {
-    "category": "Tottenham",
-    "team": "Tottenham",
-    "team_fa": "تاتنهام",
     "title": "Tottenham Hotspur 1-1 Arsenal: North London Derby ends in unsatisfying draw - Cartilage Free Captain",
     "summary": "Tottenham Hotspur 1-1 Arsenal: North London Derby ends in unsatisfying draw &nbsp;&nbsp; Cartilage Free Captain",
     "source": "Cartilage Free Captain",
@@ -935,14 +1199,25 @@
     "important": false
   },
   {
-    "category": "Arsenal",
-    "team": "Arsenal",
-    "team_fa": "آرسنال",
-    "title": "Tottenham Hotspur 1-1 Arsenal: Gabriel levels a stunning Mohammed Kudus opener - BBC",
-    "summary": "Tottenham Hotspur 1-1 Arsenal: Gabriel levels a stunning Mohammed Kudus opener &nbsp;&nbsp; BBC How Arsenal battled back to draw with Tottenham in entertaining Premier League derby - The Athletic &nbsp;&nbsp; The New York Times Tottenham 1-1 Arsenal: Premier League – as it happened &nbsp;&nbsp; The ",
-    "source": "BBC",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBlSW0tV1hReEJVM2xtcU9vMlI1cVJSVWFIcWtkclBiS1MzbEdaNS1jR3RVTld3TzVvb3ZqXzVyZGRxeHhxYU0zYm1zZ255Z1dDWHAtVzhNS3RVSHo0WlVyMEdYbw?oc=5",
-    "time": "Sun, 06 Dec 2026 18:36:55 GMT",
+    "category": "Manchester City",
+    "team": "Manchester City",
+    "team_fa": "منچسترسیتی",
+    "title": "Manchester City execs accused of lying in full 958-page report on financial breaches case - The Athletic - The New York Times",
+    "summary": "Manchester City execs accused of lying in full 958-page report on financial breaches case - The Athletic &nbsp;&nbsp; The New York Times",
+    "source": "The New York Times",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdGhPRlhDN1VzcXlfWE41NnIwMWJ0U2gyLXEzUFpWV18yNHFWeWlvcFBjaldMUlpndE5STnpGSFN1MXdUU1VLM3JzRmtJaG1ubVhnSXNKTUJPd3RTTVNEa3NzdEl2eWdMOVNQZmFNOGsxeEItOW1vN2hLV0VlUEJuSTBQTTlVenZOel96NmdRaUROenQ2WnRGUzR5ZWIxeG8?oc=5",
+    "time": "Sun, 06 Dec 2026 18:37:43 GMT",
+    "important": false
+  },
+  {
+    "category": "Juventus",
+    "team": "Juventus",
+    "team_fa": "یوونتوس",
+    "title": "Juventus vs. Udinese - Game Highlights - OneFootball",
+    "summary": "Juventus vs. Udinese - Game Highlights &nbsp;&nbsp; OneFootball",
+    "source": "OneFootball",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaVZTblRZQ0laY0pycGJIX0ExRXZlaW51T3kyWTRDRk5UWjBtVlBuZFRzelQ4UVVEdGlyaWpSUzBHTmllaFFPQjJXdFJ0R1dCREY3QjNUd2pjYkhmR2NMaGtVOVZTV1NieEFoRWJld2xBWGM0b0d3RXV6S21iNFRvd1VDZw?oc=5",
+    "time": "Sun, 06 Dec 2026 18:34:02 GMT",
     "important": false
   },
   {
@@ -957,14 +1232,14 @@
     "important": true
   },
   {
-    "category": "Tottenham",
-    "team": "Tottenham",
-    "team_fa": "تاتنهام",
-    "title": "Spoils shared with Gunners - Tottenham Hotspur",
-    "summary": "Spoils shared with Gunners &nbsp;&nbsp; Tottenham Hotspur",
-    "source": "Tottenham Hotspur",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTUlXeFB2N2RzSW9OUWphTnR0T01TaHV5X2tqa0h4YXJ0UHd5aEdlX1p0ajlpcHFnbFlDMlUwcjU1b1UzN0dxMy1PdkJKcmFXZHoxekt1dzI3NV9GRUR0cXlUNlQ2ZFBCTWtaQ2hpX1B1dXhmM0hWd1lfcjFyaDFvcExJMkg?oc=5",
-    "time": "Sun, 06 Dec 2026 18:32:00 GMT",
+    "category": "Arsenal",
+    "team": "Arsenal",
+    "team_fa": "آرسنال",
+    "title": "Tottenham Hotspur 1-1 Arsenal: Gabriel levels a stunning Mohammed Kudus opener - BBC",
+    "summary": "Tottenham Hotspur 1-1 Arsenal: Gabriel levels a stunning Mohammed Kudus opener &nbsp;&nbsp; BBC Tottenham 1-1 Arsenal: Premier League – as it happened &nbsp;&nbsp; The Guardian Tottenham vs Arsenal live updates: Premier League north London derby team news, predictions and more - The Athletic &nbsp;&",
+    "source": "BBC",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBlSW0tV1hReEJVM2xtcU9vMlI1cVJSVWFIcWtkclBiS1MzbEdaNS1jR3RVTld3TzVvb3ZqXzVyZGRxeHhxYU0zYm1zZ255Z1dDWHAtVzhNS3RVSHo0WlVyMEdYbw?oc=5",
+    "time": "Sun, 06 Dec 2026 18:33:02 GMT",
     "important": false
   },
   {
@@ -979,14 +1254,14 @@
     "important": true
   },
   {
-    "category": "Arsenal",
-    "team": "Arsenal",
-    "team_fa": "آرسنال",
-    "title": "Report: Tottenham Hotspur 1-1 Arsenal - Arsenal.com",
-    "summary": "Report: Tottenham Hotspur 1-1 Arsenal &nbsp;&nbsp; Arsenal.com",
-    "source": "Arsenal.com",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZm1lck9CUzU3WF9sOGN5UkFWZDc5ckhNa2k4NFBCa2E5ZlJUQTk0YjBfRXJnNDRQX2tNd3F3SlQzVHhEVlp4N1dwVUwzZTV4dWs1ZWRBcXJWLUhwbkZlbGRCbGdyZmhXSmlYeHBSWEFCMUlOVDFzd1Y4bzVfajl6aG9NV2Q?oc=5",
-    "time": "Sun, 06 Dec 2026 18:26:13 GMT",
+    "category": "laliga",
+    "team": "",
+    "team_fa": "",
+    "title": "European football: Betis strike late to seal incredible 6-5 win over Atlético - The Guardian",
+    "summary": "European football: Betis strike late to seal incredible 6-5 win over Atlético &nbsp;&nbsp; The Guardian",
+    "source": "The Guardian",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSkRidllhVVNiTUJjT3BuWHQtc29jNGI4ZzJYN242U3I3QXVxdm9acWRqckJCOVdzZjlXdWM3dGpOQ19tWHFwaWt5aTV6Q0pzRUtmTGE3NG5XSmZ2SFJQaHJTVmxqY3BReGpSY0Z4aGlTcVFRTnhZZ25HcVNNUkM4TzJ1TC1xTzNkM3RHZE5nZjV4cVZNTGlzdkZPNjJfU2M2ai1zZ2F3X1otbi1pUkg0cQ?oc=5",
+    "time": "Sun, 06 Dec 2026 18:24:00 GMT",
     "important": false
   },
   {
@@ -1001,14 +1276,14 @@
     "important": false
   },
   {
-    "category": "Real Madrid",
+    "category": "laliga",
     "team": "Real Madrid",
     "team_fa": "رئال مادرید",
-    "title": "Huijsen: \"The red card affected us\" - Real Madrid CF | Web Oficial",
-    "summary": "Huijsen: \"The red card affected us\" &nbsp;&nbsp; Real Madrid CF | Web Oficial",
-    "source": "Real Madrid CF | Web Oficial",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWk04clFoY29aQWRqVFFTUEtGZjJndGt1SmlCbjlCMlVIWUlCcGRyRFRfTEVHb1dQblpPQk10S0VhdGJ5T3N6eXEyZVIzeEdLMjV3OHB5ZlFxYThkMGMwVFVuNTBZYWdBdTdfU1ZPRlBucjRTam01QTM1WGxJekRHQnZvTlpVOTNVR2hjeTdHUkpMYTRjNUNYSk9mVFc0T01LQWpOQzJsUVJpR1ctYXFiRg?oc=5",
-    "time": "Sun, 06 Dec 2026 18:14:00 GMT",
+    "title": "Athletic Club set a new European season record for fouls vs Real Madrid - Get Spanish Football News",
+    "summary": "Athletic Club set a new European season record for fouls vs Real Madrid &nbsp;&nbsp; Get Spanish Football News",
+    "source": "Get Spanish Football News",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYU05dVlnb0I3XzRxNVlPVUtnRzQwSVJkR1h4WnZNWE13VzlkYWt6T3BnenZCUFJlNVFNU2lETGk3d2MtcDN0aFFFZ0Y4QjlsSXlvT3c5aGNwMmNHWG93UDNpd3o0NDM2RUsyWDhRWEtvSHNXeHBEdkRxSTZvcjY4Z3BlWlI5SWk0eFNXYWllejhGb2wzQ0trZjFBRnZJY21TUmsyX2xVY3o?oc=5",
+    "time": "Sun, 06 Dec 2026 18:12:37 GMT",
     "important": false
   },
   {
@@ -1023,39 +1298,6 @@
     "important": false
   },
   {
-    "category": "Tottenham",
-    "team": "Tottenham",
-    "team_fa": "تاتنهام",
-    "title": "Tottenham Hotspur 1-1 Arsenal: Premier League – as it happened - Al Jazeera",
-    "summary": "Tottenham Hotspur 1-1 Arsenal: Premier League – as it happened &nbsp;&nbsp; Al Jazeera",
-    "source": "Al Jazeera",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbFk0NUQtbFoydUYtSktaLVdFN3VNSHZHb2E5WUJLSEVBUE1jT2FINkZuaGg5S0pPblQtWEYzeVhKbEt6a2J4Q0ZPdmVIWW9XZUVJd1U0Tm5zQ2g0V2U0empCTEktdXJpZnJ0QWI3QWtYLVdzZElRU1RibnpWdW50ZUEzNmh0NUc3TXRnNlBvSVBTZlJtYkY4OVRuMNIBoAFBVV95cUxPNUo3S2tnUVhPRkhvb0MzRHAyZG5zZjhubmxiMzU5M3VyVVFZNE5tODRFeFJPb2RycTdybVU5eERoM2R0djkwSThxaHNPV2lRZW1kckd6eV9OYzl0RENrNjBNWUt6cTNmN1Zoc3dwa1NIamNYQlVFV1hSa0cwRzBMQ2oxcUxscmtQNnFwT21XX2MxQWU1ZnBIcjFfTjVUdG9C?oc=5",
-    "time": "Sun, 06 Dec 2026 18:02:02 GMT",
-    "important": false
-  },
-  {
-    "category": "transfers",
-    "team": "Bayern Munich",
-    "team_fa": "بایرن مونیخ",
-    "title": "Pundit thinks Bayern Munich has no reason to sweat Michael Olise transfer rumors - Bavarian Football Works",
-    "summary": "Pundit thinks Bayern Munich has no reason to sweat Michael Olise transfer rumors &nbsp;&nbsp; Bavarian Football Works",
-    "source": "Bavarian Football Works",
-    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTFoxcEE1T2lMVkpXTGtuYmR1TUtsb1c3Tk1DVzgwU21KT0FFeXJESFRWcU55MkUzUWJ6T0VjWWpCMTh5d1BlZzNSTjJodUFWUEtCcEwteVBFc3NnZ19oR2F1WXV0c19DNDk1aDgtM3FfMmgzSTllYWNoUnNNMXNCQTZzMm9Na05vOTd5VXNJRWpwVmNnMTlHRGdzVDRtZWNVeHExckRTV25mUDFXb0dkM0Q4UUFqNWxaRnhvNkFFQnVBZ1Fhd0VXaVJTU2ZWR2VmWVgxekdXUGtmSGotbnFHcjdmQlpxM0NDdTJsTzJtV0p1Zw?oc=5",
-    "time": "Sun, 06 Dec 2026 18:00:00 GMT",
-    "important": false
-  },
-  {
-    "category": "Manchester City",
-    "team": "Manchester City",
-    "team_fa": "منچسترسیتی",
-    "title": "Premier League releases Manchester City guilty verdict in full - The Times",
-    "summary": "Premier League releases Manchester City guilty verdict in full &nbsp;&nbsp; The Times",
-    "source": "The Times",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWFZuQWpwNndiQlVJMU9YWjgwVUpwZWY3d01DUTZwenlma1Y3d0FsUl9rWFBHd1lPdGNjSVBqOHdxN0Jib0RuQ3UyRjViWnNmNURBS01hUFhVblpyWnpPODFvblgtQ1BNYk5qVS1mWFZnVUxKNV96bzJHVzVpZ0QxZE5yekJrS04tWDVweTl0WGNWMzNkVHpUV0JmcFFmR2RheDFqcjdDVzdnYk8zVnpF?oc=5",
-    "time": "Sun, 06 Dec 2026 18:00:00 GMT",
-    "important": false
-  },
-  {
     "category": "Inter Milan",
     "team": "Inter Milan",
     "team_fa": "اینتر",
@@ -1067,69 +1309,25 @@
     "important": false
   },
   {
-    "category": "Liverpool",
-    "team": "Liverpool",
-    "team_fa": "لیورپول",
-    "title": "Liverpool January transfer move now clear and £172m missed targets have proven it - Liverpool Echo",
-    "summary": "Liverpool January transfer move now clear and £172m missed targets have proven it &nbsp;&nbsp; Liverpool Echo",
-    "source": "Liverpool Echo",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORDZHZVBMdVMwWUFvZDNxbWI2T0htMThWODJFQkNPVkFqYlVwa013bVZleC1VcUFKb0haLWtTUWNyWlNsNkEtSW5ieTVGVWdTc1ExaDZSTF9wdzdQcnF6d2E3QkJOd1h1bDdJQkFrVjNkWkhWU09xcm5MV0xkeFc3TDlkaVBNZ1dMMFVLNGpwZjdJVm05eXNYanFEMFpZNXhYVkFpdzZ5RmI?oc=5",
-    "time": "Sun, 06 Dec 2026 17:59:00 GMT",
-    "important": false
-  },
-  {
-    "category": "Atletico Madrid",
-    "team": "Atletico Madrid",
-    "team_fa": "اتلتیکو مادرید",
-    "title": "Real Madrid player ratings vs Athletic: Dean Huijsen rescues ten-man visitors - Goal.com",
-    "summary": "Real Madrid player ratings vs Athletic: Dean Huijsen rescues ten-man visitors &nbsp;&nbsp; Goal.com",
-    "source": "Goal.com",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeWNTNHlWN1YyRWxseVZQMGFPTlVBd2tvWVFSYVM2emJLLTZ5a3dyc2tNRFgtYmo5M3IyS2xBUmprSnNLOVROSGpOYTVvRFVXcHdVU2NvTFRhZzVJOGRDWHVpLVZmMzM3cUNyRjI2UjVxNjlFTnhra0Rnbm85T01zY0xfTS1FOVMtc3h1RHd1cXljMGNJOHlGMGxFdnYxeU9vLXVzZXVYYVJSbHVsTDdPTWNzNG1GdUU?oc=5",
-    "time": "Sun, 06 Dec 2026 17:56:34 GMT",
-    "important": false
-  },
-  {
-    "category": "Real Madrid",
+    "category": "laliga",
     "team": "Real Madrid",
     "team_fa": "رئال مادرید",
-    "title": "‘There is no respect for Real Madrid’ – José Mourinho explodes at La Liga & Spanish football after Athletic Club draw - Yahoo Sports",
-    "summary": "‘There is no respect for Real Madrid’ – José Mourinho explodes at La Liga & Spanish football after Athletic Club draw &nbsp;&nbsp; Yahoo Sports",
+    "title": "Jose Mourinho gives fresh referee criticism after Aurelien Tchouameni red card in Real Madrid draw - Yahoo Sports",
+    "summary": "Jose Mourinho gives fresh referee criticism after Aurelien Tchouameni red card in Real Madrid draw &nbsp;&nbsp; Yahoo Sports",
     "source": "Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdHoxQkFUR0dBWE41SGd2WHRQMkwxa3ZKT1hRa2VTTExhSE95VW5DVnpXY1NSQ2VQTlAxWWhhQkE5VDViZjZTTGljVnBJX2NqT2gyVnpqUmtQb2tnTWU5LUx4TXkzRFdtWlFCOVZJbUltYmhoeFBwejk5NWViSFJiSzF6Vm5yOU4yZnc?oc=5",
-    "time": "Sun, 06 Dec 2026 17:54:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX2w0WENLa29qN0tjVGVYRDRXMk1DZW5fWVpKQ090aFJZOWIxVi1mUnJQOVlYOWotc3FKVkRfVHJxMWNXVko2bERNRjgwSlNYdHdSUXFENlhObnA1SFFtVUlKWC1DU0ZtWVZzX2R2RzVJaFRpM1BBQTdjTk04V3Q1dDRfZWhlQUNmWUpKWmVaeTREWU0?oc=5",
+    "time": "Sun, 06 Dec 2026 17:58:50 GMT",
     "important": false
   },
   {
     "category": "laliga",
-    "team": "Barcelona",
-    "team_fa": "بارسلونا",
-    "title": "Video: La Liga closes in on Mourinho as fresh slip and refereeing storm widen the 'gap' to Barcelona - LiveScore",
-    "summary": "Video: La Liga closes in on Mourinho as fresh slip and refereeing storm widen the 'gap' to Barcelona &nbsp;&nbsp; LiveScore",
-    "source": "LiveScore",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZXZRYVNXMHQ3T1h3UFRfTF8tZHl4aUVDbkpHY0syVVU5WVhnUnBXaDcyNFRKbExVeGpSNXc3eWN1bnhEZTJIckVHSllKZElQdmUyZzZNSi1WTXE1X0dzT0NmMEJua0RCSUdSeVhoNGt2UDlGcmRKbkQ0UGRxMHl4U3dXRjZuUjFfT3ZvNzJFTFBVeGFJVDBwSC02NTgyVVJ4ZE5wQ01EdXl6aWhQeTN3SFlSdm03NzhxdWJGUTFTWWdha29yWmMtT2pJdklRaW43LUtudFdjYTBYZGg1V3RwZGh5NFZDbDdW?oc=5",
-    "time": "Sun, 06 Dec 2026 17:41:17 GMT",
-    "important": false
-  },
-  {
-    "category": "Real Madrid",
     "team": "Real Madrid",
     "team_fa": "رئال مادرید",
-    "title": "Courtois: \"We fought and could have won with ten men; that says a lot about the team\" - Real Madrid CF | Web Oficial",
-    "summary": "Courtois: \"We fought and could have won with ten men; that says a lot about the team\" &nbsp;&nbsp; Real Madrid CF | Web Oficial",
-    "source": "Real Madrid CF | Web Oficial",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaENSZ3dXZDN6eUhkLXBxWVJMc1RLSUVLNk13aDB6ZXNsY0xsUHpvWnJrYWIxelpLRU83aXBvaXFURklFQk82bnhuSnpFQ3Z5c21BdEZaTVdSdjNPekpPaktxRDJzeks4ZGkzOUlFaERHSDVYN2E5amtpTTVrSWZBUkdydWRIdEQzSjlNeWNRTndueFdPYmdrRUhHbGRleVE4MXBoOUM5UUNfdnlJaTBCTnAzZHNINlczSTA1OWtB?oc=5",
-    "time": "Sun, 06 Dec 2026 17:41:00 GMT",
-    "important": false
-  },
-  {
-    "category": "Barcelona",
-    "team": "Barcelona",
-    "team_fa": "بارسلونا",
-    "title": "Barcelona handed timely injury boost before Man City - Get Spanish Football News",
-    "summary": "Barcelona handed timely injury boost before Man City &nbsp;&nbsp; Get Spanish Football News",
+    "title": "'There is no respect for Real Madrid' - José Mourinho explodes at La Liga & Spanish football after Athletic Club draw - Get Spanish Football News",
+    "summary": "'There is no respect for Real Madrid' - José Mourinho explodes at La Liga & Spanish football after Athletic Club draw &nbsp;&nbsp; Get Spanish Football News",
     "source": "Get Spanish Football News",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMUNOWVd6Z3BmZ244TkxyYXdxQTN0NlUtMjRwbHZlWGI1eU5jbmNqT2JPcTVqc0F1YWttcGNhcXdzcXhRdlJEYll4ekJ0cmk4X2RYcG1rS3BnVm9jTHRSb3cyaXBwc0Q5ZUJxTGZEMHpLY2hjQXBJT0dRVXBtZ1UxLVJaZ01WY1JkM2JDVUgzRQ?oc=5",
-    "time": "Sun, 06 Dec 2026 17:39:52 GMT",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUm1QeWdJV2paVjBkMmJ5RWVGc2t0ZXQwMUxKRWtHbWMwME5ZcERyU2M0TU4wTmpTdEFUd3NtenVNWENZaDZzdlliOGNyZWFTd2FSX1AtaUp0LXE2QmxMYmtaSTBkMThtVFE2OFcxRG9ud0JuN3c4U25CUTNuNXA0N2xEM0hxSE50RVZQWUVSZVRTcndjMEZOSU5Qc2dUVjlvejJPdlpIS1dsMDU4T0E3YUMyYVJ1dktIeWNVX1M3dFlmRjBnRmpXRENaR3FTMzRTX0JtU3Vqa29MaW5hYlE?oc=5",
+    "time": "Sun, 06 Dec 2026 17:54:26 GMT",
     "important": false
   },
   {
@@ -1144,36 +1342,14 @@
     "important": false
   },
   {
-    "category": "laliga",
-    "team": "",
-    "team_fa": "",
-    "title": "Tchouameni sent off, but Huijsen rescues Mou: Real held in Bilbao, now Barca are 8 points clear - La Gazzetta dello Sport",
-    "summary": "Tchouameni sent off, but Huijsen rescues Mou: Real held in Bilbao, now Barca are 8 points clear &nbsp;&nbsp; La Gazzetta dello Sport",
-    "source": "La Gazzetta dello Sport",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSV9BRlZlYy1rNS1vUnByS2UzUEQwQ0VpbTRvOWNVT0E1SEtEdVB3QzhSWG1nS1pCYWZIVE9uM2ZETkRUSlItVE1XV2dhdVY0Y0hxZDJuSnhDZ2NUQllUWnhsZTYyQzh4d1JjMm9QdDFoYzVoZ1dNYktHSlZzdlVhUDVCMXRfRjQ2WHVtOTdGdF9nNkVBZWc4aDM5blJ3ZEVsak8xZUtTTmtZQjFuZFFEcFFHOE7SAboBQVVfeXFMT3ZJUVBLTTQ5QmFwbTJ4UkNUYmhPblpZejI1VDZsZ1pHV2haUjQ2UURDb2M2a1h2SEtRWC0tckhjalhWenl3ZGNyX0VBSkwzNDhxYjZCVXkwOHNZNWNnYTBSUklEaTVtaFM4MUJiT1dFZlpQd05VZDhGVS03ZnJRYU1oTHU4cC1QY1BLdHZhV0VqN3J2ZEVsbldtNVIxNXdnbWlaSEZqQVpkLXFvNGozd3VhbHJlV0FNakVB?oc=5",
-    "time": "Sun, 06 Dec 2026 17:37:56 GMT",
-    "important": false
-  },
-  {
     "category": "Juventus",
     "team": "Juventus",
     "team_fa": "یوونتوس",
-    "title": "Serie A Liveblog: Lazio-Atalanta, Juventus-Udinese, Milan-Parma - Football Italia",
-    "summary": "Serie A Liveblog: Lazio-Atalanta, Juventus-Udinese, Milan-Parma &nbsp;&nbsp; Football Italia",
+    "title": "Serie A Wk14 Liveblog: Lazio-Atalanta, Juventus-Udinese, AC Milan-Parma - Football Italia",
+    "summary": "Serie A Wk14 Liveblog: Lazio-Atalanta, Juventus-Udinese, AC Milan-Parma &nbsp;&nbsp; Football Italia",
     "source": "Football Italia",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORklCVE9kUU1MdFIzYVVUUEplZUNzUzJmeHRsWjhEZGxOYzBQSGtrV0RBX1MwQVRVSlhrU0hLZ3ZsUXJQeUQ1eEVWbmNJOXd5cFFuM0tiWkE0REpWdEN5Q3hqWFRYb0hxanpINGtVOGxlVHMwa1pxbk9WLW14RUdFSA?oc=5",
     "time": "Sun, 06 Dec 2026 17:33:59 GMT",
-    "important": false
-  },
-  {
-    "category": "Manchester City",
-    "team": "Manchester City",
-    "team_fa": "منچسترسیتی",
-    "title": "Man City timeline: From Abu Dhabi takeover to 115 Premier League charges - The Independent",
-    "summary": "Man City timeline: From Abu Dhabi takeover to 115 Premier League charges &nbsp;&nbsp; The Independent",
-    "source": "The Independent",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaGpZa1RwNk8xcEt0R2VzaGJTUTA0eGxhbEJrYUFVbFExMG85dF80VXlEVTJHemswRUlzeEJhMlM2aVlpSlFWM3puaEpVOEVVZVd1RG4xcU8zZldGSGRhdHhTMnNzYzhZZHRtQ29JLTNvQUJiTi1LQXJXMXRJT1JmUXhRZ281SG1jRzlGMEdPVkNJY3ltOUZLbkhpSmVOTWIyY0xFTXZydWc5VEpSTHpsa3VqZVQxQQ?oc=5",
-    "time": "Sun, 06 Dec 2026 17:32:57 GMT",
     "important": false
   },
   {
@@ -1188,6 +1364,17 @@
     "important": false
   },
   {
+    "category": "Bayern Munich",
+    "team": "Bayern Munich",
+    "team_fa": "بایرن مونیخ",
+    "title": "Vincent Kompany focusing on positives amid Bayern Munich slump - Bavarian Football Works",
+    "summary": "Vincent Kompany focusing on positives amid Bayern Munich slump &nbsp;&nbsp; Bavarian Football Works",
+    "source": "Bavarian Football Works",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTDBHZXVPSEVvdzIxVFYwdkdQOEZ3RzllQ2lxSjFxVnZQa25iV2pWVlZLc3B4dU9wTHcxa0dJS2k5SUtFNWVtVzdHRm12NUlKVDFTaWV2bDBFZHpXLTdUTmtwWVdmM255QWZJbHdtY2dHZkVmODFQbVB2UkNvNlk2dXpyeUhaVHNIQ2ZDMVZqVEJPZ1dCTWpMeGwyc1VPTW04ZFBReHZMQmFUbVRYV2txdy13Qm93OENHRkhwNnFhZS1RMy12ajk5bV9FUG4yRXNPenlJT3drcW03N1pKRVJzdHA2akoyd2ZIbkRQZkJn?oc=5",
+    "time": "Sun, 06 Dec 2026 17:30:00 GMT",
+    "important": false
+  },
+  {
     "category": "laliga",
     "team": "Real Madrid",
     "team_fa": "رئال مادرید",
@@ -1199,20 +1386,9 @@
     "important": false
   },
   {
-    "category": "Manchester City",
-    "team": "Manchester City",
-    "team_fa": "منچسترسیتی",
-    "title": "Premier League reveals Man City appeal timeline and publishes full decision of guilty verdict - The Independent",
-    "summary": "Premier League reveals Man City appeal timeline and publishes full decision of guilty verdict &nbsp;&nbsp; The Independent",
-    "source": "The Independent",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONjZwUmhZdDJnNi04aTI3eVpJQmU5bkdSYTgtSk44bFZyWHFMcF9yYkxEMWxWQzA3c3IwUVMyeW9VX1AxZW5qTU53NTJMSUQ5T0xjSGpveDF5YmRGc0lqd2tiWkZPdjRVTUU5QkNQckxneFUtSkwyaEIyQ2xrLUVERnJiMFJFNFE4RzVXWjVrVkxNMTVJbEZRMFk3cWVVNmMtQU56Yi1VMm54aXhBWjdNdVRtX2xTRzZXbFE?oc=5",
-    "time": "Sun, 06 Dec 2026 17:25:00 GMT",
-    "important": false
-  },
-  {
-    "category": "Manchester City",
-    "team": "Manchester City",
-    "team_fa": "منچسترسیتی",
+    "category": "Manchester United",
+    "team": "Manchester United",
+    "team_fa": "منچستریونایتد",
     "title": "Transfer rumors, news: Phil Foden facing uncertain future at Man City - ESPN",
     "summary": "Transfer rumors, news: Phil Foden facing uncertain future at Man City &nbsp;&nbsp; ESPN",
     "source": "ESPN",
@@ -1232,6 +1408,17 @@
     "important": false
   },
   {
+    "category": "important",
+    "team": "",
+    "team_fa": "",
+    "title": "BREAKING: Nebraska football to play Florida in ReliaQuest Bowl - The Daily Nebraskan",
+    "summary": "BREAKING: Nebraska football to play Florida in ReliaQuest Bowl &nbsp;&nbsp; The Daily Nebraskan",
+    "source": "The Daily Nebraskan",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTW8yVzZrbjZsVlgtR2hiT1E4LWNucGFZTHlHWU9BTFVVZHFsd1dxeWFOZFY5SDZFWi01YVpid0tEWldoWklSZFl5aEtWb2J2WFkyYjV4aEs5NHB3UUlRWlZwUjJTMU5nRzQtZzJnN3duNk1Sa1BHczJGc05DaFVCT09lTVI4bFRxeTlvYkxmeXZuM2tLeGUxcm0wODZiSnBPWXlneElxQTJJTUtVWUN6d0tsNTlYajVzcGNsTldFUVVyVkZ5SFhJQ2lfbllNRmtuTUNZZHpOeVJOMzZtc0lKaG5kNA?oc=5",
+    "time": "Sun, 06 Dec 2026 17:08:00 GMT",
+    "important": true
+  },
+  {
     "category": "Manchester United",
     "team": "Manchester United",
     "team_fa": "منچستریونایتد",
@@ -1240,28 +1427,6 @@
     "source": "Sky Sports",
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ1RMX2tuSTQ5c2NHX0x1VzNyUlNFTEtYOWNBNzBRRGlvRndrRjk5bHA5OHFQQTRUcWpNZnJPOEpKMzZrUGdzVTJQMEZDRTdZcVNsRTVFd2hheTNsYkVXZlZoal9PWFlxQU1GcG9Lb0VsTUU5R0U4ZV9YREhXTzhEYnB2YVVwcDF5TUhNNm5BeFB0cVEzNVBLNWdZZkoxQk94ZmxuQmxoQzBYQ2hEVDllY3RjV3AtQUJ5SEJ0NV9XSFVhWFdZVXpvOWtsc2x1RTVobC12Y3ZUNEt3ZVk?oc=5",
     "time": "Sun, 06 Dec 2026 17:05:22 GMT",
-    "important": false
-  },
-  {
-    "category": "Borussia Dortmund",
-    "team": "Borussia Dortmund",
-    "team_fa": "بوروسیا دورتموند",
-    "title": "MOTM Poll: BVB Victorious in First Revierderby since 2023 - Yahoo Sports",
-    "summary": "MOTM Poll: BVB Victorious in First Revierderby since 2023 &nbsp;&nbsp; Yahoo Sports",
-    "source": "Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNd2RBY2k3RWRtWmxSOEx5OEVkOF90b2xKT2lhTkFwMkVvejhXWXVWZkdnd1ZBbzZZeDg1YTV4ZDdmOWx5ZW5YeE5VX1JSdl9nN2F5aTRtbjliM01lT0lWVE4yTFBSZTVsTnlXR25HS0NGYXppZDRRTm04MW0wNWlVSEF2U0c3VWt2bm0wcDgxSQ?oc=5",
-    "time": "Sun, 06 Dec 2026 17:02:59 GMT",
-    "important": false
-  },
-  {
-    "category": "Paris Saint-Germain",
-    "team": "Paris Saint-Germain",
-    "team_fa": "پاری‌سن‌ژرمن",
-    "title": "The lowdown on PSG - Aston Villa",
-    "summary": "The lowdown on PSG &nbsp;&nbsp; Aston Villa",
-    "source": "Aston Villa",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zWkRnbnQ0V1czQUpNRUNJNlF3U2lyOWZrVktUUzc4akhuRWlxRXRPR1JkekdWUXMyVWNIY1hMckNWZTd4dG1ybzdKYVNXVElaQ0ZCaGRzeE56RU1PM01WMnlVV1ZGWUtLaWRqMlFSMVRlZ3AxVFp3?oc=5",
-    "time": "Sun, 06 Dec 2026 17:02:50 GMT",
     "important": false
   },
   {
@@ -1279,132 +1444,22 @@
     "category": "Chelsea",
     "team": "Chelsea",
     "team_fa": "چلسی",
-    "title": "Cole Palmer criticism 'ridiculous' says Chelsea team-mate Morgan Rogers - BBC",
-    "summary": "Cole Palmer criticism 'ridiculous' says Chelsea team-mate Morgan Rogers &nbsp;&nbsp; BBC",
-    "source": "BBC",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kZURGeWVZUXlKOEtlOHVZWnM3WEIxbVcxSkJVLUZlTS0yR1dIRElTcXBMc3RxUXNQXzZfRVNoSUU0SDBZWC1CWkFZNmNEa3ZnaURYZlZ3NmpEU3FmRUNlQTJXZ2ZFTkZx?oc=5",
-    "time": "Sun, 06 Dec 2026 17:00:14 GMT",
-    "important": false
-  },
-  {
-    "category": "transfers",
-    "team": "",
-    "team_fa": "",
-    "title": "Wisconsin Football Transfer Portal + Retention Tracker: Every Player In, Out and Re-Signed - Sports Illustrated",
-    "summary": "Wisconsin Football Transfer Portal + Retention Tracker: Every Player In, Out and Re-Signed &nbsp;&nbsp; Sports Illustrated",
-    "source": "Sports Illustrated",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT0hHbnBTdGctV0dUVzZEcVpHa2pPaXRGamhqU2t2TzlZVWl2ei1XMlhWekpoZWxaekVWejFwcmk1VFRTUmFVQWpndnp0S0I5RkFWdGFoMnRaZXVUQjBPYzVQTHloLXZCSzJsaFJxZUtkVFNJejkxanNjazJzRFl4c2t3ZXl2M2NCZ0s1ZG1fZUFBcVl4WGZoYWUzMUZzU0IteWRadkRCLTBpR3BWTzdGWnN6NS1xbXljWXhCcDlHRnJMRHlmT0xZdWYwSXU?oc=5",
+    "title": "Morgan Rogers slams 'ridiculous' Cole Palmer criticism as he reveals Chelsea crisis meeting - The Mirror",
+    "summary": "Morgan Rogers slams 'ridiculous' Cole Palmer criticism as he reveals Chelsea crisis meeting &nbsp;&nbsp; The Mirror",
+    "source": "The Mirror",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYkM3clRNeEpFakoyRmFWRGVyaXMzTjVCbHJDOVdBeU9RcUVaMTdDZm9lSTFMdlIyT3FwVzljbFVwWi1ZNmE3WTRWdnJlUWxmVHl4dVIwVHlKNFJCdEhyMDFEMmQ3djFTWFhPM3R4aU9yNjdSV1FXcXNJWG41aEpRYlN3WEFwOTlNUXc2S1FWdWRia2h3bU9fcNIBngFBVV95cUxNMUJlUWVqWi0xVXdSWEJfd0c0elBMb21Hd3NDTTB4dG03bVg3Q2pJYjdVWk9fSXd5dkRwNkxNd2hmczJaT1NLNDduTG55UE1tVXo0MGg4VDZkb0h0X0oyUG9PZWg0cWYweU92YU1ERUpiQl9odzlFRzhzbTFKWlhGOUtseHRuR1RSdW1lMEVqdjZGZF9hYUZjRkRGUFU5UQ?oc=5",
     "time": "Sun, 06 Dec 2026 17:00:00 GMT",
-    "important": false
-  },
-  {
-    "category": "Barcelona",
-    "team": "Barcelona",
-    "team_fa": "بارسلونا",
-    "title": "Joao Cancelo trains with Barcelona ahead of Man City clash as Marc Bernal returns - Yahoo Sports",
-    "summary": "Joao Cancelo trains with Barcelona ahead of Man City clash as Marc Bernal returns &nbsp;&nbsp; Yahoo Sports",
-    "source": "Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWHNNQW9JYVFDUHVwSzY5WXJPT0R6eGJkY3pUMW1hVXdpbEd0N2tiSUhGbEV2X18xcG1YOVFQbHNCMFUxODNqVHJwYTV1REJQb3VVZVlkZzRBX3NPR2JIWHJuRmJVbFFBaUlJRl9EV2xZd2tBb2VLM1ZyQW9udGVTY0x6VklwOEx1S09lOTN6dEE3SFVCMHc?oc=5",
-    "time": "Sun, 06 Dec 2026 17:00:00 GMT",
-    "important": false
-  },
-  {
-    "category": "transfers",
-    "team": "",
-    "team_fa": "",
-    "title": "2027 FSU Transfer Portal Tracker and Ongoing Discussion Thread #1 - Tomahawk Nation",
-    "summary": "2027 FSU Transfer Portal Tracker and Ongoing Discussion Thread #1 &nbsp;&nbsp; Tomahawk Nation",
-    "source": "Tomahawk Nation",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRzczbC1Uc3ZCNFRobno2cFpidnlKTHMxTk90NHdHNkFIVnJjUXJSb1ZtMFBaZnhScEtIU0tZS29icG9VWjBEcEprRXMydDNBalpNNlNRNXd1UldFVXIwMUdtclFJcmE5QkRUTVpBajVoYzUzYkl2OGxacW9adlpYcnlVOUpMdjBtUGhEMzBlNzlwV0JuVlVzTU9kNzBKVWFkRENTRGgzdFBsM29vNTB3TDZMdXdIX0xVZlE?oc=5",
-    "time": "Sun, 06 Dec 2026 16:58:11 GMT",
-    "important": false
-  },
-  {
-    "category": "Manchester City",
-    "team": "Manchester City",
-    "team_fa": "منچسترسیتی",
-    "title": "Commission says Manchester City officials misled inquiry into club finances - Al Jazeera",
-    "summary": "Commission says Manchester City officials misled inquiry into club finances &nbsp;&nbsp; Al Jazeera",
-    "source": "Al Jazeera",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNUxJcl95VkNjbGprV21TeUZmTC1fVDdHakd2WGJaUnNnMjh2akZiczZtT1F3RUtBamdEUUhNMzJtcDlFNHM5YWJIQllsWnRXNmF2OHpDc3VKbzZGdFVPclZvb2hvUUVKQ2ktZGJGeUdOMS1VOFNGdVprWlhxeFgyOERpLXJURzl3WnY1cmE5VGxyYXR5YlI3OThCa1FhZ0FNM2lMdXp5R2pNbVJNQTNOXzltX0dzWEtNNHfSAb8BQVVfeXFMTkNhSnliRGphWXZEbTRLRFNRbm8yWU8zY0ppbHpPR0ZNR3JnVDh6QW8yLVM3bDV1eUJycU1QRUFlOU5US19rdHM2Rkd6ZkFIRV9fRzctUFUxWGxzYzhiNTBya1MzcDZvcnQ5UTllY3hBOFBCZ3ZScjdLd21lR2h5ZVpFZEMzSnBqSVFSeF8xNFU0NXFRZTVDUzJmclRESWJ0UEhsRy1tc2ZCNUdlOE1iX1BmeVItZFpvM0NqVEo3Uzg?oc=5",
-    "time": "Sun, 06 Dec 2026 16:54:17 GMT",
     "important": false
   },
   {
     "category": "Juventus",
     "team": "Juventus",
     "team_fa": "یوونتوس",
-    "title": "Juventus – Udinese – live · stream · lineups | Serie A | All Football - 懂球帝",
-    "summary": "Juventus – Udinese – live · stream · lineups | Serie A | All Football &nbsp;&nbsp; 懂球帝",
-    "source": "懂球帝",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Bd3ZaYm1VUVBjU3RoeFFBcDhPYkhwbGpEV1djX1Jxa01ZdHcwazFMdjdGaVBVZTkzNHpQVlYyOHFOVzFFalBPbmFhUHM2Q05L?oc=5",
-    "time": "Sun, 06 Dec 2026 16:43:12 GMT",
-    "important": false
-  },
-  {
-    "category": "Manchester City",
-    "team": "Manchester City",
-    "team_fa": "منچسترسیتی",
-    "title": "Manchester City charges: Premier League report says Khaldoon al-Mubarak, Ferran Soriano knew of funding scheme - CBS Sports",
-    "summary": "Manchester City charges: Premier League report says Khaldoon al-Mubarak, Ferran Soriano knew of funding scheme &nbsp;&nbsp; CBS Sports",
-    "source": "CBS Sports",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZ0RMT3hkSGRwQkZLQnRjTUpKcnA0c0YteWtXaTdnbk1sWmdBN2FocVRxenEtQzMtWXhlREtwMlVaSVNXcVF6N2xVWlk0M1MzbEhWQjFoVHltUDdSendsX0E4aG9Vd3dTQWY3QUhhUmxXTm9LcUpDMERyeG5IdEI1MzJpWGpSMVFwY0Rka2ExbFZLaGptdjNOLWctNTMxd2VNZVBfOXUyMmR1VksxcHkwdjA2MndrNEdtY0xRZXNfWHhrLUt2ajFCMEQzQTUwSlBHc2syZGFMYW1TUWtIS29Tcw?oc=5",
-    "time": "Sun, 06 Dec 2026 16:34:11 GMT",
-    "important": false
-  },
-  {
-    "category": "Juventus",
-    "team": "Juventus",
-    "team_fa": "یوونتوس",
-    "title": "How to Watch Juventus vs. Udinese for Free? Start Time, Live Streaming Online & TV Channels - Yahoo Sports",
-    "summary": "How to Watch Juventus vs. Udinese for Free? Start Time, Live Streaming Online & TV Channels &nbsp;&nbsp; Yahoo Sports",
-    "source": "Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVXRlWlYwaUVaTlc0Z0k3RWlIQmRham9OUlNIT2RxTlJyVS1sMDhkclNtT1dpRjhqNzZ1ZE9zWUxNUHpCYnNVUmFKckU0M0lwbFNtdXRya2JFOWJKMml4dFZ2b3gtZFVpa19DU2dIT2xrZTZ3bkdMOXp4dk02S3hGdkItZ1ZUMC1vZ2ZaQVhkdw?oc=5",
-    "time": "Sun, 06 Dec 2026 16:31:00 GMT",
-    "important": false
-  },
-  {
-    "category": "Chelsea",
-    "team": "Chelsea",
-    "team_fa": "چلسی",
-    "title": "A captain's performance from Moi! | Video | Official Site - Chelsea Football Club",
-    "summary": "A captain's performance from Moi! | Video | Official Site &nbsp;&nbsp; Chelsea Football Club",
-    "source": "Chelsea Football Club",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LNFBjQjdtcUp6cUFTbDRaQWk5dk9qaUtPNkR5OHV3YnprRWgxYzFqNDY0cTBLRHhoVlFFcE5adk5uVGJ5SUtqTk5ETFMwY3F4Y3EzTGdvQURKbUJmZnc4VkV5Q2VJQUNZMmFMNE9CTEl6WEE?oc=5",
-    "time": "Sun, 06 Dec 2026 16:30:14 GMT",
-    "important": false
-  },
-  {
-    "category": "Tottenham",
-    "team": "Tottenham",
-    "team_fa": "تاتنهام",
-    "title": "Tottenham 1-1 Arsenal: Premier League – as it happened - The Guardian",
-    "summary": "Tottenham 1-1 Arsenal: Premier League – as it happened &nbsp;&nbsp; The Guardian",
-    "source": "The Guardian",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWXRoWlFxcXlPTV9kQzBCVC16ejhXYUxnTUtjMFRWX2pmLS1jbzEyTGZoaTBaWVJOZTBYLUJQRmMxWUhVV3VsN3Z3S0Y1eHJhQXJMUlUySVFwNmRpTDhSSUJwWHBqbXBmeUg1NWRYMVBERkhZWWNveWRvOGRNSWQzblpqb3hlci0yelpVTnhOaFh3ZjktWW9rMA?oc=5",
-    "time": "Sun, 06 Dec 2026 16:30:00 GMT",
-    "important": false
-  },
-  {
-    "category": "Manchester City",
-    "team": "Manchester City",
-    "team_fa": "منچسترسیتی",
-    "title": "Manchester City scandal: Probe implicates UAE’s Khaldoon but clears Sheikh Mansour - Middle East Eye",
-    "summary": "Manchester City scandal: Probe implicates UAE’s Khaldoon but clears Sheikh Mansour &nbsp;&nbsp; Middle East Eye",
-    "source": "Middle East Eye",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWU1vb1Mwelg5Q2RmdEUwQmJwUDdjM0lhRFRDYlVtSnFfYVhYZExlTGp3SThUc0JJd2QyNUs5ZVZYSllfYzFaa09qYkdlMmhreFFqeWQwa3NoQjJnR0dOblVTT3FKNEFrVmR0Q0NTR3pteFVBUWdfeEp5N3lyRldrMGlJVzEyZUt5dnREUmU5cXJFTEdyOHQ4em05YURrR0xKSlNCWk1GbEdUelM2SmFkS20tTHUyRUxFbEM1Y2l6QTBJNGM?oc=5",
-    "time": "Sun, 06 Dec 2026 16:29:00 GMT",
-    "important": false
-  },
-  {
-    "category": "transfers",
-    "team": "",
-    "team_fa": "",
-    "title": "WVU Pass Rusher Tobi Haastrup Announces Intentions to Enter the Transfer Portal - Yahoo Sports",
-    "summary": "WVU Pass Rusher Tobi Haastrup Announces Intentions to Enter the Transfer Portal &nbsp;&nbsp; Yahoo Sports",
-    "source": "Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNelhMWVZrYjl4OHpkVkhxYm1xRmFvQWgyVF9RX3E2VmhGMHBNdU5Gd3lnbUpZelNlNE9GQnVzeTJicTBiRzg0T3ZBZ0IwUUNObTN2VGpqbDhxTnBIeWI0TnFUTzJRMmdMUlBlSGpkQWRxU3ZLekg1ajBIMmZjZkNIcU9aVlIxc0plVG5QVmhsRVhxS2l2WDB3SGlGTQ?oc=5",
-    "time": "Sun, 06 Dec 2026 16:28:42 GMT",
+    "title": "Spalletti: ‘The moment is now for Juventus, I change when I want to’ - Football Italia",
+    "summary": "Spalletti: ‘The moment is now for Juventus, I change when I want to’ &nbsp;&nbsp; Football Italia",
+    "source": "Football Italia",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jcDBWN2pjeEt1V0w0RWoteUlmSGtWYkVyM2MwVTFDaWI3Y2FJX3E0MFBQQzNSLVRfajMxcHgyb2ZIZFVCYWhaQ0MxX09admxTRkk4dkFjMjN1TUFEMkJabkVsSUVyQlZFajRHTmpmSERlNnY2OXhhSzhTbkJ2TkXSAYQBQVVfeXFMUG1VMnZieHZFOUpsa0I0NVc4NW1yVTBnV00zYUExLXJFcFYwb3gtRkpRUFA3RHZBN1FlNG1SaHNoWkNUYUpkMUpvOWtxcGZoY1ByZjVEM2FpMXJlY2t0NDgwMWdYcV9RaVdKOHVIMFBNdXBsLU9pWmp6UXQ2SkY4RDUyYnFP?oc=5",
+    "time": "Sun, 06 Dec 2026 16:48:21 GMT",
     "important": false
   },
   {
@@ -1419,28 +1474,6 @@
     "important": true
   },
   {
-    "category": "Manchester City",
-    "team": "Manchester City",
-    "team_fa": "منچسترسیتی",
-    "title": "Manchester City spent £420m on transfers after receiving draft of commission’s decision, report suggests - The Athletic - The New York Times",
-    "summary": "Manchester City spent £420m on transfers after receiving draft of commission’s decision, report suggests - The Athletic &nbsp;&nbsp; The New York Times",
-    "source": "The New York Times",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdm8tOTE3bkRvdmtGcHlhaTR5akpGdGN4eDNLTmZlSTdfTFRtYlhFZER4eUVhSGlGMGNPUklrZjQ2V0Q0Tjczc2JMTjFQODdNR25fQVo1LUk3NnhRaEVWZ0VUQ2FvLVN4eWoxaDczajhGdnhfbUpoSVBfYlBIUW1wRGNBWDM0TnAwbXZsVjJ2bw?oc=5",
-    "time": "Sun, 06 Dec 2026 16:24:35 GMT",
-    "important": false
-  },
-  {
-    "category": "Manchester City",
-    "team": "Manchester City",
-    "team_fa": "منچسترسیتی",
-    "title": "Timeline of the Premier League vs. Manchester City after release of full ruling in scandal - The Lethbridge Herald",
-    "summary": "Timeline of the Premier League vs. Manchester City after release of full ruling in scandal &nbsp;&nbsp; The Lethbridge Herald",
-    "source": "The Lethbridge Herald",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNHFjeWJBTVJwek9URHVMLTVqSENCb3pveWQyclJ5eENOVnloNjRyb1pEOWhRZzlfSmZfR0JXb185QWRJYTY4MXBLRl9xYWo4Vjdrbm9PYWg5akNOamM4Y0treFZrWHktVHRpQVlDWVlhc21vdWpKdUJveUg2MFFnQ01wb3Y5b004cDNGcUtGY3BUWWJtVzZrYldteXV0NEJ0QnFod2hjX0ZGMTYtV2JDLXYtLUN1cEswSzhZLUJKbU1CdUd1MEJEU1A2OXBOQkcxLVVHNTZmdTZsdm1qU3RQX01ZWGdsNDho?oc=5",
-    "time": "Sun, 06 Dec 2026 16:23:21 GMT",
-    "important": false
-  },
-  {
     "category": "Liverpool",
     "team": "Liverpool",
     "team_fa": "لیورپول",
@@ -1452,47 +1485,14 @@
     "important": false
   },
   {
-    "category": "Manchester City",
-    "team": "Manchester City",
-    "team_fa": "منچسترسیتی",
+    "category": "Manchester United",
+    "team": "Manchester United",
+    "team_fa": "منچستریونایتد",
     "title": "Man City ruling questions answered: Who is mentioned in 958-page doc? Who’s not? What happens next? - The New York Times",
     "summary": "Man City ruling questions answered: Who is mentioned in 958-page doc? Who’s not? What happens next? &nbsp;&nbsp; The New York Times",
     "source": "The New York Times",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRDMydXphNXlQQjhoUDh0ZWx4NV9DeHMwYU42UXc2LVMwZDhZbF9YS0tVcjhPLW9wa21tU3VnQ3UwZVZ1dXM3X3B5SXFUSVUyU2VRNHlBZW82UVBUSGpsTWp1VFlXRUVMZENwQzZDMklvSVlMVGNrNFhOako4dHA3NGlObHNmb2hNNGJoSUdUMjBNanl0WUg3ZlhUZTZhVldnU2c?oc=5",
     "time": "Sun, 06 Dec 2026 16:08:13 GMT",
-    "important": false
-  },
-  {
-    "category": "Manchester United",
-    "team": "Manchester United",
-    "team_fa": "منچستریونایتد",
-    "title": "This protest was 20 years in the making for Man Utd. There’s a reason most fans supported it - The Athletic - The New York Times",
-    "summary": "This protest was 20 years in the making for Man Utd. There’s a reason most fans supported it - The Athletic &nbsp;&nbsp; The New York Times",
-    "source": "The New York Times",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQXhrdEVGZXFPb21nb21RMWs4WHl6TUZ4LS1Ra0lGMFE0bGEtQkE2d05pT2c3MUNIakRDd3I3WFZDbWIzbmZ5TlE1b21HaU4xTzJNNHhsS1U2QlU0dnN5bWxZTkdIQXNlZGd4TTRzeHRDM2FUSGZsSUFmSWd2VWNfc3g5bkFDam4zdzU1QnBTS2Q4MTRhMGNFV3F6eGhfZGs?oc=5",
-    "time": "Sun, 06 Dec 2026 16:04:23 GMT",
-    "important": false
-  },
-  {
-    "category": "Al Nassr",
-    "team": "Al Nassr",
-    "team_fa": "النصر",
-    "title": "Cristiano Ronaldo’s latest goal brings him one step closer as unbelievable 90-year-old record is now within... - World Soccer Talk",
-    "summary": "Cristiano Ronaldo’s latest goal brings him one step closer as unbelievable 90-year-old record is now within... &nbsp;&nbsp; World Soccer Talk",
-    "source": "World Soccer Talk",
-    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOaWc5OFR2alJTc0JwNzlfeERIMDlzLWVqWDRIVXFTZXZBT0xlWjNfQzZJaGJVcG9wbWl6VFE0NW5DREdQOElxNGlCXzNHYTFzWVdnQ0lRZFRIWkM3V3FBdGRuT3JrTVhwMWhKdmdpa29CcW1IcDczREVCb3J3SzJ2NlZNb2Y3cUJONG9FWVBvcG1NZ0hOOGtwZmphY09aM0g0cTVJalE3S3d4S0hTS1ItMGloV2hZQ3dSS1luOHZZYlFUQ1I0dG1Dd2M4eDQtMVF3eWdMdC1xbHk0TmV4bXk2ZWhCaTlSRmdEMDd2RWVnS3R3cDjSAfcBQVVfeXFMTnRWVlZfbmdDNUo0OFFibzlOZmRfeW9BT05fNzQ0NFNaVnQ4M192d0ZmVWlkaUZUU2MwZ0hOMERVMG55dEVkblpWLUtoRUlsYUIyOXl3dWoybGNhczhaSDZoM0Q2QnFoenY4WERRazJMaHlfbDdKLWxoV1l0WXhvTmRtZ1huMmtEXzR4bWN6QmRnSTI3em1zMjUyc3doMVJWdi1YNmcycFR4aGx3Vmh1QU01MDY3VnljOEozQnRtc3JvdU1JeUs4WlltZk5CYW0zaEZXQUZ4d1dXZkFaQ01nRk1RdGpsRWI4b2hPYmdHbWpma1NmdmE3RQ?oc=5",
-    "time": "Sun, 06 Dec 2026 16:03:00 GMT",
-    "important": false
-  },
-  {
-    "category": "AC Milan",
-    "team": "AC Milan",
-    "team_fa": "آث میلان",
-    "title": "MILAN FUTURO FALLS TO NIBBIANO & VALTIDONE - Yahoo Sports",
-    "summary": "MILAN FUTURO FALLS TO NIBBIANO & VALTIDONE &nbsp;&nbsp; Yahoo Sports",
-    "source": "Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSWZ0MGhyOXNnYjZyUEdjYW1JcWJhUjBUZU1lazR5bzB2cW1oYXJKV3BuMDI4Yk1nS1FSUTJXN0VLR2pELWhvZWpOSGwyMUF6NlFGak9vbWYxTktJOW9UOHd4bm9yd2JhNU5wWjZnTzNoLV9PVHJESzVKcVJYa1pYV3Vva3ZicGU0eDdHQVhua1J0VWd4QU5lbA?oc=5",
-    "time": "Sun, 06 Dec 2026 16:00:00 GMT",
     "important": false
   },
   {
@@ -1507,6 +1507,17 @@
     "important": false
   },
   {
+    "category": "Manchester United",
+    "team": "Manchester United",
+    "team_fa": "منچستریونایتد",
+    "title": "Mauricio Pochettino appears to blame Premier League after Man United star suffers injury - talkSPORT",
+    "summary": "Mauricio Pochettino appears to blame Premier League after Man United star suffers injury &nbsp;&nbsp; talkSPORT",
+    "source": "talkSPORT",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9oYXFRekRuREp3TGNBSWZjemU4MDhYTUdxY0FtMkhoNERkNHFGUmtDenI5Rjh3a29DWm5aeElSUWZSbkJYVkhXX2lORjVmSlVxZWFQblY5YTlEZElHSjVYSUk0RTRpOGdvSE1VTjF3RFI0QkkzWWhWdkpicmFCQQ?oc=5",
+    "time": "Sun, 06 Dec 2026 15:50:55 GMT",
+    "important": false
+  },
+  {
     "category": "Inter Milan",
     "team": "Inter Milan",
     "team_fa": "اینتر",
@@ -1515,17 +1526,6 @@
     "source": "Nine.com.au",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZ2EwakExYnJaSzhsWm9Ud0p4eFZRV0VlcXN5QmhUazlOZmg2THE1NFgtVVIxdXAydmY1M0NhZ2Vxb05JRUpWUUE2akU5LVJ5cFJCcGtTdUVVM25FVWE1Y3hlQVVfQjk5cHV1QUtiaXFHandsTXk5LXNCSlNTcHBqX0hDV3hxRmE1MEo2LXh4N0w2VUY5NzRkQTY4Zw?oc=5",
     "time": "Sun, 06 Dec 2026 15:49:06 GMT",
-    "important": false
-  },
-  {
-    "category": "Arsenal",
-    "team": "Arsenal",
-    "team_fa": "آرسنال",
-    "title": "Tottenham vs Arsenal: Will Spurs close the gap? Does derby still matter to their rivals? - The Athletic - The New York Times",
-    "summary": "Tottenham vs Arsenal: Will Spurs close the gap? Does derby still matter to their rivals? - The Athletic &nbsp;&nbsp; The New York Times",
-    "source": "The New York Times",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPREJqOC01Q282SF8wZzVGU28taElBWDBUcW9KYnlESlliVVNUbU1DdGJaSEtoUDFFZGZSRlFMM3dLNlZ2QkNWbGpBWWhFdnBVSm9DVFhPckJnTUxlX1AxTXhzdEZ1WXhGcjNUMTNnVjNJSWVQNUpOaW84Tk95bWVQX2s4SjJnVF9malR6U3BGeDZ0cm5zbnBhaTdkUGtIV0N5RFlXa0RaZFk?oc=5",
-    "time": "Sun, 06 Dec 2026 15:45:00 GMT",
     "important": false
   },
   {
@@ -1540,28 +1540,6 @@
     "important": false
   },
   {
-    "category": "Bayern Munich",
-    "team": "Bayern Munich",
-    "team_fa": "بایرن مونیخ",
-    "title": "Bayern Munich may have an answer to its Harry Kane backup problem in Noah Codjo-Evora - Bavarian Football Works",
-    "summary": "Bayern Munich may have an answer to its Harry Kane backup problem in Noah Codjo-Evora &nbsp;&nbsp; Bavarian Football Works",
-    "source": "Bavarian Football Works",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdkNvTmZPSWR2SHpJVE95T0ZGNzZsVXhmYm5LQUE1OFJiUTA2dVppTk9RaEpxUWlfeXBBWm5TNHdfUUU3eDZnQjZyMVU3RVd1ZHhLeEhvcjFXRGo4Z08tM2xSQkpabW9wRVpFc1pPNHBXd0hWeFlYZGoydDVlaDY5Y2VzRGQxQVFQZGFqVFRVUlhjV3NrWUNpdGRSNE5Lc2otbENDX1ZnSDQzanhSY3FVaG1QR3BPamZ3YjZPbVhQV1A?oc=5",
-    "time": "Sun, 06 Dec 2026 15:30:00 GMT",
-    "important": false
-  },
-  {
-    "category": "AC Milan",
-    "team": "AC Milan",
-    "team_fa": "آث میلان",
-    "title": "Leipzig’s David Raum interested in Milan move as Rossoneri prowl - Yahoo Sports",
-    "summary": "Leipzig’s David Raum interested in Milan move as Rossoneri prowl &nbsp;&nbsp; Yahoo Sports",
-    "source": "Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ1ZSdTY2MGdIRndIY0tDTmVtWVlmQ1J1RnJFZ2NnczJRNmtFM0toX3pDbFYyZ1FieVQzVzFTWXczcExKSlE2VDRSc190Q241bmI1X2NtNzdybTF1YWxtM1NNT3FrUEFoRmNyNWFHR0FxZnkteVRURkhac2NDM0tVVzRaTDZQY0FSZmlvM2ctZ0lWLTM1WlE?oc=5",
-    "time": "Sun, 06 Dec 2026 15:27:00 GMT",
-    "important": false
-  },
-  {
     "category": "Barcelona",
     "team": "Barcelona",
     "team_fa": "بارسلونا",
@@ -1571,17 +1549,6 @@
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZkU5OFhQVXY1UF9heFoyNFhxcGsyNmtSU2pwN3ppMUlUdWswRkZNbHNQbXlQYURkS1F6eC1abzREZWN2SWtoekQwR2RwbDhRX3RCb3A2NV9GUXNpd1Y1RUZMWG04MEF4Sm8yb3ZKblBLVU9mX2JlZUZMZXBCYU4ySXF6S1hPNTVxS2o3d1J4Yzd4bDlv?oc=5",
     "time": "Sun, 06 Dec 2026 15:16:40 GMT",
     "important": false
-  },
-  {
-    "category": "important",
-    "team": "",
-    "team_fa": "",
-    "title": "College Football Coaching Carousel: Highest buyouts for fired Power 4 head coaches - Yahoo Sports",
-    "summary": "College Football Coaching Carousel: Highest buyouts for fired Power 4 head coaches &nbsp;&nbsp; Yahoo Sports",
-    "source": "Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX3RoOGZnNXNPTGFPWXNlakc1VVJwNkVoUk4wX2x3VHlZX3VvSUlmMHkwSnFKWE9lYnE0Nklwb2ZFU1ExM1RmMFJfSnpLUUtkRHdfaXFFcTY1NTJrV3NpOFNJUGhPWnFrb2Nvd3AxSk1UU2NJVEFsVGNEVFBPb00ySURSMkMzSDdOOHg0bHlSRVk2Y3lEczZfSklzTFFZVVJ0WmFVc05FZUw0ZVph?oc=5",
-    "time": "Sun, 06 Dec 2026 15:02:54 GMT",
-    "important": true
   },
   {
     "category": "Al Nassr",
@@ -1595,28 +1562,6 @@
     "important": false
   },
   {
-    "category": "Bayern Munich",
-    "team": "Bayern Munich",
-    "team_fa": "بایرن مونیخ",
-    "title": "Bayern Munich actively looking at Nicolò Tresoldi - Bavarian Football Works",
-    "summary": "Bayern Munich actively looking at Nicolò Tresoldi &nbsp;&nbsp; Bavarian Football Works",
-    "source": "Bavarian Football Works",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcmo5dFYzWUYyM2hpWEtZQ1NmN09iZmhsdE9sVFBfOERDYWdvTC10bS1GNGZwRW5pbkNKbkxId0dJcDlCZnNSajRpUmpJcWZ4ek9ONW1DSzJOY090WEhDbEJyOEVIVEJ1WmFFT09OUmc2c3RMT09TNER2Q0VwLXJHUkZDbGJLTW04TXExYWRxR2JoTjVxVnJ1TGRTMzBMU2ZZV0FWMjVwOHloakdlQXlWdXd2aDduWXRrNW4tMHZWZjc?oc=5",
-    "time": "Sun, 06 Dec 2026 15:00:00 GMT",
-    "important": false
-  },
-  {
-    "category": "important",
-    "team": "",
-    "team_fa": "",
-    "title": "Michigan fires Kyle Whittingham after 6-6 season that ended with historic loss to Ohio State and is expected to pursue Alabama's Kalen DeBoer - Yahoo Sports",
-    "summary": "Michigan fires Kyle Whittingham after 6-6 season that ended with historic loss to Ohio State and is expected to pursue Alabama's Kalen DeBoer &nbsp;&nbsp; Yahoo Sports",
-    "source": "Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNVDNIay02clRwNlNSTy01RlhtRVlUQkpjeGl1bjRsakg5UmNoelNiOWhleHc3V0t4QjJiZnhDWDczVUhzdmpCOXh6T0wxTFhZWjkxekZuT3hyNW5GcFRFeEJMODVJWGQxdEpZV1pPcExFNEhMckRlcWFjMm5PYWEtZEJxUmp1Zk1UZmVwbDZ5Y2xRRU1kRWVpLXpSU0xSTDRteVpteXB3dVlIb1lKZVVQU3BjZVU3OHZtY0lVeEZWWFREVEI0Ry1MVVZteElHQW12dW5vTEdPTnBtSk1BNUI4YkJwV05ibUNjazdTSlk3OU9jM0lfYUF1djRuaW1NeTFzejZFSkh6Q05DX2NEbVU3UVMtM3FZRlVhdzlEVWtMR0l4ZGlQZEtIMzZhNnVDTkt1STRnOWlvYk0wTkdBOWZBZw?oc=5",
-    "time": "Sun, 06 Dec 2026 14:54:53 GMT",
-    "important": true
-  },
-  {
     "category": "Real Madrid",
     "team": "Real Madrid",
     "team_fa": "رئال مادرید",
@@ -1628,57 +1573,13 @@
     "important": false
   },
   {
-    "category": "important",
-    "team": "",
-    "team_fa": "",
-    "title": "Michigan coaching candidates: The obvious first call could shake up college football - Yahoo Sports",
-    "summary": "Michigan coaching candidates: The obvious first call could shake up college football &nbsp;&nbsp; Yahoo Sports",
-    "source": "Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYzRxV3ZJa1JYWndGOXgwZ3RYVEJVdXdSY2hDVHNTZnd6LWt5OHBKN3pUMXZ4WDVfdkdwTlB5MGozemxwRlRleHhCcFV3YVlMNGRRQlhXTE1DblVaU1hpSFJxSGlha1VJcE9RM3JqUXhZYmtFaWR6bDNVeDJwVUxDWndOR0ZwTlNxQWxNb0NYb01tenpnZXZvcGFHY2xhdmc0WWoyOVZpNWs1dFJV?oc=5",
-    "time": "Sun, 06 Dec 2026 14:47:33 GMT",
-    "important": true
-  },
-  {
-    "category": "Bayern Munich",
-    "team": "Bayern Munich",
-    "team_fa": "بایرن مونیخ",
-    "title": "Younes Ebnoutalib plays down interest from Bayern Munich, Borussia Dortmund - Bavarian Football Works",
-    "summary": "Younes Ebnoutalib plays down interest from Bayern Munich, Borussia Dortmund &nbsp;&nbsp; Bavarian Football Works",
-    "source": "Bavarian Football Works",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcVJiMWJQaFEwNW9yNlR5QXdQcjVMRHdTaVJTeVF0OUZWNV9qbkZXaVM3UjE0ckM0VkRtb2s2MHBJYlhLWXozM1dQS2RSc3BsREhSWVo1eGhtS3FkN3hqLTRpem9MVTFpQS00MlpqWW0xNGh3RkJlNjRtSWNEVkVZQnV6cS02RkRmQV94M084N0lSMXpLRkx3UUFlbmp6aGl6VHhodWdWcHVqVUg4YjBtNUx5SkU5a1N0cmxyVWF5RG5IQ1RicWx2bHY2REVHYm13YjMyUTlxazYyRk1icnQ2aEpqR3o4NDc1THc?oc=5",
-    "time": "Sun, 06 Dec 2026 14:45:00 GMT",
-    "important": false
-  },
-  {
-    "category": "Chelsea",
-    "team": "Chelsea",
-    "team_fa": "چلسی",
-    "title": "Chelsea eye Barcelona & Real Madrid stars as transfer targets to fix problem position - CaughtOffside",
-    "summary": "Chelsea eye Barcelona & Real Madrid stars as transfer targets to fix problem position &nbsp;&nbsp; CaughtOffside",
-    "source": "CaughtOffside",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeGhRX1I4YWRBMlBEYVI1UFRxMVZNR0Y1azRuU0lndmFpU2MyMTZYbk5jV1E2ZXcxcEY1SGdKRXpxX1FmRHpBU1ZuSmhOWko5cURNTGpGR2pXaTRkUlpEcTZ1RDVJZENtLXNkYm5VbmpUNXYzeUxrVzBkRkFvOTBPZFRvWVBkdmtJT3FPQmotY01NdVhzNlHSAZsBQVVfeXFMTXctWlQzVlNXV2ZiSHp5cGhwdGpyalRybExDMHZxbzZ1VllVcnl3OXFVOE14UUNhRWpzZGFMRHo2QVdSUGpfZ3lLY3EwTlFlVWRtRVh4Q3MzdmdyRU43cjVpRXVvVkJfMDZYVmhLaGJWVGZlWUFJTXJ0MzY0a2Q0N3gta3BBYXIxQnZYX09UUzJkVEZZcF9GSmVVdWM?oc=5",
-    "time": "Sun, 06 Dec 2026 14:42:06 GMT",
-    "important": false
-  },
-  {
-    "category": "important",
-    "team": "",
-    "team_fa": "",
-    "title": "College football top 25 rankings: Updated ESPN FPI after Championship Weekend - Yahoo Sports",
-    "summary": "College football top 25 rankings: Updated ESPN FPI after Championship Weekend &nbsp;&nbsp; Yahoo Sports",
-    "source": "Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc3dDTWFHOWtwTnhzVmcwZlI2ODdxeEtyUnNDeFJQRTJVU2pMR3E0RWdpa2g2U0VZWXRzb3lrUEQ2dWRlYjZpb0dxaUdiSDZfTW5ZMlluNlJucWNJaTI0UjNTMTduZHhKVGx1UVhrSFNsQnN1eDVMQmZXSEdRM0Y3VnZLTXJUZE9Ca1FJcjQ3WnBOZEN6OHBhLWZsTlFTLW8?oc=5",
-    "time": "Sun, 06 Dec 2026 14:41:38 GMT",
-    "important": true
-  },
-  {
     "category": "Atletico Madrid",
     "team": "Atletico Madrid",
     "team_fa": "اتلتیکو مادرید",
-    "title": "Atlético Madrid name squad to face Real Betis in LaLiga - Yahoo Sports",
-    "summary": "Atlético Madrid name squad to face Real Betis in LaLiga &nbsp;&nbsp; Yahoo Sports",
-    "source": "Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSGY4d1Vfb3JKNEI4Zkp4ZzQ3MThDQUJoUHUxa0JLVjBkWjZpUTVHTXZUdk9FemJiMmZwX1pvSzhhQk5OY0ZqYTVnRmJsMHhBc09wYmRpRjhLN2NvLTEtbWVQQ0p1V1dwaHRDVUVwVFRKaHFxUGtWVXBhcmhPUy1YWHR5WU5lUFg5ZUE?oc=5",
+    "title": "Atlético Madrid name squad to face Real Betis in LaLiga - Into the Calderon",
+    "summary": "Atlético Madrid name squad to face Real Betis in LaLiga &nbsp;&nbsp; Into the Calderon",
+    "source": "Into the Calderon",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdzA2bkUzOUF1bGFlelNjakZ0NFhVUkMtSS0yUk93dTVHMVpvMUYtYVhJWTh5Tk1TVW9wZkJoZVdFSEZCQ2s2R3RHcjJEMGNkc2Nqa0UtNzFJb2RFMS1sdEttVGxwb2ppdXFPZEVreUJKSUZfNXhmRlZ1S2lHUDB4ZnJFcngweHdTTExxbXZiM210bmRkV1ZwbFBFSTR5RGFLaGpSb2s2WGpBWk0?oc=5",
     "time": "Sun, 06 Dec 2026 14:40:32 GMT",
     "important": false
   },
@@ -1705,14 +1606,14 @@
     "important": false
   },
   {
-    "category": "Manchester City",
-    "team": "Manchester City",
-    "team_fa": "منچسترسیتی",
-    "title": "Man City Issue 255-Word Statement in Response to 958-Page Premier League Verdict - Yahoo Sports",
-    "summary": "Man City Issue 255-Word Statement in Response to 958-Page Premier League Verdict &nbsp;&nbsp; Yahoo Sports",
-    "source": "Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaGUwSGM5QmVhZjZpWWpaaHJjN254YmRYT2puUk83OGhWNWk0Q25GRnMtYk12VmNVSkZBaVo3RG1QbURBWWNkR0M0LW5FZHNVWjA2bklKRnlHV28yczd0SXppZU5CUzBzNXhrdURDMURkZ0JVVkVUc3RKVndUUnk5MEQybGFfZw?oc=5",
-    "time": "Sun, 06 Dec 2026 14:02:00 GMT",
+    "category": "Manchester United",
+    "team": "Manchester United",
+    "team_fa": "منچستریونایتد",
+    "title": "When Man City will learn punishment for breaking Premier League rules - Metro.co.uk",
+    "summary": "When Man City will learn punishment for breaking Premier League rules &nbsp;&nbsp; Metro.co.uk",
+    "source": "Metro.co.uk",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMWpMcWgxeHlZcG1UV245Qm9NeTdZdUk0cWt4MmJQMTZJRHRZdjBjdGkzVGxoS3UxTHQ4c2dTVjdiS0RvdzR5dDZfNGh5SkUxQ25BblpMSUNwZzhJMVZVVHd1MlhkbW1rTHRxckN3OTBHU2RLUFZCZGlRVXdQeGpPM2dUbXVmano1S0laMF9hOFNhcXJqOFRSVmRxaVZ2c2s1amdF0gGoAUFVX3lxTE5VX2tkYk10MUpuMmV1UjFGWXBhMjFLS25lVjZaeFdxcEI2a3dYcmh6ZllHQUs2UkhWR0twdzdOWXFLTVI4bmo0bDdSTFF3cHV5VmxnWTJqWWpqZ0gwWThhRFU5bXNoNmx6c1dOS3hXYlRtandrenBHZTBmUGI3WkFOZ2kzelFBRER4UkFCV1cyTThmZklDTENsVEZXakJlWVh1X0xlMUhXOA?oc=5",
+    "time": "Sun, 06 Dec 2026 14:12:00 GMT",
     "important": false
   },
   {
@@ -1727,14 +1628,14 @@
     "important": false
   },
   {
-    "category": "Liverpool",
-    "team": "Liverpool",
-    "team_fa": "لیورپول",
-    "title": "Liverpool, Just Do The Other Thing! Be Better! Win Games – Don’t Lose Them, STUPID! - The Tomkins Times",
-    "summary": "Liverpool, Just Do The Other Thing! Be Better! Win Games – Don’t Lose Them, STUPID! &nbsp;&nbsp; The Tomkins Times",
-    "source": "The Tomkins Times",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45dGhDZmJBaU5Zb21rTVgwOEpBTUpLbGdyYTRGTHNMc3hZbGpiWG9DZjlFZURrTXlrRW9rVkVrcHp1a1FPRF8wWHgzNERjUDBnMzllWTd1RlNLeW5yNXR4YjlvbzFzSDl3VmxlZ1o3dlRNbTRMZi1GNg?oc=5",
-    "time": "Sun, 06 Dec 2026 13:53:06 GMT",
+    "category": "Chelsea",
+    "team": "Chelsea",
+    "team_fa": "چلسی",
+    "title": "Chelsea make final transfer decision on Estevao ahead of January window - Metro.co.uk",
+    "summary": "Chelsea make final transfer decision on Estevao ahead of January window &nbsp;&nbsp; Metro.co.uk",
+    "source": "Metro.co.uk",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb2xkZldReFU3azR5SHBQNzJVcWItYjVOaUtBMzdrcUVkY3gzbld4MXlBYUp1NHVBUFdFcHZjeXVpRDJ0ZHdDUmpMZEJVLXlORHlBV2hQMkVTVXMtMTVVOUYzQXFPZzB1MFhnNUxER1puczdJQmFkMlhkdk1xNE9kNkRsUnFfbWNqd1AxcEJaWU5xcEZlVDduR3VEZ1Y1bHJpM0RJZ3JKZVZMUdIBrwFBVV95cUxPRDFuVG1HdUJFbGwwSy0xaXlyTzcySW14WFVOalRCNVlMdDlTcmZzTmhXdmR1bEJCWUtMTkFuSTllbHFiM0RqXzE5anFSQ0VqUFpXTG44NHBITjNtZVFFOUFDVTUybnVDWjZKU1o0c29XVVByUEx4N0Q4cHdhdzM5eWp2b1ZpM2xIbmhTVEwwSE00T0I5YmdzcTBwSHJSRGtiZVZnbTJmUlpCUkZuNFdJ?oc=5",
+    "time": "Sun, 06 Dec 2026 13:49:00 GMT",
     "important": false
   },
   {
@@ -1753,10 +1654,21 @@
     "team": "Manchester City",
     "team_fa": "منچسترسیتی",
     "title": "'No doubt' Man City chairman knew of disguised funding, says new 958-page document - BBC",
-    "summary": "'No doubt' Man City chairman knew of disguised funding, says new 958-page document &nbsp;&nbsp; BBC Club Statement &nbsp;&nbsp; Manchester City FC Al-Mubarak and Soriano knew about Manchester City sham contracts, says full judgment &nbsp;&nbsp; The Guardian Man City CEO sought to 'mislead' Premier L",
+    "summary": "'No doubt' Man City chairman knew of disguised funding, says new 958-page document &nbsp;&nbsp; BBC ‘Disguised funding’ and ‘unreliable witnesses’: Premier League’s full verdict on Manchester City’s rule breaches &nbsp;&nbsp; The Guardian Manchester City latest: CEO 'sought to mislead' Premier Leagu",
     "source": "BBC",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8yYm5Tei05MkJSTWNTVFl1dVpFRHZfRmVud09qS0RRdnhUZ1BBN09XZEdMLWVOMHhZX3pJWDg5eXlyd24zZ3hzYWU2eEZqZ3ZsNnJTTjdTZVpwTGFyVGRuUDcwVQ?oc=5",
     "time": "Sun, 06 Dec 2026 13:38:41 GMT",
+    "important": false
+  },
+  {
+    "category": "Manchester City",
+    "team": "Manchester City",
+    "team_fa": "منچسترسیتی",
+    "title": "Club Statement - Manchester City FC",
+    "summary": "Club Statement &nbsp;&nbsp; Manchester City FC",
+    "source": "Manchester City FC",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02dVMwdnYyUmtyaTFFbXdGSm85QTVvUzZpOF9TMFlqTVc1ckQxRFZMVnpjSTNGV045b3V3LWZaSFVIVVRDa2xRZHIyZzlROFBEenBMRExPMTBNZEdqZ19lQUVrTTE0OFp3V0x3WU42VXg0ZzFJaUg4?oc=5",
+    "time": "Sun, 06 Dec 2026 13:35:00 GMT",
     "important": false
   },
   {
@@ -1771,36 +1683,14 @@
     "important": false
   },
   {
-    "category": "Real Madrid",
-    "team": "Real Madrid",
-    "team_fa": "رئال مادرید",
-    "title": "Real Madrid draws with ten men at San Mamés - Real Madrid CF | Web Oficial",
-    "summary": "Real Madrid draws with ten men at San Mamés &nbsp;&nbsp; Real Madrid CF | Web Oficial",
-    "source": "Real Madrid CF | Web Oficial",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUEdDMkFTNmlacjVNWHdiaFpsamVrVy1SZktOZFNnOThrby1yYTgtTkpuS2pBcUt6dkJkUVRpVVlmbFZVVUwwVmlNaXNQVl9uVDNFVWg4NHpLRkpCclBENTZ2NF8zaEFRMHBPTmIzc0t1eng2N00tcmpoYkpnQzdzd1hleVlQTEtBOEpIZXIxWFprNDZYZlkxMHJKN3dSbnJXZkF3ZA?oc=5",
-    "time": "Sun, 06 Dec 2026 13:30:00 GMT",
-    "important": false
-  },
-  {
-    "category": "Tottenham",
-    "team": "Tottenham",
-    "team_fa": "تاتنهام",
-    "title": "Tottenham Hotspur vs. Arsenal: game time, live blog, and how to watch online - Cartilage Free Captain",
-    "summary": "Tottenham Hotspur vs. Arsenal: game time, live blog, and how to watch online &nbsp;&nbsp; Cartilage Free Captain",
-    "source": "Cartilage Free Captain",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVUlBSks0R1NTQjkyeEZTa2s5ZVJscHBGUHQ5UEFscy1fSEV4b0lCVUY1ZUM1c18zSWRFa3NJMHRIVG5UcGVEY1RyUXFfeThQT3NXQ3NEa1dDZnBvakJSRHdnRTZGZEpLYm93ZkdUWEpjNzRQODVtLW5YaW84R0FfNnV3cjJ5VVVlRzlmRm02bFRWQ0VxcVFuSEJMVDF0WkVmS1ViQ0JxNEtvdHYwV0lrN0RsaDZydnlrbkZ0QU41Rlo0UjZyR3k0YzFSMjdsa2htTlBYNjhkT0loTmgwZHhUVFBWbFo2bVk?oc=5",
-    "time": "Sun, 06 Dec 2026 13:30:00 GMT",
-    "important": false
-  },
-  {
-    "category": "AC Milan",
-    "team": "AC Milan",
-    "team_fa": "آث میلان",
-    "title": "Nibbiano&Valtidone vs. Milan Futuro, Serie D 2026/27 - Yahoo Sports",
-    "summary": "Nibbiano&amp;Valtidone vs. Milan Futuro, Serie D 2026/27 &nbsp;&nbsp; Yahoo Sports",
-    "source": "Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOF8xODc2YWUtVUFVaUNhTW14ZjVFN0F4T3ZSS0U4ay1wY2NYT3hWSXRNRG5VNFN2TVJXZ2lwX2tXVTVTRU1kTjdkOHQzVWdIMXZTQXBhakNPQzdvcHlSa0QyVGJuV1Q0UUJjU0doM1l6TTFtdVlGbnFXajlqRHp1aFk1RkVMSjZIbFFkZDdsTVlvR2lL?oc=5",
-    "time": "Sun, 06 Dec 2026 13:30:00 GMT",
+    "category": "Manchester United",
+    "team": "Manchester United",
+    "team_fa": "منچستریونایتد",
+    "title": "Man United co-chair Avram Glazer 'doesn't blame' fans for frustration - ESPN",
+    "summary": "Man United co-chair Avram Glazer 'doesn't blame' fans for frustration &nbsp;&nbsp; ESPN",
+    "source": "ESPN",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR0JYazRfLVVZblhfOFc1UF81UkVKUWZLZkhlVmNtcFk2SWd4emstcXBUd3otdExPR19PaTEyX1Y1ZEx4NWZwU3gzNExZaXk0REEwZmtEXzIxc0lkZ0RFeGNveG5sVVItdTBjbDlHTElRZ3Q1RjNtRERnRnpuYkJsNGY1TmFCSzdhcHNLeS1LY2hueDktSV9NbW5odnFzWmc?oc=5",
+    "time": "Sun, 06 Dec 2026 13:31:00 GMT",
     "important": false
   },
   {
@@ -1826,47 +1716,14 @@
     "important": false
   },
   {
-    "category": "Liverpool",
-    "team": "Liverpool",
-    "team_fa": "لیورپول",
-    "title": "Diogo Jota’s Widow to Visit Liverpool as Porto Plan Anfield Tribute - This Is Anfield",
-    "summary": "Diogo Jota’s Widow to Visit Liverpool as Porto Plan Anfield Tribute &nbsp;&nbsp; This Is Anfield",
-    "source": "This Is Anfield",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNjdQaFNOSmw5X0FGUHZLR2hCVi1nMVBxaWtMYnE5RWJjcGN0RTJBZ2FBYlRLSXdsVzVlTDFYQUpvNkI0NUdndGlXSDVULUlFbjY4ZGRDMlRLQkx3ZWd3Q0JSWGxZVElkX0VSaDNOaHlxR1pWZlFNbHhBaWFzSGhLUWNPSjBEcHlJaGRXN2tvaVVCMllIRHM3QmsybzdIR2dzMGc?oc=5",
-    "time": "Sun, 06 Dec 2026 13:03:29 GMT",
-    "important": false
-  },
-  {
-    "category": "Juventus",
-    "team": "Juventus",
-    "team_fa": "یوونتوس",
-    "title": "Juventus-Udinese | Pre-match statistics - Juventus.com",
-    "summary": "Juventus-Udinese | Pre-match statistics &nbsp;&nbsp; Juventus.com",
-    "source": "Juventus.com",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVWx5TnFjNjhramRiYXplUW5ubjFUT2gyQ2xqQ1h0YjdJeXhNajIxVldUS2MtM3ZDaDJLOEpIUmxVZUhBRDVQa2FyMXZjTkJ5X3daN1Y4REhOTTVCVGtjV3U4N0J4MXNQZmh5QVVaVDk2dnptV1V2SXlZWmtWcW9yLXNERmMwUQ?oc=5",
-    "time": "Sun, 06 Dec 2026 13:00:36 GMT",
-    "important": false
-  },
-  {
-    "category": "Bayern Munich",
-    "team": "Bayern Munich",
-    "team_fa": "بایرن مونیخ",
-    "title": "Four Observations from Bayern Munich’s narrow 1-0 victory against Paderborn - Bavarian Football Works",
-    "summary": "Four Observations from Bayern Munich’s narrow 1-0 victory against Paderborn &nbsp;&nbsp; Bavarian Football Works",
-    "source": "Bavarian Football Works",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVkJBSjBqM3dvZEhvUlNzaE5EQjNpZjhZNkV3ZXY0RWRRVWFyQXNEZGdkUng5a0s0Z0JQMjlDczVLNTlKV2VTejl1NzVqT1RWRVlfU0UtZHhwcTBWRklHdVZjUHl4cXdtd0VRRklacWNPT0JISFFCZFY4bUNIYTJWTkp2cnlGUXBybXY4LWxVcUFnS19WSGtkWEo4bEg2Y3JOZ3VZQldjTVRLb3BOcXNxSnVkd3YwbVBXN3g0QnB1NXZHUQ?oc=5",
-    "time": "Sun, 06 Dec 2026 13:00:00 GMT",
-    "important": false
-  },
-  {
-    "category": "AC Milan",
-    "team": "AC Milan",
-    "team_fa": "آث میلان",
-    "title": "PRIMAVERA COMEBACK: 2-1 AGAINST GENOA - Yahoo Sports",
-    "summary": "PRIMAVERA COMEBACK: 2-1 AGAINST GENOA &nbsp;&nbsp; Yahoo Sports",
-    "source": "Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT2ZDOTBOaXJpUW1KMXNYdGhmVHlOcXpGMHUyYjloYlFmWmpITjZ1SUpnRUNvaks3bHRfcDBpcUdieWlwVmIwaU9WWVBHdzdWZ2VRdTY4ZEtYQXJmazRpRzkxcVhyWGNyN1VJLW0zVlpuTkY0VDhFT2lHRnoyWUgxT0FPNjdGSEYxbXhhNjA0aFdzTlljdUFJSk5R?oc=5",
-    "time": "Sun, 06 Dec 2026 13:00:00 GMT",
+    "category": "Manchester City",
+    "team": "Manchester City",
+    "team_fa": "منچسترسیتی",
+    "title": "Independent Commission's full decision on Manchester City - Premier League",
+    "summary": "Independent Commission's full decision on Manchester City &nbsp;&nbsp; Premier League",
+    "source": "Premier League",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaW1OQ2FPV3ZFcVN2WHlDUldNR3BYUFh0U1IxTmJ0RG9XNTBnOHpIN21rYTIzaDVlYUlPUTk4dGVsalFPb2ZtajRIQ1VpNEdNNHpYSlQ0M2QxR2IxbXFxNDlvZEdwTzlyUlBjb2pxLVlzMVJoLXdseUIwSVpZakJOTGF6eXlVSTdySjd2Rkl2VU4tWWJXOVBSWmF4Z1VOMGlqTG44WTRUZXdqRTlqOU5fVjVra3kzakdRTUE?oc=5",
+    "time": "Sun, 06 Dec 2026 13:13:37 GMT",
     "important": false
   },
   {
@@ -1881,17 +1738,6 @@
     "important": false
   },
   {
-    "category": "Juventus",
-    "team": "Juventus",
-    "team_fa": "یوونتوس",
-    "title": "Women | Italy qualify for the 2027 World Cup: How the Bianconere fared on international duty - Juventus.com",
-    "summary": "Women | Italy qualify for the 2027 World Cup: How the Bianconere fared on international duty &nbsp;&nbsp; Juventus.com",
-    "source": "Juventus.com",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMkREbWY1YzZfU204NktKdmVpRnNGRUZtZ0MyUFF1d1BSUkVWM1ppdXZsX1p2dEJnRmJvWGVBTjBORVMydWZQcTJJTXR6TkVsdnV6THQtZlVHVXRMaEk3aWJsU3pwcXcxbHFWalpfTDlNRjg1UFJBZmZka01jRko5cHRlOGdnbUpDdzFWdy10T0lZM2JzQTJnVkdHLUdxVnh4Ry1xTlA2Sm5yZ2ZVZGlFZk40cTRNa0lESXhIbkx3Q1A5Q1BHSUFFenBhUQ?oc=5",
-    "time": "Sun, 06 Dec 2026 12:55:36 GMT",
-    "important": false
-  },
-  {
     "category": "Borussia Dortmund",
     "team": "Borussia Dortmund",
     "team_fa": "بوروسیا دورتموند",
@@ -1901,6 +1747,17 @@
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOak15NUtjeVczY1VUSVZNUFhhemlQRmNEeHVWcWZEVFFaSkpyZmpFXzFQNVVrVXpZM3hxYXNLWG9TM21jLXhLS3gyTnhsby1Bc0xNbWM5c1FLTUllTTRnSGdwRzlSNG1zLWZnbXdMV3puMGV6aWxIa2xEazdqSl9yM0JIZzBPeXZJNTE4cVhDOWVqemt6d3pTRW9aWVJ6ZlVveVlWTS1ZaTZPSEFGQzJoQTBzTmUtQjRFWG5nN1V3?oc=5",
     "time": "Sun, 06 Dec 2026 12:54:40 GMT",
     "important": false
+  },
+  {
+    "category": "important",
+    "team": "Arsenal",
+    "team_fa": "آرسنال",
+    "title": "Transfer news LIVE: Arsenal make Nico Paz move; Man Utd eye Bellingham - London Evening Standard",
+    "summary": "Transfer news LIVE: Arsenal make Nico Paz move; Man Utd eye Bellingham &nbsp;&nbsp; London Evening Standard",
+    "source": "London Evening Standard",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdFUxYW9yR1l2OWVmZ3ZWQU04RlFlQ0d1QWtfWElnQmdRdGJSa1F2bkJQaHBzWTRHQXJvODFkRkFqN3hHQXMtdmhDa0Q1Ml9MZUJ0aUNXYTdIRUhFOWoxcG5RM2tBQlhCbUg2RVVETGtFVDA3R3NLc0NZa1dRZzFQNzVpQzk5YThqa1NUb2xnaDY5VkRWQm4xa3ZmeThBeUNCallBaGRqSW85ZVFPbU04UmFOVmRFV19qTk9oSnNfNC12dTBQVENRdlkxOA?oc=5",
+    "time": "Sun, 06 Dec 2026 12:54:15 GMT",
+    "important": true
   },
   {
     "category": "Atletico Madrid",
@@ -1925,6 +1782,17 @@
     "important": false
   },
   {
+    "category": "Liverpool",
+    "team": "Liverpool",
+    "team_fa": "لیورپول",
+    "title": "Liverpool news: Barcola discipline must be addressed - Van Dijk - BBC",
+    "summary": "Liverpool news: Barcola discipline must be addressed - Van Dijk &nbsp;&nbsp; BBC",
+    "source": "BBC",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40dFF4RERob01tYlNxb0VTMVJpVFp3RDhTNHBiNkdmZUt6bWtFZldjSmRNWEc4dXZ1MHg3dGlvczhaZlZRZHNvcW5NOFR2NkRjc0VISkxuOEN2X1ZmaUxlUklGN0tlZUU4?oc=5",
+    "time": "Sun, 06 Dec 2026 12:45:54 GMT",
+    "important": false
+  },
+  {
     "category": "Manchester United",
     "team": "Manchester United",
     "team_fa": "منچستریونایتد",
@@ -1933,6 +1801,17 @@
     "source": "The Sun",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRll5Um9TS1Yyay1aTWFucWpFcWN3Vlp3ZlFWMTZVWGVxdFNoSjlTY1FsWFk0OC1qZjAtM1Z5YjF6T2tIelBua1B0eVprVlVoZGNMRlhGUEpDTGZxd1otbFFXeVF4cnhCLWV0UnAxNFkza3JNWVFkWng3QU5EaGR6YmpxNGNxSWZJdGlDdGJzcE00YWJhdEs2Rzk4aHA2UQ?oc=5",
     "time": "Sun, 06 Dec 2026 12:42:00 GMT",
+    "important": false
+  },
+  {
+    "category": "Juventus",
+    "team": "Juventus",
+    "team_fa": "یوونتوس",
+    "title": "Juventus-Udinese | Pre-match statistics - Yahoo Sports",
+    "summary": "Juventus-Udinese | Pre-match statistics &nbsp;&nbsp; Yahoo Sports",
+    "source": "Yahoo Sports",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWTI0cVVTSXg0aFpwVmVDNTQxYjZkWDlMRkhwQXN4RWZRVThKY0VqTU9SbjlfTVZTOHZiSWVUOFRwbWllTi0tTlh0TlQzTDJmbEhBem9XTldpWmRqQnVQZlRQajZiSEtLM2dDaFhuZlFUOGZ4R2RHVHpkc2ZHc3l0emoxRDJaYmxrdTg1bFAxTHo1c3RzMi1IQw?oc=5",
+    "time": "Sun, 06 Dec 2026 12:32:00 GMT",
     "important": false
   },
   {
@@ -1945,6 +1824,17 @@
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUnhRTVNqQTJuYmI3UzdMaVR3NGVpanpwUmFMX2U0U1pFTWFEUHo2d2JwYk5uN1RlbmZ0MmN5bkhOS2pDNkxzTWN2MnlnTHVRRG1FdGJmMDU5SzZwdXJaSk92YmJ0SjduQUJ2alk5Tk85RHVISGh2ZDVWN0JyTHRjMGlsQUw4d2NLT1ZYdE1JVThxZjZac1IyWFpR?oc=5",
     "time": "Sun, 06 Dec 2026 12:30:00 GMT",
     "important": true
+  },
+  {
+    "category": "AC Milan",
+    "team": "AC Milan",
+    "team_fa": "آث میلان",
+    "title": "GdS: Parma’s top scorer who left Milan for free – the reasons for Lontani’s summer exit - SempreMilan",
+    "summary": "GdS: Parma’s top scorer who left Milan for free – the reasons for Lontani’s summer exit &nbsp;&nbsp; SempreMilan",
+    "source": "SempreMilan",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VamtWSDAtY2pBY2YwMl9KSUJ6bi13dk42WDViYlNIYVR3WXo4a3lXSDBySDJXLUI5QThOSndBbGFRdHdyV1dDNUZTQXBTdkNubTJYLUFJMjByV0JFVkItX29IcTh2TkRKZU130gFwQVVfeXFMTndDR0ltRll1eHpMazdEaElQTkVfS1kweF85ZXRoMFRrM0prYUVYaWFUaTR5SFA2cVY2VmszelhjWElvZlpsenNDVmgxb3FPUVdfcW9ObXV1bHdYRDBXZC1zT0p6RkJudmxlRVhfVG4yYg?oc=5",
+    "time": "Sun, 06 Dec 2026 12:30:00 GMT",
+    "important": false
   },
   {
     "category": "seriea",
@@ -1972,44 +1862,11 @@
     "category": "Paris Saint-Germain",
     "team": "Paris Saint-Germain",
     "team_fa": "پاری‌سن‌ژرمن",
-    "title": "Illia Zabarnyi is finally living up to the expectations with Paris Saint-Germain - LiveScore",
-    "summary": "Illia Zabarnyi is finally living up to the expectations with Paris Saint-Germain &nbsp;&nbsp; LiveScore",
-    "source": "LiveScore",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOamJCU0JUMzVFR1F5VUxGYUFDMldVM3phMXEzOVZ6Mmo3UlVZMzAzZjdHaVJkaDU1TFJhZkhhVE5ubTk2Y3NvTDNac3N2WTNqWEprODF0UF9xSl9IOVRfcWlaeWtsSDJGZUhKaUlDNldpRWV1Ylh2Z0trRWhMcGVWX1lUaUFFQUFpQ2puQUxKYTA5emZJX1Z5OXo0M2hyY2FXMnZfamxtS0dNM0pQWWNBMFZ0bDFZbW83dVdWYVBIZ2F3RzMtcTFZbWxhdjk4N24zUElwMEcwZ1dkX3J3UVA1T1RB?oc=5",
-    "time": "Sun, 06 Dec 2026 12:06:27 GMT",
-    "important": false
-  },
-  {
-    "category": "AC Milan",
-    "team": "AC Milan",
-    "team_fa": "آث میلان",
-    "title": "AC Milan vs. Genoa, Primavera 1 2026/27 - Yahoo Sports",
-    "summary": "AC Milan vs. Genoa, Primavera 1 2026/27 &nbsp;&nbsp; Yahoo Sports",
-    "source": "Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV25kMTB3V0FGS181TExfY0pQNWZaLTNOb0hHb1dfdzlUaFhkaVpQSkNpSTItbk1ZYVN3WEdMZWktLUp4LTM2OVlVMVJmNDNHSzNmOXhybDJMUDlLS2JmRVhGUTR0WmhFTkdCbm1VUUJIRFU0dGMxYi1UOFk1WW9kdEY0bXd2eG5RT3JWYw?oc=5",
-    "time": "Sun, 06 Dec 2026 12:06:00 GMT",
-    "important": false
-  },
-  {
-    "category": "Paris Saint-Germain",
-    "team": "Paris Saint-Germain",
-    "team_fa": "پاری‌سن‌ژرمن",
     "title": "A look back at Paris's 2025 double header with Aston Villa - Paris Saint-Germain",
     "summary": "A look back at Paris's 2025 double header with Aston Villa &nbsp;&nbsp; Paris Saint-Germain",
     "source": "Paris Saint-Germain",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVWw1RWRyR1BoZ1U5OHA1dTZONHJGeXpZRHlzcjlURU5lam5iOHJ5VG5QWTZoSk1TTkFHNHAzNjlaNkJ2SEEtY0ctQVZMandOUVZuMFM2WGRCWWZIRFFtLU5zNk1ROUpjVlZtT244RE0xa0twVjFMSEw2bjlMb0l6NjR5b1BLcjFGNEZvUjFxWDVXX0VQcW5ERWVMOVdwbzR1NjJHQXI1dHNBc0RMdm1pVlZseUI4U3pvVElvV2RR?oc=5",
     "time": "Sun, 06 Dec 2026 12:00:54 GMT",
-    "important": false
-  },
-  {
-    "category": "Borussia Dortmund",
-    "team": "Borussia Dortmund",
-    "team_fa": "بوروسیا دورتموند",
-    "title": "FC Schalke 04 v. Borussia Dortmund - USA Network",
-    "summary": "FC Schalke 04 v. Borussia Dortmund &nbsp;&nbsp; USA Network",
-    "source": "USA Network",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYnMyajBwNzNBczNMZks2eGVGODd4aF9qY3VlRDNldngzLWV0Q3J2em83ZXlVQWRMVUF2N1o3SEt0Q2pCQVBRRWpjNEhpUm01WDROem9fMUs4anBwc2hjZ3NsLUxkaVlMVFpTbnJTZTNOSk5teWxGbWFaNGlTY3lhRDRzc3ZmZw?oc=5",
-    "time": "Sun, 06 Dec 2026 12:00:08 GMT",
     "important": false
   },
   {
@@ -2024,25 +1881,47 @@
     "important": false
   },
   {
-    "category": "Juventus",
-    "team": "Juventus",
-    "team_fa": "یوونتوس",
-    "title": "Squad List | Juventus-Udinese - Yahoo Sports",
-    "summary": "Squad List | Juventus-Udinese &nbsp;&nbsp; Yahoo Sports",
+    "category": "AC Milan",
+    "team": "AC Milan",
+    "team_fa": "آث میلان",
+    "title": "Ruben Amorim reunion on? Bruno Fernandes set for Man Utd exit as AC Milan plot blockbuster Serie A return - Goal.com",
+    "summary": "Ruben Amorim reunion on? Bruno Fernandes set for Man Utd exit as AC Milan plot blockbuster Serie A return &nbsp;&nbsp; Goal.com",
+    "source": "Goal.com",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX25ERnpqbU9KR0g5NFg2ZjItdzhUVEppMUg3bS1QYWFrVW9wc0lBemkyZ3kwMTZvRlo3Wm4zeXBQN3JZbnhyVVJjY2lQWWFVRG9TbmJTZFdDODFwNGJicFZDRlJDV1Fqc21fSE43ajNVNDRqQ19HRXZVQmxDeUo4OTcyQzNPTDhDMnBSWGUtRVdHQmItYkxVOGl5RFFjemVTdlEzeVV3?oc=5",
+    "time": "Sun, 06 Dec 2026 11:54:51 GMT",
+    "important": false
+  },
+  {
+    "category": "Inter Milan",
+    "team": "Inter Milan",
+    "team_fa": "اینتر",
+    "title": "GENERATION Z - Yahoo Sports",
+    "summary": "GENERATION Z &nbsp;&nbsp; Yahoo Sports",
     "source": "Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQME9FbThhS3RtWjV1amlpNGp0QUFQTUdGRElrXzBpdUluRDJxcWdnUXF4VVpKcFNnVjNlYjJlR1pRaks4SUJNV0lGR3ktaUhTcXl5N2J5SVpRS3p5a2dzRTUwRlBFd0FrNGlMaWxrSXVWek1SQURqbUlTS0RDdThfUTJ4NjR2TVZIWGFr?oc=5",
-    "time": "Sun, 06 Dec 2026 11:52:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNVU4SzJkLTVsQjBxUzR6VTl1eUdsMjhvN012RS1Ga0liaHVwb1BlNnZyOHdSUVU4dGtIX0YwcGpvZ3RGbzBUb2NuSVJUYmFfRXZBekIta3NhbkhyckpmWUhwcUt2S2VCS25Hb2lEdktNZmxnUTZtRF9iVDE1TXZDanNn?oc=5",
+    "time": "Sun, 06 Dec 2026 11:30:00 GMT",
     "important": false
   },
   {
     "category": "AC Milan",
     "team": "AC Milan",
     "team_fa": "آث میلان",
-    "title": "GENERATION Z - Yahoo Sports",
-    "summary": "GENERATION Z &nbsp;&nbsp; Yahoo Sports",
-    "source": "Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNVU4SzJkLTVsQjBxUzR6VTl1eUdsMjhvN012RS1Ga0liaHVwb1BlNnZyOHdSUVU4dGtIX0YwcGpvZ3RGbzBUb2NuSVJUYmFfRXZBekIta3NhbkhyckpmWUhwcUt2S2VCS25Hb2lEdktNZmxnUTZtRF9iVDE1TXZDanNn?oc=5",
+    "title": "CM: Why the ‘long-awaited peace’ between Maldini and Cardinale could soon arrive - SempreMilan",
+    "summary": "CM: Why the ‘long-awaited peace’ between Maldini and Cardinale could soon arrive &nbsp;&nbsp; SempreMilan",
+    "source": "SempreMilan",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zcWF5QXlwY25VS0NIV0wtSlF2UnNzY2tmY19uT3lrcm1VQ015SGoyQXJleDJlbmNYb0ltTEdLQ3ZRN3dVZjI2Wk5XaVZWYkxuaEU0WkZzU1daajhnaUVIUExBdks0YzRwQTEzMkhIMWXSAXZBVV95cUxPeUU2Mm9PeWRGTU5GMUh2X19zX0pNeVhmaEVrelRrbVFYNlNpVGhtOGZwaXZJNC12VjRoTG1UNkJad0M0S0JlV3VvaV9nZXVrZWFubWZRT096V0g5SDRucjF1cWpaSjRFMzl4d1Exb2pWY1hXWGRB?oc=5",
     "time": "Sun, 06 Dec 2026 11:30:00 GMT",
+    "important": false
+  },
+  {
+    "category": "Juventus",
+    "team": "Juventus",
+    "team_fa": "یوونتوس",
+    "title": "Official: Juventus squad for Udinese clash confirmed, seven ruled out - Football Italia",
+    "summary": "Official: Juventus squad for Udinese clash confirmed, seven ruled out &nbsp;&nbsp; Football Italia",
+    "source": "Football Italia",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CSGgyZngzdkE5MlJ5Q1Z5NFBrNnZJWnUtSVNsYm42Qm1TSnN0SUM4MS16TEF2N1lzMzdUTjluWS1OZEZHWXpQdVF6UHF0MkdWVDJvTnVPM0JtSXgxU0syWDljVk4wdEJjR1lKc3lkMUdoQ0Q4T1hz0gF8QVVfeXFMTk54SHNJVGVKM0VfRWRqN1ZLV1NqRlFlUVF1cXRYcWNkdE9Vdy0yLUx6MGhON253Ny1GTzZxd19mUU5yNF8ybXV5REdLdzJRUTY2Vl9UMlhMV3NLNi1vQzZnT3JjUXl3enF4V1BVWVBWLWVfX1RQc1FVZ1J6dA?oc=5",
+    "time": "Sun, 06 Dec 2026 11:23:10 GMT",
     "important": false
   },
   {
@@ -2065,6 +1944,17 @@
     "source": "Liverpool FC",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcmJtbXhZZzgzRVVLbWliQ0l5RVU1Qjd0dnZ4SnVyNloxaXlIR1BzcHZmOTlXc1ZOVjF4a0RPcXhsRzA5ajhaRW1WYWdiOHg5SGNGaE81QTNEUk9NNlJGYzZDN2NjOEJEODdJVjBTaDBHQlBHeDN5TWoxOUdPejRHTmZsN0diWE1FNkRzMlFBM1c?oc=5",
     "time": "Sun, 06 Dec 2026 11:20:50 GMT",
+    "important": false
+  },
+  {
+    "category": "Inter Miami",
+    "team": "Inter Miami",
+    "team_fa": "اینتر میامی",
+    "title": "MLS Salary Figures Show Messi and Inter Miami's Lead - Football.com",
+    "summary": "MLS Salary Figures Show Messi and Inter Miami's Lead &nbsp;&nbsp; Football.com",
+    "source": "Football.com",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOakNhYzRCRlY1MVhCU0E2RnhCME5FczZTdlFQMWdmdGV6eEMzSVh2Ul9UMHFBN3BiM2txZTJKQllEUWJFR3ltc2sxRFdiRnNl?oc=5",
+    "time": "Sun, 06 Dec 2026 11:15:26 GMT",
     "important": false
   },
   {
@@ -2101,47 +1991,25 @@
     "important": false
   },
   {
-    "category": "Borussia Dortmund",
-    "team": "Borussia Dortmund",
-    "team_fa": "بوروسیا دورتموند",
-    "title": "Dortmund 27-28 Home Kit Design Leaked - Footy Headlines",
-    "summary": "Dortmund 27-28 Home Kit Design Leaked &nbsp;&nbsp; Footy Headlines",
-    "source": "Footy Headlines",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSk9FcHhYUXIwNDlJYTViT25FenRBc0l2V21VWGVYRWU0TnVwN2VKT2IxX0ZxaFYzT2luYUlDdFJCRXNLVVFwZmkyVk4zUUdLSG5WZkZ3NWlMYVMwQ3FXREZ5a0ZXQjNoejJtOWF6MHJ2MDVNQjF1UTNjc3V5OFBnZTl1bm14QzJocFBRMg?oc=5",
-    "time": "Sun, 06 Dec 2026 10:34:00 GMT",
+    "category": "Liverpool",
+    "team": "Liverpool",
+    "team_fa": "لیورپول",
+    "title": "Why Bradley Barcola is at risk of ANOTHER suspension – and Ronald Araujo - This Is Anfield",
+    "summary": "Why Bradley Barcola is at risk of ANOTHER suspension – and Ronald Araujo &nbsp;&nbsp; This Is Anfield",
+    "source": "This Is Anfield",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVGNNLVlkUXVoTE8wX3BnbXJMMkpsbXE2YnAwSzZrdW5UTk5FWVNlU0lDZl9BVUctVEhWZmEzVEhHZFFoSHZ6cnVXN3RnOHA1b2RwTF9hcGZoTklERjVSTXhDTERJVll1d0lPVDh4M1oxUmdhclBuc01QbXVRVHFNLWM0ODRjdURvTERIb3Q1RF9uVHM?oc=5",
+    "time": "Sun, 06 Dec 2026 10:23:07 GMT",
     "important": false
   },
   {
-    "category": "Bayern Munich",
-    "team": "Bayern Munich",
-    "team_fa": "بایرن مونیخ",
-    "title": "Bayern Munich starlet Tim Binder open to January loan - Bavarian Football Works",
-    "summary": "Bayern Munich starlet Tim Binder open to January loan &nbsp;&nbsp; Bavarian Football Works",
-    "source": "Bavarian Football Works",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMXUtYnZWcUtPbTcyUWVxRUtnc18xaUtjajVmTWxnQzIxRHZuSnZ3VFJodjJ6VjZkTkU3Zk5Ua0haVVVmbjk5Nl8zdFMwZ3NLdXlneDBjV2M4NlkwTTBoT3hSMEpRUjc1VVRJbVdGai1jclVXbnlPNG9oRFE3clRLTk1wdEMyeWNMLUVYSGl3QTRpaFR2dm1NM3d5Z1pibzJYLVM2T1pmVmpTVDRoUWQxMjMwaTVoc3R4dlE?oc=5",
-    "time": "Sun, 06 Dec 2026 10:15:00 GMT",
-    "important": false
-  },
-  {
-    "category": "Arsenal",
-    "team": "Arsenal",
-    "team_fa": "آرسنال",
-    "title": "Transfer news LIVE: Arsenal make Nico Paz move; Man Utd eye Bellingham - London Evening Standard",
-    "summary": "Transfer news LIVE: Arsenal make Nico Paz move; Man Utd eye Bellingham &nbsp;&nbsp; London Evening Standard",
-    "source": "London Evening Standard",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdFUxYW9yR1l2OWVmZ3ZWQU04RlFlQ0d1QWtfWElnQmdRdGJSa1F2bkJQaHBzWTRHQXJvODFkRkFqN3hHQXMtdmhDa0Q1Ml9MZUJ0aUNXYTdIRUhFOWoxcG5RM2tBQlhCbUg2RVVETGtFVDA3R3NLc0NZa1dRZzFQNzVpQzk5YThqa1NUb2xnaDY5VkRWQm4xa3ZmeThBeUNCallBaGRqSW85ZVFPbU04UmFOVmRFV19qTk9oSnNfNC12dTBQVENRdlkxOA?oc=5",
-    "time": "Sun, 06 Dec 2026 10:14:50 GMT",
-    "important": false
-  },
-  {
-    "category": "AC Milan",
-    "team": "AC Milan",
-    "team_fa": "آث میلان",
-    "title": "Serie A: Milan vs. Parma – probable line-ups, where to watch on TV - Yahoo Sports",
-    "summary": "Serie A: Milan vs. Parma – probable line-ups, where to watch on TV &nbsp;&nbsp; Yahoo Sports",
-    "source": "Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLUg5YjhWNVdNd3dzR0FoM3lqeVM1M18zREV5Q0pQRUM1X0F4S21UYllLV2dHZmVIXzlDek5tazYybndSUFc0UzNCVDEyTTRJNFBQb2s4WmNtVTJKT1U0R0JXTjJlZTdlalJ0LVpmbDlRbWRSZXczbUJrUnhORmVUZGttTy1Cb2pURFVaVWNB?oc=5",
-    "time": "Sun, 06 Dec 2026 09:51:00 GMT",
+    "category": "Manchester United",
+    "team": "Manchester United",
+    "team_fa": "منچستریونایتد",
+    "title": "Man United told to make £62.5m man next captain after Bruno Fernandes leaves - talkSPORT",
+    "summary": "Man United told to make £62.5m man next captain after Bruno Fernandes leaves &nbsp;&nbsp; talkSPORT",
+    "source": "talkSPORT",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONkdpblNjVlQtQ2FXWVA3QV8zMC0wWnk1Z3hyTGp0ZERqaUFtN1JKaU9TMGJGR1VlTXdvOWo2YkhzTXc2RTdNTTJmUnNXbU80MzEzdGpJeVVLRkpsTW12V3d3Wm1vZExFeXV5SXhKMndKTHN2U29aT21wUGg0NUxzNUFwVFFBcko0a0xSRTB3?oc=5",
+    "time": "Sun, 06 Dec 2026 10:17:17 GMT",
     "important": false
   },
   {
@@ -2189,14 +2057,146 @@
     "important": false
   },
   {
+    "category": "Chelsea",
+    "team": "Chelsea",
+    "team_fa": "چلسی",
+    "title": "This was the lift-off Xabi Alonso and Chelsea needed - The Athletic - The New York Times",
+    "summary": "This was the lift-off Xabi Alonso and Chelsea needed - The Athletic &nbsp;&nbsp; The New York Times Chelsea 3-0 Liverpool: Moses Caicedo sets up victory as Bradley Barcola sent off &nbsp;&nbsp; BBC Alonso: ‘This is what we want’ &nbsp;&nbsp; We Ain't Got No History",
+    "source": "The New York Times",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMi0yS3l3YlAwRHlDRXFwYV9ubGZWVzNYTW1lZzl0cFVRbXVwa1FsTEp6YXhBX0JQQ284LS1LYVRfQlBkT2daeHRtclZFRnpwdVNDa0hXNmQzOFN5MWtBVDZrV0xFdlZuNFZhazRidnhzVkkyODBwNEdPTnhPYVA3S1pvdHR0YWpyVFNjOUlSVE05ZjJmcUE?oc=5",
+    "time": "Sun, 06 Dec 2026 08:31:00 GMT",
+    "important": false
+  },
+  {
+    "category": "Inter Milan",
+    "team": "Inter Milan",
+    "team_fa": "اینتر",
+    "title": "Inter Milan Rescue 4-4 Draw with Dramatic Late Comeback... - www.jordannews.jo",
+    "summary": "Inter Milan Rescue 4-4 Draw with Dramatic Late Comeback... &nbsp;&nbsp; www.jordannews.jo",
+    "source": "www.jordannews.jo",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUVUwYmdmNUlGU3lqX2VpRGVmWXpPWHRLU2NMQzdUM01QSVdkOHVfX0hucnc2M3BZdUFkdlBuZHZUdmpyNjAwanZieElzNUlSSzJQbU94N2hGMEl1OEZIVnRuWHdNS2w5NUxFZlhMTHVsNVNuZkRBQWd5VzZfZDJ6dUFDQWYzVXdKNnNtNnB1dWRpWkJfdzhfWmwzYndHbUlsQndfRUZkN3JTZXM?oc=5",
+    "time": "Sun, 06 Dec 2026 08:24:02 GMT",
+    "important": false
+  },
+  {
+    "category": "laliga",
+    "team": "",
+    "team_fa": "",
+    "title": "Meet Maki Kitahara: J-League history maker, LaLiga trial and future of Japanese football - Transfermarkt",
+    "summary": "Meet Maki Kitahara: J-League history maker, LaLiga trial and future of Japanese football &nbsp;&nbsp; Transfermarkt",
+    "source": "Transfermarkt",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQel9vQ0xFNEVRcU5FQ25obGNGWFJEM3dRUU5FZFlCWEpMQVFRRjQwSXduWFB1WExPd2FsSjQzTTc5ZFVFRDduTlBsaWJiSkU2UktXaEpnNDFNRjRVWnR1RDJTZndNT0lXc1BpWk81TW10Q2F5QnBDUjRxQXFQMGk3SzNseFlfdXByOEdBTzBPLXFzaHFYUlRaaTVLMHRFOVY1RHdZclhURFdtc2IzVlByWEVza1dGYkdQNjdqaS0zTDZiTEE3RTE5c1lIUklyUQ?oc=5",
+    "time": "Sun, 06 Dec 2026 08:05:13 GMT",
+    "important": false
+  },
+  {
+    "category": "Barcelona",
+    "team": "Barcelona",
+    "team_fa": "بارسلونا",
+    "title": "Studious Rodri faces City reunion on road to taking final ‘small step’ with Barça - The Guardian",
+    "summary": "Studious Rodri faces City reunion on road to taking final ‘small step’ with Barça &nbsp;&nbsp; The Guardian",
+    "source": "The Guardian",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMDJEbWFkMkFjdTJCbGQ4cU0xYm5UbUh2TUZJRlpud0hmMHNQRGRVV2dxSmF4R2Ixa1hXa3NLTEZsM1cyazJ2dlBWSDAxNldpNmNnV2FNOHA4N0R0VVJKb2FYeFA5QmlZMXY2MTZZZVRRdk44TVB5WFVFMWRsanRyc3ctdG5aeDIwWnZCS0FaY3VkZFBRdHIxb2FQVXhvZw?oc=5",
+    "time": "Sun, 06 Dec 2026 08:02:00 GMT",
+    "important": false
+  },
+  {
+    "category": "Manchester United",
+    "team": "Manchester United",
+    "team_fa": "منچستریونایتد",
+    "title": "Man Utd’s unlikely hero spells trouble for Kobbie Mainoo - The i Paper",
+    "summary": "Man Utd’s unlikely hero spells trouble for Kobbie Mainoo &nbsp;&nbsp; The i Paper",
+    "source": "The i Paper",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUHZ6djRtQVFtYjB1ck1tLTlUZmJDcFh4NlpDUkE5cU9GUTc0UVg1VXFpS1Q0a29YMkNUYnoxV3FlZlE2RU5MRHc4ekpnazdQRXBKRUlpODgxQUZNekNocHcxWHhTc1VpT2ZaZXRCUURrU0R2VzRCMHQ0WW1qZEx1X0laNmg?oc=5",
+    "time": "Sun, 06 Dec 2026 08:00:00 GMT",
+    "important": false
+  },
+  {
+    "category": "Paris Saint-Germain",
+    "team": "Paris Saint-Germain",
+    "team_fa": "پاری‌سن‌ژرمن",
+    "title": "Paris Saint-Germain Daily News Roundup - LiveScore",
+    "summary": "Paris Saint-Germain Daily News Roundup &nbsp;&nbsp; LiveScore",
+    "source": "LiveScore",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNenhLYzV3Vm54Mk9FZld4ZnZ0ajdtcnRxcy1LNzRrUkRCVUxjV3I0SjZMRVpjbU80N3NqSDJQQ2ZHVEVFR2lhTWpqQ3Q0S1VPcnlXYVhiSmNsdTlfUHloaldVVkJCdVNnT2xHZ204S0tfMGtnTzBjakxoQzkxNkVrSk55T3dQRjl0by1senFHejNvR2tmQkdUaG40X1ZzSXA0cXZCVmp3ZDJsZDJVYm54TXJsNnpDR29zN1E4SU13?oc=5",
+    "time": "Sun, 06 Dec 2026 07:48:46 GMT",
+    "important": false
+  },
+  {
+    "category": "Chelsea",
+    "team": "Chelsea",
+    "team_fa": "چلسی",
+    "title": "Xabi Alonso on creating defensive stability and his Chelsea soldier | News | Official Site - Chelsea Football Club",
+    "summary": "Xabi Alonso on creating defensive stability and his Chelsea soldier | News | Official Site &nbsp;&nbsp; Chelsea Football Club",
+    "source": "Chelsea Football Club",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTFl6NVNtUXpHejNxSHlXMmxJUGNFSnZSVzQtX2RWVGZvb3c1R2J3SGdhWHpHWmlicE1GcHoyZlp6NjB1T3kwS09tX0VaQldiX3E5NUhreVFiRTdJTmNEVllxSFR3bzZVeVNId3NPdmxGcUFHcEViOHExd09GMVFFVWpLV1FDVmZKdkc3b1dtaEV4c19ObXZFMFZYZEpmWTVpcjQ4ZTNBUU5ROVBpTGc?oc=5",
+    "time": "Sun, 06 Dec 2026 07:00:14 GMT",
+    "important": false
+  },
+  {
+    "category": "important",
+    "team": "",
+    "team_fa": "",
+    "title": "Final Big Ten Bowl Game Predictions: Where will Illinois football land? - Yahoo Sports",
+    "summary": "Final Big Ten Bowl Game Predictions: Where will Illinois football land? &nbsp;&nbsp; Yahoo Sports",
+    "source": "Yahoo Sports",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYm4yeDFiVTNHa29EbzJkM2h1WVM0UUQtSGNseTJsb08tUndHUFZSem5ERWIydkZEa2MxbjkxVGpJT19Sck5YZ2RCNldXcmhTQVFDZjdaMDJfd2FHcjJlLUR1RkViR1lzOElOREJvdTluSUd3RzlNWTc0b002T0xITjhnTFdVMGI3eDNHci1QeXVYUVk?oc=5",
+    "time": "Sun, 06 Dec 2026 06:54:50 GMT",
+    "important": true
+  },
+  {
+    "category": "Bayern Munich",
+    "team": "Bayern Munich",
+    "team_fa": "بایرن مونیخ",
+    "title": "Bayern Munich reportedly eye son of former club captain - Goal.com",
+    "summary": "Bayern Munich reportedly eye son of former club captain &nbsp;&nbsp; Goal.com",
+    "source": "Goal.com",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSmRSa2txa2V1ajhGcXg4ZW5GTTNjc0lSLWVmSGZBbFpVRFpROXhPQVVYRm84RVFqRzU5blBlVzZZTE5NWGVOVmRBTVBOQmxoaERLdnl5M3pCT3lnR0EtYVpjdXhiQ1loaGRPWnNlNld4bHRhUW5QRVduY01MRi01cGY3U2xVYzN3V19IdXBsS0diaUxIcF8yS0xoUFdoY05Bb0dpTXpHLUtobFprTWVhRFpSMm4tNm8zTE5QYTI2U3lSX2gzTHZMYWlpcVlKSURZWmVv?oc=5",
+    "time": "Sun, 06 Dec 2026 06:13:16 GMT",
+    "important": false
+  },
+  {
+    "category": "Borussia Dortmund",
+    "team": "Borussia Dortmund",
+    "team_fa": "بوروسیا دورتموند",
+    "title": "Liverpool and Arsenal track Dortmund midfielder but January move looks unlikely - CaughtOffside",
+    "summary": "Liverpool and Arsenal track Dortmund midfielder but January move looks unlikely &nbsp;&nbsp; CaughtOffside",
+    "source": "CaughtOffside",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbi1oZXZPdHBGQWdkclRSOWUyWGlOMzc0QnA3YnNNZDN1S3lvbS0zUE9rSXZhcF9kQjFPODgzU0diWGpIQjEtTFk2ZzZSdjYtQzU2SWlYSE9PY3F4bUQ5SE5jLUFja3ZjWHJzUHZNRWlaSnVmekhtZ0E0MXdXZkhuVzY3UUV3eXVuR3Q3WFFFN2VrTnF1OU1QSDk1eWhEQ3NSb0ZvYdIBqgFBVV95cUxQZU9YQzNES1pSeS1OOGk0SVQzd09IRG40RnVfRkxralQxc0EzTW5hRjlKVjd3QU5lQnYyc2xnQmpTeDBKOUhqNFJSbW5qSW9TWVJDMEw0Y3QwalZ6ejlQdlFORzZGYmVES2I4cXZXRS02SE1lWjVreGFiVG9tZ29hSUV2SzBqY3pnMUlpSGRYQVoybzZLUEdiUVZSVGJDbU0ySmY4ZUhVZmFvQQ?oc=5",
+    "time": "Sun, 06 Dec 2026 06:11:21 GMT",
+    "important": false
+  },
+  {
+    "category": "transfers",
+    "team": "",
+    "team_fa": "",
+    "title": "Nebraska Football 2027 Transfer Portal Tracker - WOWT",
+    "summary": "Nebraska Football 2027 Transfer Portal Tracker &nbsp;&nbsp; WOWT",
+    "source": "WOWT",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNW5mVVI4THBxVWlVcWpNTUt3d1BJWU5adC1YRDNPcmlmNE1zMFpMMnVNV05TdlVBMTJ2ZEVLa2pOcmdUVjdHQzdNUG9NRkhVREFDbUp2V3k5TFVuUC1OZFVEMTlsd2hnOHNleVlzTEVVQ2tQRldSbXNZYUZxQlo1enFDQ3AxUdIBmgFBVV95cUxPSVNXZFRwU2VsV0dvd2xQUkJoaG9tdkJDNE1EOGEycmxiaGJtQXMwcEd1cGItUW0xTFh1VmhyeGYwTjMtN2NydGFHUjhiWE1mSmx1UTdkTUlhRTBYN2JGUU5OVFloTXpMRE5VREZlZ3RYVkNPVWxZRHU1NVFVa2Vhc0dXNDhTWGRJeWlWTUpIbGllOHpfUHY0aVBn?oc=5",
+    "time": "Sun, 06 Dec 2026 05:06:00 GMT",
+    "important": false
+  },
+  {
     "category": "Liverpool",
     "team": "Liverpool",
     "team_fa": "لیورپول",
-    "title": "Andoni Iraola has got a lot right at Liverpool. He got it all wrong against Chelsea - The New York Times",
-    "summary": "Andoni Iraola has got a lot right at Liverpool. He got it all wrong against Chelsea &nbsp;&nbsp; The New York Times",
-    "source": "The New York Times",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQXzMwN1dSOEpXLTA0V0Fhd3gyUmFoemtCR3VWQnRWR1A0b3laMW1LbGFqRVJaODJSTEJVRVVQTk5Mc05GX2FHN01CbWg2QlFDY1FlSnFSc3BkeFpmR2lNWVUwamhRUHkyZXFPQUZnRHlNSk1GTXlmNGZSVTRCX1FaUGk1ajJsa2lrNWw1dEpjUTBrcXlrd3c?oc=5",
-    "time": "Sun, 06 Dec 2026 08:56:00 GMT",
+    "title": "Bradley Barcola and Alexis Mac Allister suspended for Liverpool v Leeds - Liverpool FC",
+    "summary": "Bradley Barcola and Alexis Mac Allister suspended for Liverpool v Leeds &nbsp;&nbsp; Liverpool FC",
+    "source": "Liverpool FC",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPN0VxUE92dlJUcTdrVDNjbjBpNlhIOTRnWDJQdDR6ek8zMFR4ZlI4bGdIb1Z6ZHV0YTNJYldKVl9uREViX1JySE5GRHJkbjRpT3VaWXlURkhYTXBMOHRnRWljUWZUR1B0MkdKZ05WX3Y5MkdnT2dpcDdIZ3dOd2NiY2pwaEZ4V2UwWU1RUnV6Z0VuTElNOEwwOFc0Z1BMejNIZnk3WXdpTQ?oc=5",
+    "time": "Sun, 06 Dec 2026 04:05:02 GMT",
+    "important": false
+  },
+  {
+    "category": "laliga",
+    "team": "",
+    "team_fa": "",
+    "title": "Sevilla vs Málaga: Spanish La Liga stats & head-to-head - BBC",
+    "summary": "Sevilla vs Málaga: Spanish La Liga stats & head-to-head &nbsp;&nbsp; BBC",
+    "source": "BBC",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5uUWZXU3RBVUZSS3RMTDZVXzBlQWVlNGFWSVl6bkN6ZFdjZHhtX09jRzJWRVdjOTIyd1BsVFp0TnM4d3VvUDY2QUFGLXhoakZPeHltdmJBTEkxeklMekh2cmJDUQ?oc=5",
+    "time": "Sun, 06 Dec 2026 04:03:20 GMT",
     "important": false
   }
 ]
